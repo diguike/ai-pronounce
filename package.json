@@ -1,0 +1,31 @@
+{
+  "name": "ai-pronounce",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "带发音的 AI 黑话速查词典",
+  "scripts": {
+    "fetch-audio": "NODE_USE_ENV_PROXY=1 tsx scripts/fetch-audio.ts",
+    "validate": "tsx scripts/validate-terms.ts",
+    "verify": "tsx scripts/verify-audio.ts",
+    "audit": "NODE_USE_ENV_PROXY=1 tsx scripts/audit-google-audio.ts",
+    "copy-terms": "tsx scripts/copy-terms.ts",
+    "prebuild": "npm run validate && npm run verify && npm run copy-terms",
+    "dev": "npm run copy-terms && next dev",
+    "build": "next build",
+    "deploy": "npm run build && wrangler pages deploy out/ --project-name=ai-pronounce --branch=main --commit-dirty=true"
+  },
+  "dependencies": {
+    "fuse.js": "^7.0.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

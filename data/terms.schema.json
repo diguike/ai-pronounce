@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AI 术语发音词典数据",
+  "type": "object",
+  "required": ["version", "terms"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "integer" },
+    "terms": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/term" }
+    }
+  },
+  "definitions": {
+    "term": {
+      "type": "object",
+      "required": ["id", "en", "zh_meaning", "zh_homophone", "category"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "en": { "type": "string", "minLength": 1 },
+        "zh_meaning": { "type": "string", "minLength": 1 },
+        "zh_homophone": { "type": "string", "minLength": 1 },
+        "category": {
+          "enum": ["gpu", "training", "inference", "model", "agent", "rag", "infra", "tooling", "concept"]
+        },
+        "audio": { "type": "string" },
+        "audio_source": { "enum": ["google", "edge"] },
+        "tts_text": { "type": "string", "minLength": 1 },
+        "tts_candidates": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "tl": { "type": "string" },
+        "ipa": { "type": "string" },
+        "aliases": { "type": "array", "items": { "type": "string" } },
+        "related": { "type": "array", "items": { "type": "string" } },
+        "note": { "type": "string" },
+        "ref_url": { "type": "string", "pattern": "^https?://" },
+        "ref_type": { "enum": ["github", "official", "wikipedia"] },
+        "part_of_speech": { "type": "string" },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

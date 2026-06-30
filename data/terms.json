@@ -1,0 +1,3714 @@
+{
+  "version": 1,
+  "terms": [
+    {
+      "id": "cuda",
+      "en": "CUDA",
+      "zh_meaning": "NVIDIA 的 GPU 并行计算平台，深度学习算力的底座",
+      "zh_homophone": "库达",
+      "category": "gpu",
+      "ipa": "/ˈkuːdə/",
+      "tags": [
+        "nvidia",
+        "并行计算"
+      ],
+      "note": "读作「库达」（KOO-dah），不是按字母 C-U-D-A，也不是英文拼读的 KYOO-da",
+      "tts_text": "kooda",
+      "tts_candidates": [
+        "cuda",
+        "kooda",
+        "koodah",
+        "cooda",
+        "CUDA"
+      ],
+      "audio": "/audio/cuda-6c649f4d.mp3",
+      "ref_url": "https://developer.nvidia.com/cuda-toolkit",
+      "ref_type": "official"
+    },
+    {
+      "id": "cudnn",
+      "en": "cuDNN",
+      "zh_meaning": "NVIDIA 的深度学习 GPU 加速库，框架底层都在调它",
+      "zh_homophone": "库-D-N-N",
+      "category": "gpu",
+      "tags": [
+        "nvidia"
+      ],
+      "note": "读作 koo-D-N-N（CUDA 的 cu + 逐字母 DNN）",
+      "tts_candidates": [
+        "cuDNN",
+        "cooda d n n",
+        "koo D N N"
+      ],
+      "audio": "/audio/cudnn-39f1df3f.mp3",
+      "ref_url": "https://developer.nvidia.com/cudnn",
+      "ref_type": "official",
+      "tts_text": "koo D N N"
+    },
+    {
+      "id": "transformer",
+      "en": "Transformer",
+      "zh_meaning": "几乎所有现代大模型的底层神经网络架构",
+      "zh_homophone": "穿斯福默",
+      "category": "model",
+      "ipa": "/trænsˈfɔːrmər/",
+      "tags": [
+        "架构"
+      ],
+      "audio": "/audio/transformer-0d0cfea8.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "attention",
+      "en": "Attention",
+      "zh_meaning": "Transformer 的核心机制，按相关性给信息加权",
+      "zh_homophone": "额田神",
+      "category": "model",
+      "ipa": "/əˈtenʃən/",
+      "tags": [
+        "架构"
+      ],
+      "audio": "/audio/attention-5a59816c.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "embedding",
+      "en": "Embedding",
+      "zh_meaning": "把文本或图像映射成稠密向量的表示",
+      "zh_homophone": "因贝丁",
+      "category": "model",
+      "ipa": "/ɪmˈbedɪŋ/",
+      "tags": [
+        "向量"
+      ],
+      "audio": "/audio/embedding-501707f7.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Word_embedding",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "tokenizer",
+      "en": "Tokenizer",
+      "zh_meaning": "把文本切成 token 的分词器，模型的输入第一关",
+      "zh_homophone": "头肯奈泽",
+      "category": "model",
+      "ipa": "/ˈtoʊkənaɪzər/",
+      "audio": "/audio/tokenizer-bf8fb425.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Lexical_analysis",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "moe",
+      "en": "MoE",
+      "zh_meaning": "混合专家，按需只激活部分参数以低成本放大模型",
+      "zh_homophone": "谋（Mixture of Experts）",
+      "category": "model",
+      "aliases": [
+        "Mixture of Experts",
+        "混合专家"
+      ],
+      "note": "读作「谋」(moh) 或逐字母 M-O-E 都有人用",
+      "tts_candidates": [
+        "MoE",
+        "moh",
+        "mo e"
+      ],
+      "audio": "/audio/moe-d2b76935.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Mixture_of_experts",
+      "ref_type": "wikipedia",
+      "tts_text": "moh"
+    },
+    {
+      "id": "mistral",
+      "en": "Mistral",
+      "zh_meaning": "法国 Mistral AI 的开源模型系列",
+      "zh_homophone": "米斯特拉尔",
+      "category": "model",
+      "ipa": "/mɪˈstrɑːl/",
+      "tags": [
+        "开源模型"
+      ],
+      "note": "源自法语（一种风名），重音偏后，读「米斯特拉尔」",
+      "tts_candidates": [
+        "Mistral",
+        "mistrahl",
+        "mee strahl"
+      ],
+      "audio": "/audio/mistral-ab47e5d0.mp3",
+      "ref_url": "https://mistral.ai",
+      "ref_type": "official"
+    },
+    {
+      "id": "qwen",
+      "en": "Qwen",
+      "zh_meaning": "阿里通义千问开源模型系列",
+      "zh_homophone": "群（近似）",
+      "category": "model",
+      "aliases": [
+        "通义千问"
+      ],
+      "tags": [
+        "阿里",
+        "开源模型"
+      ],
+      "note": "官方即「通义千问」；英文读音社区有 /kwɛn/ 与 /tʃwɛn/ 两种，未统一",
+      "tts_candidates": [
+        "Qwen",
+        "kwen",
+        "chwen"
+      ],
+      "audio": "/audio/qwen-8c177a85.mp3",
+      "ref_url": "https://github.com/QwenLM/Qwen",
+      "ref_type": "github",
+      "tts_text": "kwen"
+    },
+    {
+      "id": "llama",
+      "en": "Llama",
+      "zh_meaning": "Meta 开源大模型系列",
+      "zh_homophone": "拉马",
+      "category": "model",
+      "ipa": "/ˈlɑːmə/",
+      "tags": [
+        "meta",
+        "开源模型"
+      ],
+      "audio": "/audio/llama-4331d261.mp3",
+      "ref_url": "https://github.com/meta-llama/llama",
+      "ref_type": "github"
+    },
+    {
+      "id": "diffusion",
+      "en": "Diffusion",
+      "zh_meaning": "扩散模型，图像/视频生成的主流架构",
+      "zh_homophone": "迪福认",
+      "category": "model",
+      "ipa": "/dɪˈfjuːʒən/",
+      "tags": [
+        "生成式",
+        "图像"
+      ],
+      "audio": "/audio/diffusion-c97a0a8b.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "qlora",
+      "en": "QLoRA",
+      "zh_meaning": "量化版 LoRA，在 4-bit 量化模型上做轻量微调",
+      "zh_homophone": "Q-萝拉",
+      "category": "training",
+      "tags": [
+        "微调"
+      ],
+      "note": "读作 cue-萝拉（Q + LoRA），不是逐字母 Q-L-O-R-A",
+      "tts_candidates": [
+        "QLoRA",
+        "cue laura",
+        "q lora",
+        "kyoo lora"
+      ],
+      "audio": "/audio/qlora-3abf254a.mp3",
+      "ref_url": "https://github.com/artidoro/qlora",
+      "ref_type": "github",
+      "tts_text": "kyoo lora"
+    },
+    {
+      "id": "lora",
+      "en": "LoRA",
+      "zh_meaning": "低秩适配，最常用的大模型轻量微调方法",
+      "zh_homophone": "萝拉",
+      "category": "training",
+      "tags": [
+        "微调"
+      ],
+      "note": "Low-Rank Adaptation 缩写，读作「萝拉」，不要读成 L-O-R-A",
+      "tts_candidates": [
+        "LoRA",
+        "lora",
+        "laura",
+        "lowra"
+      ],
+      "audio": "/audio/lora-9f2fbc28.mp3",
+      "ref_url": "https://github.com/microsoft/LoRA",
+      "ref_type": "github"
+    },
+    {
+      "id": "rlhf",
+      "en": "RLHF",
+      "zh_meaning": "基于人类反馈的强化学习，对齐模型的主流方法",
+      "zh_homophone": "R-L-H-F（逐字母）",
+      "category": "training",
+      "aliases": [
+        "人类反馈强化学习"
+      ],
+      "note": "逐字母读 R-L-H-F，没有整词读法",
+      "audio": "/audio/rlhf-9fd5c646.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
+      "ref_type": "wikipedia",
+      "tts_candidates": [
+        "R L H F",
+        "RLHF"
+      ],
+      "tts_text": "R L H F"
+    },
+    {
+      "id": "dpo",
+      "en": "DPO",
+      "zh_meaning": "直接偏好优化，比 RLHF 更简单的对齐方法",
+      "zh_homophone": "D-P-O（逐字母）",
+      "category": "training",
+      "note": "逐字母读 D-P-O",
+      "audio": "/audio/dpo-e9711b77.mp3",
+      "ref_url": "https://github.com/eric-mitchell/direct-preference-optimization",
+      "ref_type": "github",
+      "tts_candidates": [
+        "D P O",
+        "DPO"
+      ],
+      "tts_text": "D P O"
+    },
+    {
+      "id": "sft",
+      "en": "SFT",
+      "zh_meaning": "监督微调，用标注数据继续训练模型",
+      "zh_homophone": "S-F-T（逐字母）",
+      "category": "training",
+      "aliases": [
+        "监督微调"
+      ],
+      "note": "逐字母读 S-F-T",
+      "audio": "/audio/sft-63b5b06d.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)",
+      "ref_type": "wikipedia",
+      "tts_candidates": [
+        "S F T",
+        "SFT"
+      ],
+      "tts_text": "S F T"
+    },
+    {
+      "id": "quantization",
+      "en": "Quantization",
+      "zh_meaning": "把权重降精度（如 4-bit）以省显存、提速",
+      "zh_homophone": "宽太制申",
+      "category": "training",
+      "ipa": "/ˌkwɑːntaɪˈzeɪʃən/",
+      "tags": [
+        "推理优化"
+      ],
+      "audio": "/audio/quantization-5fb7edc7.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "epoch",
+      "en": "Epoch",
+      "zh_meaning": "训练时完整过一遍数据集的轮次",
+      "zh_homophone": "诶剖克",
+      "category": "training",
+      "ipa": "/ˈepək/",
+      "note": "ML 圈常读「诶剖克」(EP-uhk)，也有人读 ee-pock，两种都听得到",
+      "tts_candidates": [
+        "Epoch",
+        "epuck",
+        "ee pock"
+      ],
+      "audio": "/audio/epoch-db9f1fc3.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Epoch",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "flashattention",
+      "en": "FlashAttention",
+      "zh_meaning": "省显存、加速的 Attention 算子实现",
+      "zh_homophone": "弗莱什-额田神",
+      "category": "inference",
+      "tags": [
+        "推理优化"
+      ],
+      "audio": "/audio/flashattention-462c95e8.mp3",
+      "ref_url": "https://github.com/Dao-AILab/flash-attention",
+      "ref_type": "github"
+    },
+    {
+      "id": "vllm",
+      "en": "vLLM",
+      "zh_meaning": "高吞吐的大模型推理服务框架（PagedAttention）",
+      "zh_homophone": "V-L-L-M（逐字母）",
+      "category": "inference",
+      "note": "逐字母读 V-L-L-M",
+      "tts_candidates": [
+        "vLLM",
+        "vee l l m",
+        "V L L M"
+      ],
+      "audio": "/audio/vllm-5168e4ea.mp3",
+      "ref_url": "https://github.com/vllm-project/vllm",
+      "ref_type": "github",
+      "tts_text": "V L L M"
+    },
+    {
+      "id": "tensorrt",
+      "en": "TensorRT",
+      "zh_meaning": "NVIDIA 的推理优化编译器与运行时",
+      "zh_homophone": "田搜-R-T",
+      "category": "inference",
+      "tags": [
+        "nvidia"
+      ],
+      "note": "读作 Tensor-R-T",
+      "tts_candidates": [
+        "TensorRT",
+        "tensor r t",
+        "Tensor R T"
+      ],
+      "audio": "/audio/tensorrt-d6246b3e.mp3",
+      "ref_url": "https://github.com/NVIDIA/TensorRT",
+      "ref_type": "github",
+      "tts_text": "Tensor R T"
+    },
+    {
+      "id": "onnx",
+      "en": "ONNX",
+      "zh_meaning": "跨框架的开放神经网络模型交换格式",
+      "zh_homophone": "奥尼克斯",
+      "category": "inference",
+      "note": "读作「奥尼克斯」(ON-nix，像 onyx)，不是逐字母 O-N-N-X",
+      "tts_candidates": [
+        "ONNX",
+        "onyx",
+        "on nix",
+        "onnix"
+      ],
+      "audio": "/audio/onnx-63aaf5f6.mp3",
+      "ref_url": "https://github.com/onnx/onnx",
+      "ref_type": "github",
+      "tts_text": "onnix"
+    },
+    {
+      "id": "kv-cache",
+      "en": "KV Cache",
+      "zh_meaning": "缓存注意力的键值，避免重复计算、加速生成",
+      "zh_homophone": "K-V-卡什",
+      "category": "inference",
+      "note": "读 K-V cache，cache 读「卡什」(cash)，不是「ca-chee」",
+      "audio": "/audio/kv-cache-15781519.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+      "ref_type": "wikipedia",
+      "tts_candidates": [
+        "K V cash",
+        "KV Cache"
+      ],
+      "tts_text": "K V cash"
+    },
+    {
+      "id": "triton",
+      "en": "Triton",
+      "zh_meaning": "GPU kernel 编程语言 / NVIDIA 推理服务器（同名两物）",
+      "zh_homophone": "踹疼",
+      "category": "inference",
+      "ipa": "/ˈtraɪtən/",
+      "tags": [
+        "nvidia",
+        "gpu"
+      ],
+      "audio": "/audio/triton-ca726778.mp3",
+      "ref_url": "https://github.com/triton-lang/triton",
+      "ref_type": "github"
+    },
+    {
+      "id": "kubernetes",
+      "en": "Kubernetes",
+      "zh_meaning": "容器编排系统，云原生部署的事实标准",
+      "zh_homophone": "库伯内提斯",
+      "category": "infra",
+      "aliases": [
+        "k8s"
+      ],
+      "tags": [
+        "云原生",
+        "容器"
+      ],
+      "note": "重音在 ber；常简称 k8s（kay-eights）",
+      "audio": "/audio/kubernetes-d0f0a24b.mp3",
+      "ref_url": "https://github.com/kubernetes/kubernetes",
+      "ref_type": "github"
+    },
+    {
+      "id": "kubectl",
+      "en": "kubectl",
+      "zh_meaning": "Kubernetes 的命令行客户端",
+      "zh_homophone": "cube-控逃（cube control）",
+      "category": "infra",
+      "note": "社区读法有 cube-control / cube-cuttle / kube-C-T-L 三种，官方倾向 cube-control",
+      "tts_candidates": [
+        "kubectl",
+        "cube control",
+        "cube cuttle"
+      ],
+      "audio": "/audio/kubectl-23e408aa.mp3",
+      "ref_url": "https://github.com/kubernetes/kubectl",
+      "ref_type": "github",
+      "tts_text": "cube control"
+    },
+    {
+      "id": "nginx",
+      "en": "nginx",
+      "zh_meaning": "高性能 Web 服务器与反向代理",
+      "zh_homophone": "恩静-埃克斯（engine X）",
+      "category": "infra",
+      "note": "读作 engine-X，不是按字母拼",
+      "tts_candidates": [
+        "nginx",
+        "engine x",
+        "enginex",
+        "engine X"
+      ],
+      "audio": "/audio/nginx-a0500a08.mp3",
+      "ref_url": "https://nginx.org",
+      "ref_type": "official",
+      "tts_text": "engine X"
+    },
+    {
+      "id": "daemon",
+      "en": "Daemon",
+      "zh_meaning": "后台常驻进程（如 dockerd）",
+      "zh_homophone": "滴萌",
+      "category": "infra",
+      "ipa": "/ˈdiːmən/",
+      "note": "读作 dee-mun，不是 day-mon",
+      "tts_candidates": [
+        "Daemon",
+        "deemun",
+        "deemon"
+      ],
+      "audio": "/audio/daemon-8da8b21d.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Daemon_(computing)",
+      "ref_type": "wikipedia",
+      "tts_text": "deemun"
+    },
+    {
+      "id": "grafana",
+      "en": "Grafana",
+      "zh_meaning": "最流行的指标可视化与监控面板",
+      "zh_homophone": "格拉法纳",
+      "category": "infra",
+      "ipa": "/ɡrəˈfɑːnə/",
+      "tags": [
+        "监控"
+      ],
+      "note": "官方读「格拉法纳」(gra-FAH-na)",
+      "tts_candidates": [
+        "Grafana",
+        "grafahna"
+      ],
+      "audio": "/audio/grafana-7c8048c1.mp3",
+      "ref_url": "https://github.com/grafana/grafana",
+      "ref_type": "github"
+    },
+    {
+      "id": "etcd",
+      "en": "etcd",
+      "zh_meaning": "Kubernetes 用的分布式键值存储",
+      "zh_homophone": "et-see-dee",
+      "category": "infra",
+      "note": "官方读 et-see-dee（取自 /etc 目录 + distributed），不是 etc-d",
+      "tts_candidates": [
+        "etcd",
+        "et c d",
+        "etsy d",
+        "et see dee"
+      ],
+      "audio": "/audio/etcd-98dc0cf9.mp3",
+      "ref_url": "https://github.com/etcd-io/etcd",
+      "ref_type": "github",
+      "tts_text": "et see dee"
+    },
+    {
+      "id": "ceph",
+      "en": "Ceph",
+      "zh_meaning": "开源分布式存储系统",
+      "zh_homophone": "赛夫",
+      "category": "infra",
+      "ipa": "/ˈsɛf/",
+      "note": "读作「赛夫」(seff)",
+      "tts_candidates": [
+        "Ceph",
+        "seff"
+      ],
+      "audio": "/audio/ceph-62002a4f.mp3",
+      "ref_url": "https://github.com/ceph/ceph",
+      "ref_type": "github",
+      "tts_text": "seff"
+    },
+    {
+      "id": "rag",
+      "en": "RAG",
+      "zh_meaning": "检索增强生成，给大模型外挂知识库",
+      "zh_homophone": "拉格",
+      "category": "rag",
+      "tags": [
+        "检索"
+      ],
+      "note": "当一个单词读（rag），不逐字母 R-A-G",
+      "tts_candidates": [
+        "RAG",
+        "rag"
+      ],
+      "audio": "/audio/rag-01816240.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "faiss",
+      "en": "Faiss",
+      "zh_meaning": "Facebook 开源的高效向量检索库",
+      "zh_homophone": "费斯",
+      "category": "rag",
+      "tags": [
+        "向量"
+      ],
+      "note": "Facebook AI Similarity Search；社区读法有「face」与「fice」两种",
+      "tts_candidates": [
+        "Faiss",
+        "face",
+        "fice"
+      ],
+      "audio": "/audio/faiss-cf1c8460.mp3",
+      "ref_url": "https://github.com/facebookresearch/faiss",
+      "ref_type": "github",
+      "tts_text": "face"
+    },
+    {
+      "id": "pinecone",
+      "en": "Pinecone",
+      "zh_meaning": "托管式向量数据库服务",
+      "zh_homophone": "拍恩-寇恩",
+      "category": "rag",
+      "ipa": "/ˈpaɪnkoʊn/",
+      "tags": [
+        "向量"
+      ],
+      "audio": "/audio/pinecone-a1f42911.mp3",
+      "ref_url": "https://www.pinecone.io",
+      "ref_type": "official"
+    },
+    {
+      "id": "langchain",
+      "en": "LangChain",
+      "zh_meaning": "最流行的 LLM 应用编排框架之一",
+      "zh_homophone": "朗-链",
+      "category": "agent",
+      "tags": [
+        "框架",
+        "编排"
+      ],
+      "audio": "/audio/langchain-25527298.mp3",
+      "ref_url": "https://github.com/langchain-ai/langchain",
+      "ref_type": "github"
+    },
+    {
+      "id": "llamaindex",
+      "en": "LlamaIndex",
+      "zh_meaning": "面向 RAG 的数据接入与索引框架",
+      "zh_homophone": "拉马-引得克斯",
+      "category": "agent",
+      "tags": [
+        "框架",
+        "rag"
+      ],
+      "audio": "/audio/llamaindex-af7fe85d.mp3",
+      "ref_url": "https://github.com/run-llama/llama_index",
+      "ref_type": "github"
+    },
+    {
+      "id": "agentic",
+      "en": "Agentic",
+      "zh_meaning": "让模型自主规划、调用工具完成任务的范式",
+      "zh_homophone": "诶-真踢克",
+      "category": "agent",
+      "ipa": "/eɪˈdʒentɪk/",
+      "note": "读「诶-真踢克」(ay-JEN-tik)",
+      "tts_candidates": [
+        "Agentic",
+        "ay jentic"
+      ],
+      "audio": "/audio/agentic-137a279a.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/AI_agent",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "mcp",
+      "en": "MCP",
+      "zh_meaning": "模型上下文协议，给 Agent 接外部工具/数据的标准",
+      "zh_homophone": "M-C-P（逐字母）",
+      "category": "agent",
+      "aliases": [
+        "Model Context Protocol"
+      ],
+      "note": "逐字母读 M-C-P",
+      "audio": "/audio/mcp-5badfa44.mp3",
+      "ref_url": "https://modelcontextprotocol.io",
+      "ref_type": "official",
+      "tts_candidates": [
+        "M C P",
+        "MCP"
+      ],
+      "tts_text": "M C P"
+    },
+    {
+      "id": "ollama",
+      "en": "Ollama",
+      "zh_meaning": "本地一键跑开源大模型的工具",
+      "zh_homophone": "欧拉马",
+      "category": "tooling",
+      "ipa": "/oʊˈlɑːmə/",
+      "note": "读「欧-拉-马」(oh-LAH-mah)",
+      "tts_candidates": [
+        "Ollama",
+        "ohlahma",
+        "oh lah ma"
+      ],
+      "audio": "/audio/ollama-df172241.mp3",
+      "ref_url": "https://github.com/ollama/ollama",
+      "ref_type": "github"
+    },
+    {
+      "id": "huggingface",
+      "en": "Hugging Face",
+      "zh_meaning": "最大的开源模型与数据集社区平台",
+      "zh_homophone": "哈金-费斯",
+      "category": "tooling",
+      "tags": [
+        "平台"
+      ],
+      "audio": "/audio/huggingface-3b42d1db.mp3",
+      "ref_url": "https://huggingface.co",
+      "ref_type": "official"
+    },
+    {
+      "id": "regex",
+      "en": "Regex",
+      "zh_meaning": "正则表达式（regular expression）的简称",
+      "zh_homophone": "瑞-杰克斯 / 瑞-给克斯",
+      "category": "tooling",
+      "note": "g 软读「瑞-杰克斯」(REJ-ex) 与硬读「瑞-给克斯」(REG-ex) 两派并存",
+      "tts_candidates": [
+        "Regex",
+        "rejex",
+        "regg ex"
+      ],
+      "audio": "/audio/regex-464e6d9d.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Regular_expression",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "sota",
+      "en": "SOTA",
+      "zh_meaning": "State of the Art，当前最佳水平",
+      "zh_homophone": "搜塔",
+      "category": "concept",
+      "note": "口语常读作 so-ta；也有人逐字母 S-O-T-A",
+      "tts_candidates": [
+        "SOTA",
+        "sota",
+        "so ta"
+      ],
+      "audio": "/audio/sota-948fff11.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/State_of_the_art",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "vibe-coding",
+      "en": "Vibe Coding",
+      "zh_meaning": "凭感觉让 AI 写代码的开发方式，2025 年流行词",
+      "zh_homophone": "外伯-寇丁",
+      "category": "concept",
+      "tags": [
+        "2025热词",
+        "AI编程"
+      ],
+      "audio": "/audio/vibe-coding-737860ff.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Vibe_coding",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "hallucination",
+      "en": "Hallucination",
+      "zh_meaning": "模型一本正经地编造不实内容",
+      "zh_homophone": "哈鲁西内申",
+      "category": "concept",
+      "ipa": "/həˌluːsɪˈneɪʃən/",
+      "audio": "/audio/hallucination-edbc5870.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "deprecated",
+      "en": "Deprecated",
+      "zh_meaning": "（接口/功能）已不推荐使用、将被废弃",
+      "zh_homophone": "戴普日凯特",
+      "category": "concept",
+      "ipa": "/ˈdeprəkeɪtɪd/",
+      "note": "读「戴普日-凯踢德」(DEP-ri-kay-tid)，常被误读为 de-PRE-cated",
+      "tts_candidates": [
+        "Deprecated",
+        "depprecated"
+      ],
+      "audio": "/audio/deprecated-6671069b.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Deprecation",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "cache",
+      "en": "Cache",
+      "zh_meaning": "缓存",
+      "zh_homophone": "卡什",
+      "category": "concept",
+      "ipa": "/kæʃ/",
+      "note": "读「卡什」(cash)，不是「ca-chee」也不是「cash-ay」",
+      "tts_candidates": [
+        "Cache",
+        "cash"
+      ],
+      "audio": "/audio/cache-699c2334.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Cache_(computing)",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "schema",
+      "en": "Schema",
+      "zh_meaning": "数据的结构定义 / 模式",
+      "zh_homophone": "斯基马",
+      "category": "concept",
+      "ipa": "/ˈskiːmə/",
+      "note": "读「斯基马」(SKEE-ma)",
+      "tts_candidates": [
+        "Schema",
+        "skeema",
+        "skee ma"
+      ],
+      "audio": "/audio/schema-28981a95.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Database_schema",
+      "ref_type": "wikipedia"
+    },
+    {
+      "id": "async",
+      "en": "Async",
+      "zh_meaning": "异步（asynchronous 的简称）",
+      "zh_homophone": "诶-辛克",
+      "category": "concept",
+      "note": "常读「诶-辛克」(AY-sink)，也有人读 a-sink",
+      "tts_candidates": [
+        "Async",
+        "ay sink",
+        "ace ink"
+      ],
+      "audio": "/audio/async-91df96f9.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)",
+      "ref_type": "wikipedia",
+      "tts_text": "ay sink"
+    },
+    {
+      "id": "gui",
+      "en": "GUI",
+      "zh_meaning": "图形用户界面",
+      "zh_homophone": "古异（gooey）",
+      "category": "concept",
+      "note": "口语常读「古异」(gooey)，也有人逐字母 G-U-I",
+      "tts_candidates": [
+        "GUI",
+        "gooey",
+        "g u i"
+      ],
+      "audio": "/audio/gui-84fa5ab5.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/Graphical_user_interface",
+      "ref_type": "wikipedia",
+      "tts_text": "gooey"
+    },
+    {
+      "id": "sql",
+      "en": "SQL",
+      "zh_meaning": "结构化查询语言，关系数据库的通用语言",
+      "zh_homophone": "西扣（sequel）/ S-Q-L",
+      "category": "concept",
+      "note": "「sequel」(西扣) 与逐字母 S-Q-L 两派经久不息，官方原读 sequel",
+      "tts_candidates": [
+        "SQL",
+        "sequel",
+        "s q l"
+      ],
+      "audio": "/audio/sql-c71d72c3.mp3",
+      "ref_url": "https://en.wikipedia.org/wiki/SQL",
+      "ref_type": "wikipedia",
+      "tts_text": "sequel"
+    },
+    {
+      "id": "cron",
+      "en": "cron",
+      "zh_meaning": "按时间表自动触发的定时任务调度",
+      "zh_homophone": "克朗",
+      "category": "infra",
+      "ipa": "/krɒn/",
+      "tts_candidates": [
+        "cron",
+        "kron"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Cron",
+      "ref_type": "wikipedia",
+      "audio": "/audio/cron-a37593ae.mp3"
+    },
+    {
+      "id": "gelu",
+      "en": "GELU",
+      "zh_meaning": "高斯误差线性单元，平滑激活函数",
+      "zh_homophone": "格卢",
+      "category": "model",
+      "tts_candidates": [
+        "gay loo",
+        "geh loo",
+        "GELU"
+      ],
+      "tts_text": "geh loo",
+      "ref_url": "https://pytorch.org/docs/stable/generated/torch.nn.GELU.html",
+      "ref_type": "official",
+      "audio": "/audio/gelu-31155dda.mp3"
+    },
+    {
+      "id": "gqa",
+      "en": "GQA",
+      "zh_meaning": "分组查询注意力，省 KV 缓存显存",
+      "zh_homophone": "吉Q诶",
+      "category": "model",
+      "tts_candidates": [
+        "G Q A",
+        "GQA"
+      ],
+      "tts_text": "G Q A",
+      "ref_url": "https://arxiv.org/abs/2305.13245",
+      "ref_type": "official",
+      "audio": "/audio/gqa-96154d0d.mp3"
+    },
+    {
+      "id": "logits",
+      "en": "Logits",
+      "zh_meaning": "softmax 前的原始打分向量",
+      "zh_homophone": "楼吉茨",
+      "category": "concept",
+      "ipa": "/ˈloʊdʒɪts/",
+      "tts_candidates": [
+        "loh jits",
+        "low jits",
+        "Logits"
+      ],
+      "tts_text": "low jits",
+      "ref_url": "https://en.wikipedia.org/wiki/Logit",
+      "ref_type": "wikipedia",
+      "audio": "/audio/logits-593bedf8.mp3"
+    },
+    {
+      "id": "perplexity",
+      "en": "Perplexity",
+      "zh_meaning": "困惑度，衡量语言模型预测能力",
+      "zh_homophone": "帕普莱克西提",
+      "category": "concept",
+      "ipa": "/pərˈpleksɪti/",
+      "tts_candidates": [
+        "per plex i ty",
+        "Perplexity"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Perplexity",
+      "ref_type": "wikipedia",
+      "audio": "/audio/perplexity-65a54d82.mp3"
+    },
+    {
+      "id": "rope",
+      "en": "RoPE",
+      "zh_meaning": "旋转位置编码",
+      "zh_homophone": "肉普",
+      "category": "model",
+      "ipa": "/roʊp/",
+      "tts_candidates": [
+        "rope",
+        "RoPE"
+      ],
+      "tts_text": "rope",
+      "ref_url": "https://github.com/ZhuiyiTechnology/roformer",
+      "ref_type": "github",
+      "audio": "/audio/rope-97502229.mp3"
+    },
+    {
+      "id": "swiglu",
+      "en": "SwiGLU",
+      "zh_meaning": "Transformer 前馈层门控激活函数",
+      "zh_homophone": "斯威格鲁",
+      "category": "model",
+      "tts_candidates": [
+        "swee gloo",
+        "swi gloo",
+        "SwiGLU"
+      ],
+      "tts_text": "swee gloo",
+      "ref_url": "https://arxiv.org/abs/2002.05202",
+      "ref_type": "official",
+      "audio": "/audio/swiglu-7c07ed91.mp3"
+    },
+    {
+      "id": "a11y",
+      "en": "a11y",
+      "zh_meaning": "无障碍，accessibility 的数字缩写",
+      "zh_homophone": "阿克塞西比利提",
+      "category": "concept",
+      "tts_candidates": [
+        "accessibility",
+        "a11y"
+      ],
+      "tts_text": "accessibility",
+      "ref_url": "https://en.wikipedia.org/wiki/Computer_accessibility",
+      "ref_type": "wikipedia",
+      "audio": "/audio/a11y-9e58298b.mp3"
+    },
+    {
+      "id": "ablation",
+      "en": "Ablation",
+      "zh_meaning": "消融实验，逐一移除组件看影响",
+      "zh_homophone": "阿布雷申",
+      "category": "concept",
+      "ipa": "/əˈbleɪʃən/",
+      "tts_candidates": [
+        "ab lay shun",
+        "Ablation"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Ablation_(artificial_intelligence)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/ablation-3549eab7.mp3"
+    },
+    {
+      "id": "adamw",
+      "en": "AdamW",
+      "zh_meaning": "带权重衰减的 Adam 优化器",
+      "zh_homophone": "亚当达不溜",
+      "category": "training",
+      "tts_candidates": [
+        "adam W",
+        "Adam W",
+        "AdamW"
+      ],
+      "tts_text": "Adam W",
+      "ref_url": "https://pytorch.org/docs/stable/generated/torch.optim.AdamW.html",
+      "ref_type": "official",
+      "audio": "/audio/adamw-aefb8511.mp3"
+    },
+    {
+      "id": "ansi",
+      "en": "ANSI",
+      "zh_meaning": "终端控制与转义码标准",
+      "zh_homophone": "安西",
+      "category": "concept",
+      "ipa": "/ˈænsi/",
+      "tts_candidates": [
+        "an see",
+        "ANSI"
+      ],
+      "tts_text": "an see",
+      "ref_url": "https://en.wikipedia.org/wiki/ANSI_escape_code",
+      "ref_type": "wikipedia",
+      "audio": "/audio/ansi-01edb360.mp3"
+    },
+    {
+      "id": "anthropic",
+      "en": "Anthropic",
+      "zh_meaning": "Claude 背后的 AI 公司",
+      "zh_homophone": "安斯罗皮克",
+      "category": "model",
+      "ipa": "/ænˈθrɒpɪk/",
+      "tts_candidates": [
+        "an throp ik",
+        "Anthropic"
+      ],
+      "ref_url": "https://www.anthropic.com",
+      "ref_type": "official",
+      "audio": "/audio/anthropic-6b7c46e3.mp3"
+    },
+    {
+      "id": "ast",
+      "en": "AST",
+      "zh_meaning": "抽象语法树",
+      "zh_homophone": "诶S提",
+      "category": "concept",
+      "tts_candidates": [
+        "A S T",
+        "AST"
+      ],
+      "tts_text": "A S T",
+      "ref_url": "https://en.wikipedia.org/wiki/Abstract_syntax_tree",
+      "ref_type": "wikipedia",
+      "audio": "/audio/ast-ede5cfe3.mp3"
+    },
+    {
+      "id": "awq",
+      "en": "AWQ",
+      "zh_meaning": "激活感知权重量化，低比特压缩",
+      "zh_homophone": "诶达不溜Q",
+      "category": "inference",
+      "tts_candidates": [
+        "A W Q",
+        "AWQ"
+      ],
+      "tts_text": "A W Q",
+      "ref_url": "https://github.com/mit-han-lab/llm-awq",
+      "ref_type": "github",
+      "audio": "/audio/awq-ab65d674.mp3"
+    },
+    {
+      "id": "azure",
+      "en": "Azure",
+      "zh_meaning": "微软云平台",
+      "zh_homophone": "阿热",
+      "category": "infra",
+      "ipa": "/ˈæʒər/",
+      "tts_candidates": [
+        "azzher",
+        "azh er",
+        "Azure"
+      ],
+      "tts_text": "azh er",
+      "ref_url": "https://azure.microsoft.com",
+      "ref_type": "official",
+      "audio": "/audio/azure-ba221405.mp3"
+    },
+    {
+      "id": "backpressure",
+      "en": "Backpressure",
+      "zh_meaning": "背压，下游过载时反向限流",
+      "zh_homophone": "巴克普雷舍",
+      "category": "concept",
+      "ipa": "/ˈbækˌpreʃər/",
+      "ref_url": "https://en.wikipedia.org/wiki/Reactive_Streams",
+      "ref_type": "wikipedia",
+      "audio": "/audio/backpressure-eedd3795.mp3"
+    },
+    {
+      "id": "bart",
+      "en": "BART",
+      "zh_meaning": "去噪自编码的序列到序列预训练模型",
+      "zh_homophone": "巴特",
+      "category": "model",
+      "ipa": "/bɑːrt/",
+      "tts_candidates": [
+        "bart",
+        "BART"
+      ],
+      "ref_url": "https://github.com/facebookresearch/fairseq/tree/main/examples/bart",
+      "ref_type": "github",
+      "audio": "/audio/bart-436aeb5b.mp3"
+    },
+    {
+      "id": "bcrypt",
+      "en": "bcrypt",
+      "zh_meaning": "密码加盐哈希算法",
+      "zh_homophone": "比克瑞普特",
+      "category": "infra",
+      "tts_candidates": [
+        "b crypt",
+        "bee crypt",
+        "bcrypt"
+      ],
+      "tts_text": "bee crypt",
+      "ref_url": "https://en.wikipedia.org/wiki/Bcrypt",
+      "ref_type": "wikipedia",
+      "audio": "/audio/bcrypt-b3a0bd83.mp3"
+    },
+    {
+      "id": "bearer",
+      "en": "Bearer",
+      "zh_meaning": "HTTP 鉴权头里的令牌前缀",
+      "zh_homophone": "贝尔瑞",
+      "category": "infra",
+      "ipa": "/ˈbɛərər/",
+      "tts_candidates": [
+        "bearer",
+        "Bearer"
+      ],
+      "ref_url": "https://datatracker.ietf.org/doc/html/rfc6750",
+      "ref_type": "official",
+      "audio": "/audio/bearer-fba0cb23.mp3"
+    },
+    {
+      "id": "bert",
+      "en": "BERT",
+      "zh_meaning": "双向编码器预训练语言模型",
+      "zh_homophone": "伯特",
+      "category": "model",
+      "ipa": "/bɜːrt/",
+      "tts_candidates": [
+        "bert",
+        "BERT"
+      ],
+      "ref_url": "https://github.com/google-research/bert",
+      "ref_type": "github",
+      "audio": "/audio/bert-deed3006.mp3"
+    },
+    {
+      "id": "bge",
+      "en": "BGE",
+      "zh_meaning": "智源开源的文本嵌入模型",
+      "zh_homophone": "比鸡伊",
+      "category": "rag",
+      "tts_candidates": [
+        "B G E",
+        "BGE"
+      ],
+      "tts_text": "B G E",
+      "ref_url": "https://github.com/FlagOpen/FlagEmbedding",
+      "ref_type": "github",
+      "audio": "/audio/bge-66f9aab9.mp3"
+    },
+    {
+      "id": "bm25",
+      "en": "BM25",
+      "zh_meaning": "经典关键词检索打分算法",
+      "zh_homophone": "比埃姆二十五",
+      "category": "rag",
+      "tts_candidates": [
+        "B M 25",
+        "BM25"
+      ],
+      "tts_text": "B M 25",
+      "ref_url": "https://en.wikipedia.org/wiki/Okapi_BM25",
+      "ref_type": "wikipedia",
+      "audio": "/audio/bm25-350bb79c.mp3"
+    },
+    {
+      "id": "bpe",
+      "en": "BPE",
+      "zh_meaning": "字节对编码分词算法",
+      "zh_homophone": "比皮伊",
+      "category": "tooling",
+      "tts_candidates": [
+        "B P E",
+        "BPE"
+      ],
+      "tts_text": "B P E",
+      "ref_url": "https://en.wikipedia.org/wiki/Byte_pair_encoding",
+      "ref_type": "wikipedia",
+      "audio": "/audio/bpe-a8e7a95b.mp3"
+    },
+    {
+      "id": "bun",
+      "en": "Bun",
+      "zh_meaning": "快速 JS 运行时与打包器",
+      "zh_homophone": "邦",
+      "category": "tooling",
+      "ipa": "/bʌn/",
+      "ref_url": "https://github.com/oven-sh/bun",
+      "ref_type": "github",
+      "audio": "/audio/bun-9bc941f8.mp3"
+    },
+    {
+      "id": "calibration",
+      "en": "Calibration",
+      "zh_meaning": "校准：置信度与真实准确率对齐",
+      "zh_homophone": "卡利布瑞申",
+      "category": "concept",
+      "ipa": "/ˌkælɪˈbreɪʃən/",
+      "tts_candidates": [
+        "cal i bray shun",
+        "Calibration"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Calibration_(statistics)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/calibration-460de277.mp3"
+    },
+    {
+      "id": "canonical",
+      "en": "Canonical",
+      "zh_meaning": "规范或标准形式",
+      "zh_homophone": "卡农尼科",
+      "category": "tooling",
+      "ipa": "/kəˈnɒnɪkəl/",
+      "tts_candidates": [
+        "ca non i cal",
+        "Canonical"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Canonical_form",
+      "ref_type": "wikipedia",
+      "audio": "/audio/canonical-2978e2ad.mp3"
+    },
+    {
+      "id": "chroma",
+      "en": "Chroma",
+      "zh_meaning": "轻量本地向量数据库",
+      "zh_homophone": "克罗马",
+      "category": "rag",
+      "ipa": "/ˈkroʊmə/",
+      "tts_candidates": [
+        "kroh ma",
+        "Chroma"
+      ],
+      "ref_url": "https://github.com/chroma-core/chroma",
+      "ref_type": "github",
+      "audio": "/audio/chroma-d2604efd.mp3"
+    },
+    {
+      "id": "chroot",
+      "en": "chroot",
+      "zh_meaning": "改变根目录的隔离机制",
+      "zh_homophone": "吃如特",
+      "category": "infra",
+      "tts_candidates": [
+        "change root",
+        "cha root",
+        "chroot"
+      ],
+      "tts_text": "cha root",
+      "ref_url": "https://en.wikipedia.org/wiki/Chroot",
+      "ref_type": "wikipedia",
+      "audio": "/audio/chroot-82fb6503.mp3"
+    },
+    {
+      "id": "closure",
+      "en": "Closure",
+      "zh_meaning": "闭包，捕获外层变量的函数",
+      "zh_homophone": "克洛热",
+      "category": "concept",
+      "ipa": "/ˈkloʊʒər/",
+      "tts_candidates": [
+        "clozher",
+        "Closure"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Closure_(computer_programming)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/closure-973f428d.mp3"
+    },
+    {
+      "id": "codex",
+      "en": "Codex",
+      "zh_meaning": "OpenAI 代码生成模型及 CLI",
+      "zh_homophone": "扣德克斯",
+      "category": "model",
+      "ipa": "/ˈkoʊdɛks/",
+      "tts_candidates": [
+        "co decks",
+        "Codex"
+      ],
+      "ref_url": "https://github.com/openai/codex",
+      "ref_type": "github",
+      "audio": "/audio/codex-20f4d77a.mp3"
+    },
+    {
+      "id": "cohere",
+      "en": "Cohere",
+      "zh_meaning": "提供嵌入与重排模型的厂商",
+      "zh_homophone": "科希尔",
+      "category": "model",
+      "ipa": "/koʊˈhɪər/",
+      "tts_candidates": [
+        "koh heer",
+        "Cohere"
+      ],
+      "ref_url": "https://cohere.com",
+      "ref_type": "official",
+      "audio": "/audio/cohere-101ecd4d.mp3"
+    },
+    {
+      "id": "colbert",
+      "en": "ColBERT",
+      "zh_meaning": "基于晚交互的检索模型",
+      "zh_homophone": "科尔伯特",
+      "category": "rag",
+      "tts_candidates": [
+        "coal bert",
+        "ColBERT"
+      ],
+      "tts_text": "coal bert",
+      "ref_url": "https://github.com/stanford-futuredata/ColBERT",
+      "ref_type": "github",
+      "audio": "/audio/colbert-3b6f42bd.mp3"
+    },
+    {
+      "id": "coroutine",
+      "en": "Coroutine",
+      "zh_meaning": "可挂起恢复的协作式执行单元",
+      "zh_homophone": "寇路廷",
+      "category": "concept",
+      "ipa": "/ˌkoʊruːˈtiːn/",
+      "tts_candidates": [
+        "co routine",
+        "Coroutine"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Coroutine",
+      "ref_type": "wikipedia",
+      "audio": "/audio/coroutine-7c0313ae.mp3"
+    },
+    {
+      "id": "corpus",
+      "en": "Corpus",
+      "zh_meaning": "用于训练或检索的文本语料集合",
+      "zh_homophone": "寇帕斯",
+      "category": "concept",
+      "ipa": "/ˈkɔːrpəs/",
+      "tts_candidates": [
+        "kor pus",
+        "Corpus"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Text_corpus",
+      "ref_type": "wikipedia",
+      "audio": "/audio/corpus-705b3887.mp3"
+    },
+    {
+      "id": "csrf",
+      "en": "CSRF",
+      "zh_meaning": "跨站请求伪造攻击",
+      "zh_homophone": "西瑟夫",
+      "category": "concept",
+      "tts_candidates": [
+        "sea surf",
+        "CSRF"
+      ],
+      "tts_text": "sea surf",
+      "ref_url": "https://en.wikipedia.org/wiki/Cross-site_request_forgery",
+      "ref_type": "wikipedia",
+      "audio": "/audio/csrf-57317593.mp3"
+    },
+    {
+      "id": "debounce",
+      "en": "Debounce",
+      "zh_meaning": "防抖：等停顿后才执行一次",
+      "zh_homophone": "迪邦斯",
+      "category": "concept",
+      "ipa": "/dɪˈbaʊns/",
+      "tts_candidates": [
+        "dee bounce",
+        "Debounce"
+      ],
+      "ref_url": "https://developer.mozilla.org/en-US/docs/Glossary/Debounce",
+      "ref_type": "official",
+      "audio": "/audio/debounce-b9c6361e.mp3"
+    },
+    {
+      "id": "deepseek",
+      "en": "DeepSeek",
+      "zh_meaning": "国产开源大模型与 API 提供方",
+      "zh_homophone": "迪普西克",
+      "category": "model",
+      "ref_url": "https://github.com/deepseek-ai",
+      "ref_type": "github",
+      "audio": "/audio/deepseek-789ca15e.mp3"
+    },
+    {
+      "id": "deterministic",
+      "en": "Deterministic",
+      "zh_meaning": "确定性：相同输入必得相同输出",
+      "zh_homophone": "迪特米尼斯提克",
+      "category": "concept",
+      "ipa": "/dɪˌtɜːrmɪˈnɪstɪk/",
+      "tts_candidates": [
+        "de ter min is tic",
+        "Deterministic"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Deterministic_algorithm",
+      "ref_type": "wikipedia",
+      "audio": "/audio/deterministic-e24f90de.mp3"
+    },
+    {
+      "id": "distilbert",
+      "en": "DistilBERT",
+      "zh_meaning": "蒸馏压缩的轻量版 BERT",
+      "zh_homophone": "迪斯提尔伯特",
+      "category": "model",
+      "tts_candidates": [
+        "distil bert",
+        "DistilBERT"
+      ],
+      "tts_text": "distil bert",
+      "ref_url": "https://huggingface.co/distilbert/distilbert-base-uncased",
+      "ref_type": "official",
+      "audio": "/audio/distilbert-0c83f748.mp3"
+    },
+    {
+      "id": "drizzle",
+      "en": "Drizzle",
+      "zh_meaning": "TypeScript 类型安全 ORM",
+      "zh_homophone": "锥泽尔",
+      "category": "tooling",
+      "ipa": "/ˈdrɪzəl/",
+      "tts_candidates": [
+        "drizzle",
+        "Drizzle"
+      ],
+      "ref_url": "https://github.com/drizzle-team/drizzle-orm",
+      "ref_type": "github",
+      "audio": "/audio/drizzle-9307df50.mp3"
+    },
+    {
+      "id": "elo",
+      "en": "Elo",
+      "zh_meaning": "模型对战排名的等级分",
+      "zh_homophone": "伊洛",
+      "category": "concept",
+      "ipa": "/ˈiːloʊ/",
+      "tts_candidates": [
+        "ee loh",
+        "ee low",
+        "Elo"
+      ],
+      "tts_text": "ee low",
+      "ref_url": "https://en.wikipedia.org/wiki/Elo_rating_system",
+      "ref_type": "wikipedia",
+      "audio": "/audio/elo-a28e30e3.mp3"
+    },
+    {
+      "id": "envoy",
+      "en": "Envoy",
+      "zh_meaning": "云原生 L7 代理与边车",
+      "zh_homophone": "恩沃伊",
+      "category": "infra",
+      "ipa": "/ˈɛnvɔɪ/",
+      "tts_candidates": [
+        "en voy",
+        "Envoy"
+      ],
+      "ref_url": "https://github.com/envoyproxy/envoy",
+      "ref_type": "github",
+      "audio": "/audio/envoy-deca8e5a.mp3"
+    },
+    {
+      "id": "ephemeral",
+      "en": "Ephemeral",
+      "zh_meaning": "临时、短生命周期的",
+      "zh_homophone": "伊费摩罗",
+      "category": "concept",
+      "ipa": "/ɪˈfɛmərəl/",
+      "tts_candidates": [
+        "if fem er al",
+        "Ephemeral"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Ephemerality",
+      "ref_type": "wikipedia",
+      "audio": "/audio/ephemeral-8081d1d6.mp3"
+    },
+    {
+      "id": "esbuild",
+      "en": "esbuild",
+      "zh_meaning": "Go 写的高速 JS/TS 打包器",
+      "zh_homophone": "伊埃斯比尔德",
+      "category": "tooling",
+      "tts_candidates": [
+        "ee ess build",
+        "E S build",
+        "esbuild"
+      ],
+      "tts_text": "E S build",
+      "ref_url": "https://github.com/evanw/esbuild",
+      "ref_type": "github",
+      "audio": "/audio/esbuild-14c21f0d.mp3"
+    },
+    {
+      "id": "eslint",
+      "en": "ESLint",
+      "zh_meaning": "JavaScript 代码静态检查工具",
+      "zh_homophone": "伊埃斯林特",
+      "category": "tooling",
+      "tts_candidates": [
+        "e s lint",
+        "E S lint",
+        "ESLint"
+      ],
+      "tts_text": "E S lint",
+      "ref_url": "https://github.com/eslint/eslint",
+      "ref_type": "github",
+      "audio": "/audio/eslint-b9d073d8.mp3"
+    },
+    {
+      "id": "fastify",
+      "en": "Fastify",
+      "zh_meaning": "高性能 Node.js Web 框架",
+      "zh_homophone": "法斯特法伊",
+      "category": "tooling",
+      "ipa": "/ˈfæstɪfaɪ/",
+      "tts_candidates": [
+        "fast ih fy",
+        "fast if eye",
+        "Fastify"
+      ],
+      "tts_text": "fast if eye",
+      "ref_url": "https://github.com/fastify/fastify",
+      "ref_type": "github",
+      "audio": "/audio/fastify-8d3f7a8b.mp3"
+    },
+    {
+      "id": "flaky",
+      "en": "Flaky",
+      "zh_meaning": "时过时不过的不稳定测试",
+      "zh_homophone": "弗雷基",
+      "category": "concept",
+      "ipa": "/ˈfleɪki/",
+      "tts_candidates": [
+        "flay kee",
+        "Flaky"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Flaky_test",
+      "ref_type": "wikipedia",
+      "audio": "/audio/flaky-0366614a.mp3"
+    },
+    {
+      "id": "fsdp",
+      "en": "FSDP",
+      "zh_meaning": "PyTorch 全分片数据并行",
+      "zh_homophone": "艾府艾斯迪皮",
+      "category": "training",
+      "tts_candidates": [
+        "F S D P",
+        "FSDP"
+      ],
+      "tts_text": "F S D P",
+      "ref_url": "https://docs.pytorch.org/docs/stable/fsdp.html",
+      "ref_type": "official",
+      "audio": "/audio/fsdp-b953c145.mp3"
+    },
+    {
+      "id": "gemini",
+      "en": "Gemini",
+      "zh_meaning": "谷歌的多模态大语言模型",
+      "zh_homophone": "杰米奈",
+      "category": "model",
+      "ipa": "/ˈdʒɛmɪnaɪ/",
+      "tts_candidates": [
+        "jem in eye",
+        "Gemini"
+      ],
+      "ref_url": "https://deepmind.google/models/gemini/",
+      "ref_type": "official",
+      "audio": "/audio/gemini-a8369e1b.mp3"
+    },
+    {
+      "id": "gguf",
+      "en": "GGUF",
+      "zh_meaning": "llama.cpp 的模型量化文件格式",
+      "zh_homophone": "吉吉尤艾弗",
+      "category": "model",
+      "tts_candidates": [
+        "G G U F",
+        "GGUF"
+      ],
+      "tts_text": "G G U F",
+      "ref_url": "https://github.com/ggml-org/ggml/blob/master/docs/gguf.md",
+      "ref_type": "github",
+      "audio": "/audio/gguf-3f9005ed.mp3"
+    },
+    {
+      "id": "gpt",
+      "en": "GPT",
+      "zh_meaning": "自回归生成式预训练模型",
+      "zh_homophone": "吉皮提",
+      "category": "model",
+      "tts_candidates": [
+        "G P T",
+        "GPT"
+      ],
+      "tts_text": "G P T",
+      "ref_url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+      "ref_type": "wikipedia",
+      "audio": "/audio/gpt-dd99be1d.mp3"
+    },
+    {
+      "id": "gptq",
+      "en": "GPTQ",
+      "zh_meaning": "基于二阶信息的训练后量化",
+      "zh_homophone": "吉皮提丘",
+      "category": "inference",
+      "tts_candidates": [
+        "G P T Q",
+        "GPTQ"
+      ],
+      "tts_text": "G P T Q",
+      "ref_url": "https://github.com/IST-DASLab/gptq",
+      "ref_type": "github",
+      "audio": "/audio/gptq-f0b05b6b.mp3"
+    },
+    {
+      "id": "grpc",
+      "en": "gRPC",
+      "zh_meaning": "高性能跨语言 RPC 通信框架",
+      "zh_homophone": "吉阿尔皮西",
+      "category": "infra",
+      "tts_candidates": [
+        "jee R P C",
+        "G R P C",
+        "gRPC"
+      ],
+      "tts_text": "G R P C",
+      "ref_url": "https://github.com/grpc/grpc",
+      "ref_type": "github",
+      "audio": "/audio/grpc-eb786391.mp3"
+    },
+    {
+      "id": "gsm8k",
+      "en": "GSM8K",
+      "zh_meaning": "小学数学题推理评测基准",
+      "zh_homophone": "吉艾斯艾姆八K",
+      "category": "concept",
+      "tts_candidates": [
+        "G S M eight K",
+        "G S M 8 K",
+        "GSM8K"
+      ],
+      "tts_text": "G S M 8 K",
+      "ref_url": "https://github.com/openai/grade-school-math",
+      "ref_type": "github",
+      "audio": "/audio/gsm8k-882e991f.mp3"
+    },
+    {
+      "id": "harness",
+      "en": "Harness",
+      "zh_meaning": "评测脚手架/执行框架",
+      "zh_homophone": "哈尼斯",
+      "category": "tooling",
+      "ipa": "/ˈhɑːrnɪs/",
+      "tts_candidates": [
+        "har nis",
+        "Harness"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Test_harness",
+      "ref_type": "wikipedia",
+      "audio": "/audio/harness-5415a407.mp3"
+    },
+    {
+      "id": "hbm",
+      "en": "HBM",
+      "zh_meaning": "GPU 上的高带宽显存",
+      "zh_homophone": "艾奇比艾姆",
+      "category": "gpu",
+      "tts_candidates": [
+        "H B M",
+        "HBM"
+      ],
+      "tts_text": "H B M",
+      "ref_url": "https://en.wikipedia.org/wiki/High_Bandwidth_Memory",
+      "ref_type": "wikipedia",
+      "audio": "/audio/hbm-e810f17a.mp3"
+    },
+    {
+      "id": "hellaswag",
+      "en": "HellaSwag",
+      "zh_meaning": "常识推理评测基准",
+      "zh_homophone": "海拉斯瓦格",
+      "category": "concept",
+      "tts_candidates": [
+        "hella swag",
+        "HellaSwag"
+      ],
+      "tts_text": "hella swag",
+      "ref_url": "https://github.com/rowanz/hellaswag",
+      "ref_type": "github",
+      "audio": "/audio/hellaswag-eaad3bd8.mp3"
+    },
+    {
+      "id": "helm",
+      "en": "Helm",
+      "zh_meaning": "Kubernetes 应用包管理器",
+      "zh_homophone": "赫尔姆",
+      "category": "tooling",
+      "ipa": "/hɛlm/",
+      "ref_url": "https://github.com/helm/helm",
+      "ref_type": "github",
+      "audio": "/audio/helm-b982b0ab.mp3"
+    },
+    {
+      "id": "hessian",
+      "en": "Hessian",
+      "zh_meaning": "损失函数的二阶导数矩阵",
+      "zh_homophone": "赫西安",
+      "category": "training",
+      "ipa": "/ˈhɛsiən/",
+      "tts_candidates": [
+        "hesh un",
+        "Hessian"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Hessian_matrix",
+      "ref_type": "wikipedia",
+      "audio": "/audio/hessian-0fd25157.mp3"
+    },
+    {
+      "id": "heuristic",
+      "en": "Heuristic",
+      "zh_meaning": "启发式，靠经验规则判断",
+      "zh_homophone": "休瑞斯提克",
+      "category": "concept",
+      "ipa": "/hjʊˈrɪstɪk/",
+      "tts_candidates": [
+        "hyoo ris tic",
+        "Heuristic"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Heuristic",
+      "ref_type": "wikipedia",
+      "audio": "/audio/heuristic-6531d9c4.mp3"
+    },
+    {
+      "id": "hmac",
+      "en": "HMAC",
+      "zh_meaning": "基于哈希的消息认证码",
+      "zh_homophone": "艾奇麦克",
+      "category": "infra",
+      "tts_candidates": [
+        "h mac",
+        "H mac",
+        "HMAC"
+      ],
+      "tts_text": "H mac",
+      "ref_url": "https://en.wikipedia.org/wiki/HMAC",
+      "ref_type": "wikipedia",
+      "audio": "/audio/hmac-c51521f9.mp3"
+    },
+    {
+      "id": "hnsw",
+      "en": "HNSW",
+      "zh_meaning": "分层可导航小世界向量索引",
+      "zh_homophone": "艾奇恩艾斯达不溜",
+      "category": "rag",
+      "tts_candidates": [
+        "H N S W",
+        "HNSW"
+      ],
+      "tts_text": "H N S W",
+      "ref_url": "https://github.com/nmslib/hnswlib",
+      "ref_type": "github",
+      "audio": "/audio/hnsw-e2c00715.mp3"
+    },
+    {
+      "id": "hono",
+      "en": "Hono",
+      "zh_meaning": "轻量级边缘 Web 框架",
+      "zh_homophone": "霍诺",
+      "category": "tooling",
+      "tts_candidates": [
+        "ho no",
+        "hoh no",
+        "Hono"
+      ],
+      "tts_text": "hoh no",
+      "ref_url": "https://github.com/honojs/hono",
+      "ref_type": "github",
+      "audio": "/audio/hono-ef739a96.mp3"
+    },
+    {
+      "id": "humaneval",
+      "en": "HumanEval",
+      "zh_meaning": "代码生成能力评测基准",
+      "zh_homophone": "休曼伊瓦尔",
+      "category": "concept",
+      "tts_candidates": [
+        "human eval",
+        "HumanEval"
+      ],
+      "tts_text": "human eval",
+      "ref_url": "https://github.com/openai/human-eval",
+      "ref_type": "github",
+      "audio": "/audio/humaneval-028258fc.mp3"
+    },
+    {
+      "id": "hyde",
+      "en": "HyDE",
+      "zh_meaning": "先生成假设答案再去检索的RAG技术",
+      "zh_homophone": "海德",
+      "category": "rag",
+      "ipa": "/haɪd/",
+      "tts_candidates": [
+        "hide",
+        "HyDE"
+      ],
+      "tts_text": "hide",
+      "ref_url": "https://github.com/texttron/hyde",
+      "ref_type": "github",
+      "audio": "/audio/hyde-aea3acfd.mp3"
+    },
+    {
+      "id": "idempotent",
+      "en": "Idempotent",
+      "zh_meaning": "重复执行结果不变的幂等性",
+      "zh_homophone": "艾丹波疼特",
+      "category": "concept",
+      "ipa": "/aɪˈdɛmpətənt/",
+      "tts_candidates": [
+        "eye dem poh tent",
+        "Idempotent"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Idempotence",
+      "ref_type": "wikipedia",
+      "audio": "/audio/idempotent-1eaa9e43.mp3"
+    },
+    {
+      "id": "infiniband",
+      "en": "InfiniBand",
+      "zh_meaning": "高性能集群网络互联技术",
+      "zh_homophone": "因菲尼班德",
+      "category": "infra",
+      "ipa": "/ˈɪnfɪniˌbænd/",
+      "tts_candidates": [
+        "in finn ee band",
+        "InfiniBand"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/InfiniBand",
+      "ref_type": "wikipedia",
+      "audio": "/audio/infiniband-3e54b8cb.mp3"
+    },
+    {
+      "id": "ingress",
+      "en": "Ingress",
+      "zh_meaning": "K8s 入口流量路由",
+      "zh_homophone": "英格瑞斯",
+      "category": "infra",
+      "ipa": "/ˈɪŋɡrɛs/",
+      "tts_candidates": [
+        "in gress",
+        "Ingress"
+      ],
+      "ref_url": "https://kubernetes.io/docs/concepts/services-networking/ingress/",
+      "ref_type": "official",
+      "audio": "/audio/ingress-d29caed2.mp3"
+    },
+    {
+      "id": "jaeger",
+      "en": "Jaeger",
+      "zh_meaning": "分布式链路追踪系统",
+      "zh_homophone": "耶格",
+      "category": "tooling",
+      "ipa": "/ˈjeɪɡər/",
+      "tts_candidates": [
+        "yay gur",
+        "Jaeger"
+      ],
+      "tts_text": "yay gur",
+      "ref_url": "https://github.com/jaegertracing/jaeger",
+      "ref_type": "github",
+      "audio": "/audio/jaeger-a476ac1f.mp3"
+    },
+    {
+      "id": "jitter",
+      "en": "Jitter",
+      "zh_meaning": "重试退避时加的随机抖动",
+      "zh_homophone": "吉特",
+      "category": "concept",
+      "ipa": "/ˈdʒɪtər/",
+      "tts_candidates": [
+        "jit ter",
+        "Jitter"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Jitter",
+      "ref_type": "wikipedia",
+      "audio": "/audio/jitter-7d03d229.mp3"
+    },
+    {
+      "id": "json-rpc",
+      "en": "JSON-RPC",
+      "zh_meaning": "基于 JSON 的远程调用协议",
+      "zh_homophone": "杰森阿批西",
+      "category": "tooling",
+      "tts_candidates": [
+        "Jason R P C",
+        "JSON-RPC"
+      ],
+      "tts_text": "Jason R P C",
+      "ref_url": "https://www.jsonrpc.org/specification",
+      "ref_type": "official",
+      "audio": "/audio/json-rpc-c6f9d55f.mp3"
+    },
+    {
+      "id": "jsonl",
+      "en": "JSONL",
+      "zh_meaning": "每行一条 JSON 的文件格式",
+      "zh_homophone": "杰森艾勒",
+      "category": "tooling",
+      "tts_candidates": [
+        "jason lines",
+        "Jason L",
+        "JSONL"
+      ],
+      "tts_text": "Jason L",
+      "ref_url": "https://jsonlines.org/",
+      "ref_type": "official",
+      "audio": "/audio/jsonl-d93f7420.mp3"
+    },
+    {
+      "id": "jwt",
+      "en": "JWT",
+      "zh_meaning": "JSON 网络令牌，用于鉴权",
+      "zh_homophone": "乔特",
+      "category": "infra",
+      "ipa": "/dʒɒt/",
+      "tts_candidates": [
+        "jot",
+        "JWT"
+      ],
+      "tts_text": "jot",
+      "ref_url": "https://jwt.io/",
+      "ref_type": "official",
+      "audio": "/audio/jwt-250097a0.mp3"
+    },
+    {
+      "id": "kafka",
+      "en": "Kafka",
+      "zh_meaning": "分布式消息队列",
+      "zh_homophone": "卡夫卡",
+      "category": "infra",
+      "ipa": "/ˈkæfkə/",
+      "ref_url": "https://github.com/apache/kafka",
+      "ref_type": "github",
+      "audio": "/audio/kafka-8bf13d28.mp3"
+    },
+    {
+      "id": "kappa",
+      "en": "Kappa",
+      "zh_meaning": "衡量标注者一致性的系数",
+      "zh_homophone": "卡帕",
+      "category": "concept",
+      "ipa": "/ˈkæpə/",
+      "tts_candidates": [
+        "kap uh",
+        "Kappa"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Cohen%27s_kappa",
+      "ref_type": "wikipedia",
+      "audio": "/audio/kappa-e0697340.mp3"
+    },
+    {
+      "id": "kotlin",
+      "en": "Kotlin",
+      "zh_meaning": "运行于 JVM 的现代编程语言",
+      "zh_homophone": "科特林",
+      "category": "tooling",
+      "ipa": "/ˈkɒtlɪn/",
+      "tts_candidates": [
+        "kot lin",
+        "Kotlin"
+      ],
+      "ref_url": "https://github.com/JetBrains/kotlin",
+      "ref_type": "github",
+      "audio": "/audio/kotlin-e96807c1.mp3"
+    },
+    {
+      "id": "langgraph",
+      "en": "LangGraph",
+      "zh_meaning": "基于有向图的 Agent 编排框架",
+      "zh_homophone": "朗格拉夫",
+      "category": "agent",
+      "tts_candidates": [
+        "lang graph",
+        "LangGraph"
+      ],
+      "tts_text": "lang graph",
+      "ref_url": "https://github.com/langchain-ai/langgraph",
+      "ref_type": "github",
+      "audio": "/audio/langgraph-510139e1.mp3"
+    },
+    {
+      "id": "langsmith",
+      "en": "LangSmith",
+      "zh_meaning": "LangChain 官方可观测与评估平台",
+      "zh_homophone": "朗史密斯",
+      "category": "tooling",
+      "ref_url": "https://docs.langchain.com/langsmith",
+      "ref_type": "official",
+      "audio": "/audio/langsmith-26f4d91c.mp3"
+    },
+    {
+      "id": "latency",
+      "en": "Latency",
+      "zh_meaning": "延迟",
+      "zh_homophone": "雷藤西",
+      "category": "concept",
+      "ipa": "/ˈleɪtənsi/",
+      "tts_candidates": [
+        "lay ten see",
+        "Latency"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Latency_(engineering)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/latency-c3be5ce8.mp3"
+    },
+    {
+      "id": "layernorm",
+      "en": "LayerNorm",
+      "zh_meaning": "按层归一化激活值，稳定训练",
+      "zh_homophone": "雷耶诺姆",
+      "category": "model",
+      "tts_candidates": [
+        "layer norm",
+        "LayerNorm"
+      ],
+      "tts_text": "layer norm",
+      "ref_url": "https://arxiv.org/abs/1607.06450",
+      "ref_type": "official",
+      "audio": "/audio/layernorm-9a75f8fa.mp3"
+    },
+    {
+      "id": "lcel",
+      "en": "LCEL",
+      "zh_meaning": "LangChain 声明式链编排表达式语言",
+      "zh_homophone": "艾尔西伊艾尔",
+      "category": "concept",
+      "tts_candidates": [
+        "L C E L",
+        "LCEL"
+      ],
+      "tts_text": "L C E L",
+      "ref_url": "https://www.langchain.com/blog/langchain-expression-language",
+      "ref_type": "official",
+      "audio": "/audio/lcel-3db4a968.mp3"
+    },
+    {
+      "id": "levenshtein",
+      "en": "Levenshtein",
+      "zh_meaning": "编辑距离，衡量两字符串的差异",
+      "zh_homophone": "莱文施泰因",
+      "category": "concept",
+      "ipa": "/ˈlɛvənʃtaɪn/",
+      "tts_candidates": [
+        "lev en shtine",
+        "Levenshtein"
+      ],
+      "tts_text": "lev en shtine",
+      "ref_url": "https://en.wikipedia.org/wiki/Levenshtein_distance",
+      "ref_type": "wikipedia",
+      "audio": "/audio/levenshtein-6014dc79.mp3"
+    },
+    {
+      "id": "linter",
+      "en": "Linter",
+      "zh_meaning": "静态检查代码风格与错误的工具",
+      "zh_homophone": "林特",
+      "category": "tooling",
+      "ipa": "/ˈlɪntər/",
+      "tts_candidates": [
+        "lin ter",
+        "Linter"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Lint_(software)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/linter-652f91db.mp3"
+    },
+    {
+      "id": "litellm",
+      "en": "LiteLLM",
+      "zh_meaning": "统一调用多家大模型 API 的代理库",
+      "zh_homophone": "莱特埃尔埃尔姆",
+      "category": "tooling",
+      "tts_candidates": [
+        "lite L L M",
+        "LiteLLM"
+      ],
+      "tts_text": "lite L L M",
+      "ref_url": "https://github.com/BerriAI/litellm",
+      "ref_type": "github",
+      "audio": "/audio/litellm-a0c89fce.mp3"
+    },
+    {
+      "id": "lsp",
+      "en": "LSP",
+      "zh_meaning": "编辑器与语言服务通信的协议",
+      "zh_homophone": "埃尔埃斯皮",
+      "category": "tooling",
+      "tts_candidates": [
+        "L S P",
+        "LSP"
+      ],
+      "tts_text": "L S P",
+      "ref_url": "https://microsoft.github.io/language-server-protocol/",
+      "ref_type": "official",
+      "audio": "/audio/lsp-1dc5ea54.mp3"
+    },
+    {
+      "id": "lua",
+      "en": "Lua",
+      "zh_meaning": "轻量级可嵌入脚本语言",
+      "zh_homophone": "卢阿",
+      "category": "tooling",
+      "ipa": "/ˈluːə/",
+      "tts_candidates": [
+        "loo ah",
+        "Lua"
+      ],
+      "tts_text": "loo ah",
+      "ref_url": "https://www.lua.org/",
+      "ref_type": "official",
+      "audio": "/audio/lua-bcae67e0.mp3"
+    },
+    {
+      "id": "mem0",
+      "en": "Mem0",
+      "zh_meaning": "给 AI 应用加记忆层的框架",
+      "zh_homophone": "麦姆零",
+      "category": "agent",
+      "tts_candidates": [
+        "mem zero",
+        "Mem0"
+      ],
+      "tts_text": "mem zero",
+      "ref_url": "https://github.com/mem0ai/mem0",
+      "ref_type": "github",
+      "audio": "/audio/mem0-c8d251f5.mp3"
+    },
+    {
+      "id": "memgpt",
+      "en": "MemGPT",
+      "zh_meaning": "分层记忆的 Agent 架构",
+      "zh_homophone": "麦姆吉皮提",
+      "category": "agent",
+      "tts_candidates": [
+        "mem gee pee tee",
+        "mem G P T",
+        "MemGPT"
+      ],
+      "tts_text": "mem G P T",
+      "ref_url": "https://github.com/cpacker/MemGPT",
+      "ref_type": "github",
+      "audio": "/audio/memgpt-29aec541.mp3"
+    },
+    {
+      "id": "mermaid",
+      "en": "Mermaid",
+      "zh_meaning": "用文本语法生成图表的工具",
+      "zh_homophone": "默美德",
+      "category": "tooling",
+      "ipa": "/ˈmɜːrmeɪd/",
+      "tts_candidates": [
+        "mermaid",
+        "Mermaid"
+      ],
+      "ref_url": "https://github.com/mermaid-js/mermaid",
+      "ref_type": "github",
+      "audio": "/audio/mermaid-af79dacb.mp3"
+    },
+    {
+      "id": "milvus",
+      "en": "Milvus",
+      "zh_meaning": "开源向量数据库",
+      "zh_homophone": "米尔维斯",
+      "category": "rag",
+      "tts_candidates": [
+        "mill vus",
+        "Milvus"
+      ],
+      "tts_text": "mill vus",
+      "ref_url": "https://github.com/milvus-io/milvus",
+      "ref_type": "github",
+      "audio": "/audio/milvus-669a539d.mp3"
+    },
+    {
+      "id": "mmlu",
+      "en": "MMLU",
+      "zh_meaning": "多任务知识理解评测基准",
+      "zh_homophone": "埃姆埃姆埃尔尤",
+      "category": "concept",
+      "tts_candidates": [
+        "M M L U",
+        "MMLU"
+      ],
+      "tts_text": "M M L U",
+      "ref_url": "https://en.wikipedia.org/wiki/MMLU",
+      "ref_type": "wikipedia",
+      "audio": "/audio/mmlu-6c0666c8.mp3"
+    },
+    {
+      "id": "mmr",
+      "en": "MMR",
+      "zh_meaning": "兼顾相关性与多样性的检索重排",
+      "zh_homophone": "埃姆埃姆阿尔",
+      "category": "rag",
+      "tts_candidates": [
+        "M M R",
+        "MMR"
+      ],
+      "tts_text": "M M R",
+      "ref_url": "https://www.cs.cmu.edu/~jgc/publication/The_Use_MMR_Diversity_Based_LTMIR_1998.pdf",
+      "ref_type": "official",
+      "audio": "/audio/mmr-59c29366.mp3"
+    },
+    {
+      "id": "multimodal",
+      "en": "Multimodal",
+      "zh_meaning": "同时处理文本图像音频的能力",
+      "zh_homophone": "马尔提莫德尔",
+      "category": "model",
+      "ipa": "/ˌmʌltiˈmoʊdl/",
+      "tts_candidates": [
+        "multi modal",
+        "Multimodal"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Multimodal_learning",
+      "ref_type": "wikipedia",
+      "audio": "/audio/multimodal-9eba10e7.mp3"
+    },
+    {
+      "id": "mutex",
+      "en": "Mutex",
+      "zh_meaning": "互斥锁，保护并发临界区",
+      "zh_homophone": "缪特克斯",
+      "category": "concept",
+      "ipa": "/ˈmjuːtɛks/",
+      "tts_candidates": [
+        "mew teks",
+        "Mutex"
+      ],
+      "tts_text": "mew teks",
+      "ref_url": "https://en.wikipedia.org/wiki/Mutual_exclusion",
+      "ref_type": "wikipedia",
+      "audio": "/audio/mutex-f3a5dca4.mp3"
+    },
+    {
+      "id": "n-gram",
+      "en": "n-gram",
+      "zh_meaning": "连续 n 个词或字符的片段",
+      "zh_homophone": "恩格拉姆",
+      "category": "concept",
+      "ipa": "/ɛn ɡræm/",
+      "tts_candidates": [
+        "en gram",
+        "N gram",
+        "n-gram"
+      ],
+      "tts_text": "N gram",
+      "ref_url": "https://en.wikipedia.org/wiki/N-gram",
+      "ref_type": "wikipedia",
+      "audio": "/audio/n-gram-11c3ae11.mp3"
+    },
+    {
+      "id": "nccl",
+      "en": "NCCL",
+      "zh_meaning": "NVIDIA 多 GPU 集合通信库",
+      "zh_homophone": "尼克尔",
+      "category": "gpu",
+      "tts_candidates": [
+        "nickel",
+        "N C C L",
+        "NCCL"
+      ],
+      "tts_text": "nickel",
+      "ref_url": "https://github.com/NVIDIA/nccl",
+      "ref_type": "github",
+      "audio": "/audio/nccl-eb2b2bb9.mp3"
+    },
+    {
+      "id": "neo4j",
+      "en": "Neo4j",
+      "zh_meaning": "主流图数据库，按节点和关系存数据",
+      "zh_homophone": "尼欧佛杰",
+      "category": "rag",
+      "tts_candidates": [
+        "nee oh four jay",
+        "neo four jay",
+        "Neo4j"
+      ],
+      "tts_text": "neo four jay",
+      "ref_url": "https://github.com/neo4j/neo4j",
+      "ref_type": "github",
+      "audio": "/audio/neo4j-7fbf2131.mp3"
+    },
+    {
+      "id": "ner",
+      "en": "NER",
+      "zh_meaning": "命名实体识别，从文本抽人名地名等",
+      "zh_homophone": "纳尔",
+      "category": "concept",
+      "tts_candidates": [
+        "N E R",
+        "nerr",
+        "NER"
+      ],
+      "tts_text": "nerr",
+      "ref_url": "https://en.wikipedia.org/wiki/Named-entity_recognition",
+      "ref_type": "wikipedia",
+      "audio": "/audio/ner-2383a100.mp3"
+    },
+    {
+      "id": "ngrok",
+      "en": "ngrok",
+      "zh_meaning": "内网穿透与隧道工具，暴露本地端口",
+      "zh_homophone": "恩格罗克",
+      "category": "infra",
+      "tts_candidates": [
+        "en grok",
+        "ngrok"
+      ],
+      "tts_text": "en grok",
+      "ref_url": "https://ngrok.com",
+      "ref_type": "official",
+      "audio": "/audio/ngrok-079e7816.mp3"
+    },
+    {
+      "id": "nonce",
+      "en": "Nonce",
+      "zh_meaning": "一次性随机数，防重放攻击",
+      "zh_homophone": "农斯",
+      "category": "infra",
+      "ipa": "/nɒns/",
+      "tts_candidates": [
+        "nonce",
+        "Nonce"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Cryptographic_nonce",
+      "ref_type": "wikipedia",
+      "audio": "/audio/nonce-559fe5c2.mp3"
+    },
+    {
+      "id": "npx",
+      "en": "npx",
+      "zh_meaning": "npm 自带的包执行命令",
+      "zh_homophone": "恩皮埃克斯",
+      "category": "tooling",
+      "tts_candidates": [
+        "n p x",
+        "N P X",
+        "npx"
+      ],
+      "tts_text": "N P X",
+      "ref_url": "https://docs.npmjs.com/cli/v10/commands/npx",
+      "ref_type": "official",
+      "audio": "/audio/npx-90d65fff.mp3"
+    },
+    {
+      "id": "numpy",
+      "en": "NumPy",
+      "zh_meaning": "Python 数值计算基础库",
+      "zh_homophone": "那木派",
+      "category": "tooling",
+      "ipa": "/ˈnʌmpaɪ/",
+      "tts_candidates": [
+        "num pie",
+        "NumPy"
+      ],
+      "tts_text": "num pie",
+      "ref_url": "https://github.com/numpy/numpy",
+      "ref_type": "github",
+      "audio": "/audio/numpy-f1875e3b.mp3"
+    },
+    {
+      "id": "nvidia",
+      "en": "NVIDIA",
+      "zh_meaning": "主流 AI GPU 厂商英伟达",
+      "zh_homophone": "英伟达",
+      "category": "gpu",
+      "ipa": "/ɛnˈvɪdiə/",
+      "tts_candidates": [
+        "en vid ee ah",
+        "invidia",
+        "en vid ee uh",
+        "NVIDIA"
+      ],
+      "tts_text": "en vid ee uh",
+      "ref_url": "https://www.nvidia.com",
+      "ref_type": "official",
+      "audio": "/audio/nvidia-8083d036.mp3"
+    },
+    {
+      "id": "nvlink",
+      "en": "NVLink",
+      "zh_meaning": "GPU 间高速互联总线",
+      "zh_homophone": "恩维林克",
+      "category": "gpu",
+      "tts_candidates": [
+        "N V link",
+        "NVLink"
+      ],
+      "tts_text": "N V link",
+      "ref_url": "https://en.wikipedia.org/wiki/NVLink",
+      "ref_type": "wikipedia",
+      "audio": "/audio/nvlink-1713804b.mp3"
+    },
+    {
+      "id": "oauth",
+      "en": "OAuth",
+      "zh_meaning": "开放授权协议，第三方免密授权",
+      "zh_homophone": "欧奥斯",
+      "category": "infra",
+      "tts_candidates": [
+        "oh auth",
+        "OAuth"
+      ],
+      "tts_text": "oh auth",
+      "ref_url": "https://oauth.net",
+      "ref_type": "official",
+      "audio": "/audio/oauth-2d2f2eef.mp3"
+    },
+    {
+      "id": "opentelemetry",
+      "en": "OpenTelemetry",
+      "zh_meaning": "业界标准可观测性框架",
+      "zh_homophone": "欧盆特莱默崔",
+      "category": "infra",
+      "tts_candidates": [
+        "open teh lem uh tree",
+        "open telemetry",
+        "OpenTelemetry"
+      ],
+      "tts_text": "open telemetry",
+      "ref_url": "https://opentelemetry.io",
+      "ref_type": "official",
+      "audio": "/audio/opentelemetry-036ada8c.mp3"
+    },
+    {
+      "id": "opus",
+      "en": "Opus",
+      "zh_meaning": "Claude 顶配档，也指音频编码格式",
+      "zh_homophone": "欧帕斯",
+      "category": "model",
+      "ipa": "/ˈoʊpəs/",
+      "tts_candidates": [
+        "oh pus",
+        "Opus"
+      ],
+      "ref_url": "https://claude.com/product/overview",
+      "ref_type": "official",
+      "audio": "/audio/opus-6444f286.mp3"
+    },
+    {
+      "id": "orthogonal",
+      "en": "Orthogonal",
+      "zh_meaning": "正交，各维度互不影响",
+      "zh_homophone": "奥骚格闹",
+      "category": "concept",
+      "ipa": "/ɔːrˈθɒɡənəl/",
+      "tts_candidates": [
+        "or thog o nal",
+        "Orthogonal"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Orthogonality",
+      "ref_type": "wikipedia",
+      "audio": "/audio/orthogonal-2d2cb0f7.mp3"
+    },
+    {
+      "id": "pagedattention",
+      "en": "PagedAttention",
+      "zh_meaning": "分页管理 KV 显存的注意力实现",
+      "zh_homophone": "佩吉德阿滕逊",
+      "category": "inference",
+      "tts_candidates": [
+        "paged attention",
+        "PagedAttention"
+      ],
+      "tts_text": "paged attention",
+      "ref_url": "https://github.com/vllm-project/vllm",
+      "ref_type": "github",
+      "audio": "/audio/pagedattention-e3a33a44.mp3"
+    },
+    {
+      "id": "paradigm",
+      "en": "Paradigm",
+      "zh_meaning": "范式，一套主流的做事框架",
+      "zh_homophone": "派瑞戴姆",
+      "category": "concept",
+      "ipa": "/ˈpærədaɪm/",
+      "tts_candidates": [
+        "pair a dime",
+        "Paradigm"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Paradigm",
+      "ref_type": "wikipedia",
+      "audio": "/audio/paradigm-81561ce6.mp3"
+    },
+    {
+      "id": "pass-k",
+      "en": "pass@k",
+      "zh_meaning": "采样 k 次至少一次正确的概率",
+      "zh_homophone": "帕斯爱特K",
+      "category": "concept",
+      "tts_candidates": [
+        "pass at k",
+        "pass@k"
+      ],
+      "tts_text": "pass at k",
+      "ref_url": "https://github.com/openai/human-eval",
+      "ref_type": "github",
+      "audio": "/audio/pass-k-3a3bf378.mp3"
+    },
+    {
+      "id": "peft",
+      "en": "PEFT",
+      "zh_meaning": "参数高效微调方法库",
+      "zh_homophone": "佩夫特",
+      "category": "training",
+      "tts_candidates": [
+        "peft",
+        "PEFT"
+      ],
+      "tts_text": "peft",
+      "ref_url": "https://github.com/huggingface/peft",
+      "ref_type": "github",
+      "audio": "/audio/peft-a8c233b4.mp3"
+    },
+    {
+      "id": "percentile",
+      "en": "Percentile",
+      "zh_meaning": "统计分位数，如 p95 延迟",
+      "zh_homophone": "帕森泰尔",
+      "category": "concept",
+      "ipa": "/pərˈsɛntaɪl/",
+      "tts_candidates": [
+        "per sen tile",
+        "Percentile"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Percentile",
+      "ref_type": "wikipedia",
+      "audio": "/audio/percentile-039c7635.mp3"
+    },
+    {
+      "id": "pgvector",
+      "en": "pgvector",
+      "zh_meaning": "PostgreSQL 向量检索扩展",
+      "zh_homophone": "屁记维克特",
+      "category": "rag",
+      "tts_candidates": [
+        "pee gee vector",
+        "P G vector",
+        "pgvector"
+      ],
+      "tts_text": "P G vector",
+      "ref_url": "https://github.com/pgvector/pgvector",
+      "ref_type": "github",
+      "audio": "/audio/pgvector-e1f0be35.mp3"
+    },
+    {
+      "id": "pino",
+      "en": "Pino",
+      "zh_meaning": "Node.js 高性能 JSON 日志库",
+      "zh_homophone": "屁诺",
+      "category": "tooling",
+      "ipa": "/ˈpiːnoʊ/",
+      "tts_candidates": [
+        "pee no",
+        "Pino"
+      ],
+      "tts_text": "pee no",
+      "ref_url": "https://github.com/pinojs/pino",
+      "ref_type": "github",
+      "audio": "/audio/pino-91684701.mp3"
+    },
+    {
+      "id": "pipx",
+      "en": "pipx",
+      "zh_meaning": "隔离安装 Python 命令行应用",
+      "zh_homophone": "屁普埃克斯",
+      "category": "tooling",
+      "tts_candidates": [
+        "pip ex",
+        "pip X",
+        "pipx"
+      ],
+      "tts_text": "pip X",
+      "ref_url": "https://github.com/pypa/pipx",
+      "ref_type": "github",
+      "audio": "/audio/pipx-736b1c59.mp3"
+    },
+    {
+      "id": "playwright",
+      "en": "Playwright",
+      "zh_meaning": "浏览器自动化测试框架",
+      "zh_homophone": "普雷赖特",
+      "category": "tooling",
+      "ipa": "/ˈpleɪraɪt/",
+      "tts_candidates": [
+        "play rite",
+        "Playwright"
+      ],
+      "ref_url": "https://github.com/microsoft/playwright",
+      "ref_type": "github",
+      "audio": "/audio/playwright-5cfaf6f8.mp3"
+    },
+    {
+      "id": "pnpm",
+      "en": "pnpm",
+      "zh_meaning": "节省磁盘的 Node 包管理器",
+      "zh_homophone": "屁恩屁姆",
+      "category": "tooling",
+      "tts_candidates": [
+        "p n p m",
+        "P N P M",
+        "pnpm"
+      ],
+      "tts_text": "P N P M",
+      "ref_url": "https://github.com/pnpm/pnpm",
+      "ref_type": "github",
+      "audio": "/audio/pnpm-9f1607a6.mp3"
+    },
+    {
+      "id": "posix",
+      "en": "POSIX",
+      "zh_meaning": "Unix 系统接口标准",
+      "zh_homophone": "泡兹克斯",
+      "category": "infra",
+      "ipa": "/ˈpɒzɪks/",
+      "tts_candidates": [
+        "pozz icks",
+        "pozzicks",
+        "POSIX"
+      ],
+      "tts_text": "pozzicks",
+      "ref_url": "https://en.wikipedia.org/wiki/POSIX",
+      "ref_type": "wikipedia",
+      "audio": "/audio/posix-c706e720.mp3"
+    },
+    {
+      "id": "postgres",
+      "en": "Postgres",
+      "zh_meaning": "开源关系型数据库 PostgreSQL 简称",
+      "zh_homophone": "泡斯特格瑞斯",
+      "category": "infra",
+      "ipa": "/ˈpoʊstɡrɛs/",
+      "tts_candidates": [
+        "post gres",
+        "post gress",
+        "Postgres"
+      ],
+      "tts_text": "post gress",
+      "ref_url": "https://www.postgresql.org/",
+      "ref_type": "official",
+      "audio": "/audio/postgres-2a699b45.mp3"
+    },
+    {
+      "id": "prettier",
+      "en": "Prettier",
+      "zh_meaning": "前端代码自动格式化工具",
+      "zh_homophone": "普瑞提儿",
+      "category": "tooling",
+      "ipa": "/ˈprɪtiər/",
+      "tts_candidates": [
+        "pretty er",
+        "Prettier"
+      ],
+      "ref_url": "https://github.com/prettier/prettier",
+      "ref_type": "github",
+      "audio": "/audio/prettier-ee842707.mp3"
+    },
+    {
+      "id": "prometheus",
+      "en": "Prometheus",
+      "zh_meaning": "主流指标监控系统",
+      "zh_homophone": "普罗米修斯",
+      "category": "infra",
+      "ipa": "/prəˈmiːθiəs/",
+      "tts_candidates": [
+        "pro mee thee us",
+        "Prometheus"
+      ],
+      "ref_url": "https://github.com/prometheus/prometheus",
+      "ref_type": "github",
+      "audio": "/audio/prometheus-8d4e157f.mp3"
+    },
+    {
+      "id": "pty",
+      "en": "PTY",
+      "zh_meaning": "伪终端，承载交互式命令",
+      "zh_homophone": "屁踢歪",
+      "category": "infra",
+      "tts_candidates": [
+        "p t y",
+        "P T Y",
+        "PTY"
+      ],
+      "tts_text": "P T Y",
+      "ref_url": "https://en.wikipedia.org/wiki/Pseudoterminal",
+      "ref_type": "wikipedia",
+      "audio": "/audio/pty-091cd0f3.mp3"
+    },
+    {
+      "id": "puppeteer",
+      "en": "Puppeteer",
+      "zh_meaning": "无头浏览器自动化库",
+      "zh_homophone": "帕劈提尔",
+      "category": "tooling",
+      "ipa": "/ˌpʌpɪˈtɪər/",
+      "tts_candidates": [
+        "puppeteer",
+        "Puppeteer"
+      ],
+      "ref_url": "https://github.com/puppeteer/puppeteer",
+      "ref_type": "github",
+      "audio": "/audio/puppeteer-7d439074.mp3"
+    },
+    {
+      "id": "pydantic",
+      "en": "Pydantic",
+      "zh_meaning": "Python 数据校验库",
+      "zh_homophone": "派丹提克",
+      "category": "tooling",
+      "tts_candidates": [
+        "pie dan tik",
+        "pie dantic",
+        "Pydantic"
+      ],
+      "tts_text": "pie dantic",
+      "ref_url": "https://github.com/pydantic/pydantic",
+      "ref_type": "github",
+      "audio": "/audio/pydantic-a94713f6.mp3"
+    },
+    {
+      "id": "pyright",
+      "en": "Pyright",
+      "zh_meaning": "Python 静态类型检查器",
+      "zh_homophone": "派赖特",
+      "category": "tooling",
+      "tts_candidates": [
+        "pie rite",
+        "Pyright"
+      ],
+      "tts_text": "pie rite",
+      "ref_url": "https://github.com/microsoft/pyright",
+      "ref_type": "github",
+      "audio": "/audio/pyright-97a13265.mp3"
+    },
+    {
+      "id": "pytorch",
+      "en": "PyTorch",
+      "zh_meaning": "主流深度学习框架",
+      "zh_homophone": "派托奇",
+      "category": "tooling",
+      "tts_candidates": [
+        "pie torch",
+        "PyTorch"
+      ],
+      "tts_text": "pie torch",
+      "ref_url": "https://github.com/pytorch/pytorch",
+      "ref_type": "github",
+      "audio": "/audio/pytorch-e92141db.mp3"
+    },
+    {
+      "id": "qdrant",
+      "en": "Qdrant",
+      "zh_meaning": "开源向量数据库",
+      "zh_homophone": "夸准特",
+      "category": "rag",
+      "tts_candidates": [
+        "quadrant",
+        "Qdrant"
+      ],
+      "tts_text": "quadrant",
+      "ref_url": "https://github.com/qdrant/qdrant",
+      "ref_type": "github",
+      "audio": "/audio/qdrant-ec0290bd.mp3"
+    },
+    {
+      "id": "qps",
+      "en": "QPS",
+      "zh_meaning": "每秒请求/查询数，衡量吞吐",
+      "zh_homophone": "抠批艾斯",
+      "category": "infra",
+      "tts_candidates": [
+        "Q P S",
+        "QPS"
+      ],
+      "tts_text": "Q P S",
+      "ref_url": "https://en.wikipedia.org/wiki/Queries_per_second",
+      "ref_type": "wikipedia",
+      "audio": "/audio/qps-afc175b4.mp3"
+    },
+    {
+      "id": "ragas",
+      "en": "RAGAS",
+      "zh_meaning": "RAG 流水线自动评估框架",
+      "zh_homophone": "瑞格斯",
+      "category": "rag",
+      "tts_candidates": [
+        "rag as",
+        "RAGAS"
+      ],
+      "tts_text": "rag as",
+      "ref_url": "https://github.com/explodinggradients/ragas",
+      "ref_type": "github",
+      "audio": "/audio/ragas-bd76c955.mp3"
+    },
+    {
+      "id": "rdma",
+      "en": "RDMA",
+      "zh_meaning": "绕过 CPU 的远程内存直接访问",
+      "zh_homophone": "啊滴艾姆诶",
+      "category": "infra",
+      "tts_candidates": [
+        "R D M A",
+        "RDMA"
+      ],
+      "tts_text": "R D M A",
+      "ref_url": "https://en.wikipedia.org/wiki/Remote_direct_memory_access",
+      "ref_type": "wikipedia",
+      "audio": "/audio/rdma-2eb2c14d.mp3"
+    },
+    {
+      "id": "react",
+      "en": "ReAct",
+      "zh_meaning": "推理与行动交替执行的循环模式",
+      "zh_homophone": "瑞埃克特",
+      "category": "agent",
+      "ipa": "riˈækt",
+      "tts_candidates": [
+        "ree act",
+        "ReAct"
+      ],
+      "tts_text": "ree act",
+      "ref_url": "https://react-lm.github.io/",
+      "ref_type": "official",
+      "audio": "/audio/react-a0a24dd6.mp3"
+    },
+    {
+      "id": "recall",
+      "en": "Recall",
+      "zh_meaning": "召回率，查全程度的指标",
+      "zh_homophone": "瑞抠",
+      "category": "concept",
+      "ipa": "rɪˈkɔːl",
+      "tts_candidates": [
+        "re call",
+        "Recall"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Precision_and_recall",
+      "ref_type": "wikipedia",
+      "audio": "/audio/recall-15532343.mp3"
+    },
+    {
+      "id": "redis",
+      "en": "Redis",
+      "zh_meaning": "内存键值数据库/缓存",
+      "zh_homophone": "瑞迪斯",
+      "category": "infra",
+      "ipa": "ˈrɛdɪs",
+      "tts_candidates": [
+        "red iss",
+        "Redis"
+      ],
+      "tts_text": "red iss",
+      "ref_url": "https://github.com/redis/redis",
+      "ref_type": "github",
+      "audio": "/audio/redis-94fbd98b.mp3"
+    },
+    {
+      "id": "reflexion",
+      "en": "Reflexion",
+      "zh_meaning": "在循环里加反思层的执行模式",
+      "zh_homophone": "瑞弗莱克申",
+      "category": "agent",
+      "ipa": "rɪˈflɛkʃən",
+      "tts_candidates": [
+        "reh flek shun",
+        "ri flek shun",
+        "Reflexion"
+      ],
+      "tts_text": "ri flek shun",
+      "ref_url": "https://github.com/noahshinn/reflexion",
+      "ref_type": "github",
+      "audio": "/audio/reflexion-22f62f1d.mp3"
+    },
+    {
+      "id": "regression",
+      "en": "Regression",
+      "zh_meaning": "回归：改动导致已有功能退化",
+      "zh_homophone": "瑞格瑞申",
+      "category": "concept",
+      "ipa": "rɪˈɡrɛʃən",
+      "tts_candidates": [
+        "re gresh un",
+        "Regression"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Software_regression",
+      "ref_type": "wikipedia",
+      "audio": "/audio/regression-45d1ce50.mp3"
+    },
+    {
+      "id": "relu",
+      "en": "ReLU",
+      "zh_meaning": "修正线性单元激活函数",
+      "zh_homophone": "雷鲁",
+      "category": "model",
+      "tts_candidates": [
+        "ray loo",
+        "ReLU"
+      ],
+      "tts_text": "ray loo",
+      "ref_url": "https://en.wikipedia.org/wiki/Rectifier_(neural_networks)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/relu-12157868.mp3"
+    },
+    {
+      "id": "repl",
+      "en": "REPL",
+      "zh_meaning": "读取-求值-打印循环交互环境",
+      "zh_homophone": "瑞剖",
+      "category": "tooling",
+      "tts_candidates": [
+        "reppel",
+        "reh pull",
+        "REPL"
+      ],
+      "tts_text": "reh pull",
+      "ref_url": "https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop",
+      "ref_type": "wikipedia",
+      "audio": "/audio/repl-67ed4551.mp3"
+    },
+    {
+      "id": "reranker",
+      "en": "Reranker",
+      "zh_meaning": "对初检结果重新打分排序的组件",
+      "zh_homophone": "瑞兰克",
+      "category": "rag",
+      "ipa": "ˌriːˈræŋkər",
+      "ref_url": "https://en.wikipedia.org/wiki/Learning_to_rank",
+      "ref_type": "wikipedia",
+      "audio": "/audio/reranker-d09f2303.mp3"
+    },
+    {
+      "id": "resnet",
+      "en": "ResNet",
+      "zh_meaning": "带残差连接的深度卷积网络",
+      "zh_homophone": "瑞斯奈特",
+      "category": "model",
+      "tts_candidates": [
+        "res net",
+        "ResNet"
+      ],
+      "tts_text": "res net",
+      "ref_url": "https://en.wikipedia.org/wiki/Residual_neural_network",
+      "ref_type": "wikipedia",
+      "audio": "/audio/resnet-dafa104a.mp3"
+    },
+    {
+      "id": "retriever",
+      "en": "Retriever",
+      "zh_meaning": "按查询返回相关文档的检索组件",
+      "zh_homophone": "瑞翠弗",
+      "category": "rag",
+      "ipa": "rɪˈtriːvər",
+      "tts_candidates": [
+        "retriever",
+        "Retriever"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Information_retrieval",
+      "ref_type": "wikipedia",
+      "audio": "/audio/retriever-aa7a46f3.mp3"
+    },
+    {
+      "id": "roberta",
+      "en": "RoBERTa",
+      "zh_meaning": "优化训练流程的 BERT 改进版",
+      "zh_homophone": "罗伯塔",
+      "category": "model",
+      "tts_candidates": [
+        "ro berta",
+        "RoBERTa"
+      ],
+      "ref_url": "https://github.com/facebookresearch/fairseq/tree/main/examples/roberta",
+      "ref_type": "github",
+      "audio": "/audio/roberta-035d167b.mp3"
+    },
+    {
+      "id": "rubric",
+      "en": "Rubric",
+      "zh_meaning": "评分细则/打分标准",
+      "zh_homophone": "鲁布瑞克",
+      "category": "concept",
+      "ipa": "ˈruːbrɪk",
+      "tts_candidates": [
+        "roo brik",
+        "Rubric"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Rubric_(academic)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/rubric-f63ce09a.mp3"
+    },
+    {
+      "id": "scaffold",
+      "en": "Scaffold",
+      "zh_meaning": "自动生成项目骨架代码",
+      "zh_homophone": "斯卡佛德",
+      "category": "tooling",
+      "ipa": "ˈskæfəld",
+      "tts_candidates": [
+        "skaf uhld",
+        "Scaffold"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Scaffold_(programming)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/scaffold-bfeb2e9f.mp3"
+    },
+    {
+      "id": "semver",
+      "en": "semver",
+      "zh_meaning": "语义化版本号规范",
+      "zh_homophone": "赛姆沃",
+      "category": "tooling",
+      "tts_candidates": [
+        "sem ver",
+        "semver"
+      ],
+      "tts_text": "sem ver",
+      "ref_url": "https://semver.org/",
+      "ref_type": "official",
+      "audio": "/audio/semver-214f835c.mp3"
+    },
+    {
+      "id": "sentencepiece",
+      "en": "SentencePiece",
+      "zh_meaning": "无需预分词的子词分词工具",
+      "zh_homophone": "森滕斯皮斯",
+      "category": "tooling",
+      "ipa": "/ˈsentəns piːs/",
+      "tts_candidates": [
+        "sentence piece",
+        "SentencePiece"
+      ],
+      "tts_text": "sentence piece",
+      "ref_url": "https://github.com/google/sentencepiece",
+      "ref_type": "github",
+      "audio": "/audio/sentencepiece-d55a6206.mp3"
+    },
+    {
+      "id": "sentinel",
+      "en": "Sentinel",
+      "zh_meaning": "Redis 高可用哨兵",
+      "zh_homophone": "森提奈尔",
+      "category": "infra",
+      "ipa": "/ˈsentɪnəl/",
+      "tts_candidates": [
+        "sen ti nul",
+        "Sentinel"
+      ],
+      "ref_url": "https://redis.io/docs/latest/operate/oss_and_stack/management/sentinel/",
+      "ref_type": "official",
+      "audio": "/audio/sentinel-c0f16e85.mp3"
+    },
+    {
+      "id": "seq2seq",
+      "en": "Seq2Seq",
+      "zh_meaning": "序列到序列编码解码架构",
+      "zh_homophone": "西克土西克",
+      "category": "model",
+      "tts_candidates": [
+        "seek to seek",
+        "Seq2Seq"
+      ],
+      "tts_text": "seek to seek",
+      "ref_url": "https://en.wikipedia.org/wiki/Seq2seq",
+      "ref_type": "wikipedia",
+      "audio": "/audio/seq2seq-b9407d03.mp3"
+    },
+    {
+      "id": "sglang",
+      "en": "SGLang",
+      "zh_meaning": "高性能 LLM 推理服务框架",
+      "zh_homophone": "艾斯吉浪",
+      "category": "inference",
+      "tts_candidates": [
+        "S G lang",
+        "SGLang"
+      ],
+      "tts_text": "S G lang",
+      "ref_url": "https://github.com/sgl-project/sglang",
+      "ref_type": "github",
+      "audio": "/audio/sglang-5b1591f3.mp3"
+    },
+    {
+      "id": "sinusoidal",
+      "en": "Sinusoidal",
+      "zh_meaning": "正弦式位置编码",
+      "zh_homophone": "赛纽索伊德尔",
+      "category": "concept",
+      "ipa": "/ˌsaɪnəˈsɔɪdəl/",
+      "tts_candidates": [
+        "sigh nuh soy dal",
+        "Sinusoidal"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Sine_wave",
+      "ref_type": "wikipedia",
+      "audio": "/audio/sinusoidal-260d26b3.mp3"
+    },
+    {
+      "id": "softmax",
+      "en": "Softmax",
+      "zh_meaning": "把向量归一化为概率分布的函数",
+      "zh_homophone": "索夫特马克斯",
+      "category": "model",
+      "ipa": "/ˈsɒftmæks/",
+      "tts_candidates": [
+        "soft max",
+        "Softmax"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Softmax_function",
+      "ref_type": "wikipedia",
+      "audio": "/audio/softmax-fb2a8418.mp3"
+    },
+    {
+      "id": "spawn",
+      "en": "Spawn",
+      "zh_meaning": "创建子进程",
+      "zh_homophone": "斯朋",
+      "category": "concept",
+      "ipa": "/spɔːn/",
+      "tts_candidates": [
+        "spawn",
+        "Spawn"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Spawn_(computing)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/spawn-4958589a.mp3"
+    },
+    {
+      "id": "sqlite",
+      "en": "SQLite",
+      "zh_meaning": "嵌入式单文件关系数据库",
+      "zh_homophone": "艾斯酷艾来特",
+      "category": "infra",
+      "tts_candidates": [
+        "ess cue el ite",
+        "S Q L ite",
+        "SQLite"
+      ],
+      "tts_text": "S Q L ite",
+      "ref_url": "https://www.sqlite.org/",
+      "ref_type": "official",
+      "audio": "/audio/sqlite-013c6cd2.mp3"
+    },
+    {
+      "id": "sse",
+      "en": "SSE",
+      "zh_meaning": "服务端推送事件流",
+      "zh_homophone": "艾斯艾斯伊",
+      "category": "infra",
+      "tts_candidates": [
+        "S S E",
+        "SSE"
+      ],
+      "tts_text": "S S E",
+      "ref_url": "https://en.wikipedia.org/wiki/Server-sent_events",
+      "ref_type": "wikipedia",
+      "audio": "/audio/sse-1be6d7c4.mp3"
+    },
+    {
+      "id": "stdio",
+      "en": "stdio",
+      "zh_meaning": "标准输入输出流",
+      "zh_homophone": "斯坦德艾欧",
+      "category": "infra",
+      "tts_candidates": [
+        "standard I O",
+        "stdio"
+      ],
+      "tts_text": "standard I O",
+      "ref_url": "https://en.wikipedia.org/wiki/Standard_streams",
+      "ref_type": "wikipedia",
+      "audio": "/audio/stdio-2485a591.mp3"
+    },
+    {
+      "id": "supabase",
+      "en": "Supabase",
+      "zh_meaning": "开源后端即服务平台",
+      "zh_homophone": "苏帕贝斯",
+      "category": "infra",
+      "tts_candidates": [
+        "soo pa base",
+        "soopa base",
+        "Supabase"
+      ],
+      "tts_text": "soopa base",
+      "ref_url": "https://github.com/supabase/supabase",
+      "ref_type": "github",
+      "audio": "/audio/supabase-bd928556.mp3"
+    },
+    {
+      "id": "systemd",
+      "en": "systemd",
+      "zh_meaning": "Linux 系统与服务管理器",
+      "zh_homophone": "西斯特姆弟",
+      "category": "infra",
+      "tts_candidates": [
+        "system dee",
+        "systemd"
+      ],
+      "tts_text": "system dee",
+      "ref_url": "https://github.com/systemd/systemd",
+      "ref_type": "github",
+      "audio": "/audio/systemd-52640357.mp3"
+    },
+    {
+      "id": "t5",
+      "en": "T5",
+      "zh_meaning": "文本到文本统一框架模型",
+      "zh_homophone": "提五",
+      "category": "model",
+      "tts_candidates": [
+        "T five",
+        "T5"
+      ],
+      "tts_text": "T five",
+      "ref_url": "https://github.com/google-research/text-to-text-transfer-transformer",
+      "ref_type": "github",
+      "audio": "/audio/t5-16a04048.mp3"
+    },
+    {
+      "id": "tailscale",
+      "en": "Tailscale",
+      "zh_meaning": "基于 WireGuard 的组网工具",
+      "zh_homophone": "泰尔斯凯尔",
+      "category": "infra",
+      "ipa": "/ˈteɪlskeɪl/",
+      "tts_candidates": [
+        "tail scale",
+        "Tailscale"
+      ],
+      "tts_text": "tail scale",
+      "ref_url": "https://github.com/tailscale/tailscale",
+      "ref_type": "github",
+      "audio": "/audio/tailscale-9079293c.mp3"
+    },
+    {
+      "id": "tavily",
+      "en": "Tavily",
+      "zh_meaning": "面向 Agent 的联网搜索 API",
+      "zh_homophone": "塔维利",
+      "category": "tooling",
+      "tts_candidates": [
+        "tavily",
+        "tav uh lee",
+        "Tavily"
+      ],
+      "tts_text": "tav uh lee",
+      "ref_url": "https://github.com/tavily-ai/tavily-python",
+      "ref_type": "github",
+      "audio": "/audio/tavily-0e64a3ee.mp3"
+    },
+    {
+      "id": "telemetry",
+      "en": "Telemetry",
+      "zh_meaning": "遥测，系统运行指标采集上报",
+      "zh_homophone": "特莱默崔",
+      "category": "infra",
+      "ipa": "/təˈlɛmətri/",
+      "tts_candidates": [
+        "teh lem uh tree",
+        "Telemetry"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Telemetry",
+      "ref_type": "wikipedia",
+      "audio": "/audio/telemetry-ad32dacd.mp3"
+    },
+    {
+      "id": "temporal",
+      "en": "Temporal",
+      "zh_meaning": "持久化工作流编排引擎",
+      "zh_homophone": "坦泊罗",
+      "category": "infra",
+      "ipa": "/ˈtɛmpərəl/",
+      "ref_url": "https://github.com/temporalio/temporal",
+      "ref_type": "github",
+      "audio": "/audio/temporal-61dde917.mp3"
+    },
+    {
+      "id": "throughput",
+      "en": "Throughput",
+      "zh_meaning": "吞吐量，单位时间处理量",
+      "zh_homophone": "思鲁璞特",
+      "category": "concept",
+      "ipa": "/ˈθruːpʊt/",
+      "tts_candidates": [
+        "throo put",
+        "Throughput"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Throughput",
+      "ref_type": "wikipedia",
+      "audio": "/audio/throughput-7cd730cc.mp3"
+    },
+    {
+      "id": "tiktoken",
+      "en": "tiktoken",
+      "zh_meaning": "OpenAI 的 BPE 分词与 token 计数库",
+      "zh_homophone": "提克托肯",
+      "category": "tooling",
+      "tts_candidates": [
+        "tik token",
+        "tiktoken"
+      ],
+      "tts_text": "tik token",
+      "ref_url": "https://github.com/openai/tiktoken",
+      "ref_type": "github",
+      "audio": "/audio/tiktoken-487f9f5e.mp3"
+    },
+    {
+      "id": "tls",
+      "en": "TLS",
+      "zh_meaning": "传输层安全加密协议",
+      "zh_homophone": "提艾勒艾斯",
+      "category": "infra",
+      "tts_candidates": [
+        "T L S",
+        "TLS"
+      ],
+      "tts_text": "T L S",
+      "ref_url": "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+      "ref_type": "wikipedia",
+      "audio": "/audio/tls-3870eb7d.mp3"
+    },
+    {
+      "id": "tmux",
+      "en": "tmux",
+      "zh_meaning": "终端多路复用器，管理多会话",
+      "zh_homophone": "提马克斯",
+      "category": "tooling",
+      "tts_candidates": [
+        "tee mux",
+        "tmux"
+      ],
+      "tts_text": "tee mux",
+      "ref_url": "https://github.com/tmux/tmux",
+      "ref_type": "github",
+      "audio": "/audio/tmux-2f595ccd.mp3"
+    },
+    {
+      "id": "toml",
+      "en": "TOML",
+      "zh_meaning": "一种易读的配置文件格式",
+      "zh_homophone": "托莫",
+      "category": "tooling",
+      "tts_candidates": [
+        "tommel",
+        "tom ull",
+        "TOML"
+      ],
+      "tts_text": "tom ull",
+      "ref_url": "https://github.com/toml-lang/toml",
+      "ref_type": "github",
+      "audio": "/audio/toml-86038208.mp3"
+    },
+    {
+      "id": "tpm",
+      "en": "TPM",
+      "zh_meaning": "每分钟 token 数限额",
+      "zh_homophone": "提批埃姆",
+      "category": "infra",
+      "tts_candidates": [
+        "T P M",
+        "TPM"
+      ],
+      "tts_text": "T P M",
+      "ref_url": "https://developers.openai.com/api/docs/guides/rate-limits",
+      "ref_type": "official",
+      "audio": "/audio/tpm-8be85735.mp3"
+    },
+    {
+      "id": "tpot",
+      "en": "TPOT",
+      "zh_meaning": "每个输出 token 的平均生成耗时",
+      "zh_homophone": "提批欧提",
+      "category": "inference",
+      "tts_candidates": [
+        "T P O T",
+        "TPOT"
+      ],
+      "tts_text": "T P O T",
+      "ref_url": "https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/",
+      "ref_type": "official",
+      "audio": "/audio/tpot-473fdbdf.mp3"
+    },
+    {
+      "id": "trajectory",
+      "en": "Trajectory",
+      "zh_meaning": "一次 Agent 运行的完整步骤账本",
+      "zh_homophone": "特拉杰克特瑞",
+      "category": "agent",
+      "ipa": "/trəˈdʒɛktəri/",
+      "tts_candidates": [
+        "tra jek tuh ree",
+        "Trajectory"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Trajectory",
+      "ref_type": "wikipedia",
+      "audio": "/audio/trajectory-65d4bce3.mp3"
+    },
+    {
+      "id": "trigram",
+      "en": "Trigram",
+      "zh_meaning": "三字符或三词的切片单位",
+      "zh_homophone": "特莱格拉姆",
+      "category": "concept",
+      "ipa": "/ˈtraɪɡræm/",
+      "tts_candidates": [
+        "try gram",
+        "Trigram"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/N-gram",
+      "ref_type": "wikipedia",
+      "audio": "/audio/trigram-44d0776e.mp3"
+    },
+    {
+      "id": "truthfulqa",
+      "en": "TruthfulQA",
+      "zh_meaning": "真实性与抗误导问答评测基准",
+      "zh_homophone": "特鲁斯弗 Q A",
+      "category": "concept",
+      "tts_candidates": [
+        "truthful Q A",
+        "TruthfulQA"
+      ],
+      "tts_text": "truthful Q A",
+      "ref_url": "https://github.com/sylinrl/TruthfulQA",
+      "ref_type": "github",
+      "audio": "/audio/truthfulqa-e37b736b.mp3"
+    },
+    {
+      "id": "ttft",
+      "en": "TTFT",
+      "zh_meaning": "首 token 延迟，请求到首字耗时",
+      "zh_homophone": "提提埃弗提",
+      "category": "inference",
+      "tts_candidates": [
+        "T T F T",
+        "TTFT"
+      ],
+      "tts_text": "T T F T",
+      "ref_url": "https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/",
+      "ref_type": "official",
+      "audio": "/audio/ttft-b4315e5f.mp3"
+    },
+    {
+      "id": "tui",
+      "en": "TUI",
+      "zh_meaning": "终端富文本交互界面",
+      "zh_homophone": "提优艾",
+      "category": "tooling",
+      "tts_candidates": [
+        "T U I",
+        "TUI"
+      ],
+      "tts_text": "T U I",
+      "ref_url": "https://en.wikipedia.org/wiki/Text-based_user_interface",
+      "ref_type": "wikipedia",
+      "audio": "/audio/tui-b2010435.mp3"
+    },
+    {
+      "id": "uuid",
+      "en": "UUID",
+      "zh_meaning": "通用唯一标识符",
+      "zh_homophone": "优优艾迪",
+      "category": "concept",
+      "tts_candidates": [
+        "you you eye dee",
+        "U U I D",
+        "UUID"
+      ],
+      "tts_text": "U U I D",
+      "ref_url": "https://en.wikipedia.org/wiki/Universally_unique_identifier",
+      "ref_type": "wikipedia",
+      "audio": "/audio/uuid-8b290b81.mp3"
+    },
+    {
+      "id": "vault",
+      "en": "Vault",
+      "zh_meaning": "密钥与凭据集中管理服务",
+      "zh_homophone": "沃特",
+      "category": "infra",
+      "ipa": "/vɔːlt/",
+      "ref_url": "https://github.com/hashicorp/vault",
+      "ref_type": "github",
+      "audio": "/audio/vault-da1dca31.mp3"
+    },
+    {
+      "id": "vercel",
+      "en": "Vercel",
+      "zh_meaning": "前端部署与 Serverless 托管平台",
+      "zh_homophone": "沃赛尔",
+      "category": "infra",
+      "ipa": "/vɜːrˈsɛl/",
+      "tts_candidates": [
+        "ver sell",
+        "Vercel"
+      ],
+      "tts_text": "ver sell",
+      "ref_url": "https://vercel.com",
+      "ref_type": "official",
+      "audio": "/audio/vercel-6f995ee1.mp3"
+    },
+    {
+      "id": "vite",
+      "en": "Vite",
+      "zh_meaning": "快速的前端构建工具",
+      "zh_homophone": "维特",
+      "category": "tooling",
+      "ipa": "/viːt/",
+      "tts_candidates": [
+        "veet",
+        "Vite"
+      ],
+      "tts_text": "veet",
+      "ref_url": "https://github.com/vitejs/vite",
+      "ref_type": "github",
+      "audio": "/audio/vite-597c5c45.mp3"
+    },
+    {
+      "id": "vitest",
+      "en": "Vitest",
+      "zh_meaning": "基于 Vite 的单元测试框架",
+      "zh_homophone": "维泰斯特",
+      "category": "tooling",
+      "tts_candidates": [
+        "vee test",
+        "Vitest"
+      ],
+      "tts_text": "vee test",
+      "ref_url": "https://github.com/vitest-dev/vitest",
+      "ref_type": "github",
+      "audio": "/audio/vitest-19ce1e2a.mp3"
+    },
+    {
+      "id": "voyage",
+      "en": "Voyage",
+      "zh_meaning": "高质量 embedding/rerank 模型厂商",
+      "zh_homophone": "沃伊吉",
+      "category": "model",
+      "ipa": "/ˈvɔɪɪdʒ/",
+      "tts_candidates": [
+        "voy ij",
+        "Voyage"
+      ],
+      "ref_url": "https://www.voyageai.com/",
+      "ref_type": "official",
+      "audio": "/audio/voyage-ed8d9159.mp3"
+    },
+    {
+      "id": "vram",
+      "en": "VRAM",
+      "zh_meaning": "显卡显存容量",
+      "zh_homophone": "微拉姆",
+      "category": "gpu",
+      "tts_candidates": [
+        "vee ram",
+        "v ram",
+        "VRAM"
+      ],
+      "tts_text": "vee ram",
+      "ref_url": "https://en.wikipedia.org/wiki/Video_random-access_memory",
+      "ref_type": "wikipedia",
+      "audio": "/audio/vram-da60be7b.mp3"
+    },
+    {
+      "id": "wal",
+      "en": "WAL",
+      "zh_meaning": "预写日志，改数据前先记日志",
+      "zh_homophone": "沃尔",
+      "category": "infra",
+      "tts_candidates": [
+        "wall",
+        "WAL"
+      ],
+      "tts_text": "wall",
+      "ref_url": "https://en.wikipedia.org/wiki/Write-ahead_logging",
+      "ref_type": "wikipedia",
+      "audio": "/audio/wal-e2f99c39.mp3"
+    },
+    {
+      "id": "weaviate",
+      "en": "Weaviate",
+      "zh_meaning": "开源向量数据库",
+      "zh_homophone": "维维埃特",
+      "category": "rag",
+      "tts_candidates": [
+        "wee vee ate",
+        "Weaviate"
+      ],
+      "tts_text": "wee vee ate",
+      "ref_url": "https://github.com/weaviate/weaviate",
+      "ref_type": "github",
+      "audio": "/audio/weaviate-edb5b5ee.mp3"
+    },
+    {
+      "id": "word2vec",
+      "en": "Word2Vec",
+      "zh_meaning": "经典词向量训练模型",
+      "zh_homophone": "沃德吐唯克",
+      "category": "model",
+      "tts_candidates": [
+        "word to vec",
+        "word to veck",
+        "Word2Vec"
+      ],
+      "tts_text": "word to veck",
+      "ref_url": "https://en.wikipedia.org/wiki/Word2vec",
+      "ref_type": "wikipedia",
+      "audio": "/audio/word2vec-7407fdc0.mp3"
+    },
+    {
+      "id": "xss",
+      "en": "XSS",
+      "zh_meaning": "跨站脚本注入攻击",
+      "zh_homophone": "艾克斯艾斯艾斯",
+      "category": "concept",
+      "tts_candidates": [
+        "X S S",
+        "XSS"
+      ],
+      "tts_text": "X S S",
+      "ref_url": "https://en.wikipedia.org/wiki/Cross-site_scripting",
+      "ref_type": "wikipedia",
+      "audio": "/audio/xss-065e8d9a.mp3"
+    },
+    {
+      "id": "yaml",
+      "en": "YAML",
+      "zh_meaning": "常用配置文件格式",
+      "zh_homophone": "亚谬",
+      "category": "tooling",
+      "tts_candidates": [
+        "yammel",
+        "yam el",
+        "YAML"
+      ],
+      "tts_text": "yam el",
+      "ref_url": "https://yaml.org/",
+      "ref_type": "official",
+      "audio": "/audio/yaml-7ee21317.mp3"
+    },
+    {
+      "id": "zero",
+      "en": "ZeRO",
+      "zh_meaning": "DeepSpeed 的显存分片优化技术",
+      "zh_homophone": "泽罗",
+      "category": "training",
+      "tts_candidates": [
+        "zero",
+        "ZeRO"
+      ],
+      "tts_text": "zero",
+      "ref_url": "https://github.com/microsoft/DeepSpeed",
+      "ref_type": "github",
+      "audio": "/audio/zero-1f0d63e0.mp3"
+    },
+    {
+      "id": "zod",
+      "en": "Zod",
+      "zh_meaning": "TypeScript 优先的 schema 校验库",
+      "zh_homophone": "佐德",
+      "category": "tooling",
+      "ipa": "/zɒd/",
+      "tts_candidates": [
+        "zod",
+        "Zod"
+      ],
+      "ref_url": "https://github.com/colinhacks/zod",
+      "ref_type": "github",
+      "audio": "/audio/zod-d401574b.mp3"
+    },
+    {
+      "id": "zustand",
+      "en": "Zustand",
+      "zh_meaning": "React 轻量状态管理库",
+      "zh_homophone": "楚施坦特",
+      "category": "tooling",
+      "ipa": "/ˈtsuːʃtant/",
+      "tts_candidates": [
+        "tsoo shtant",
+        "tsoo shtahnt",
+        "Zustand"
+      ],
+      "tts_text": "tsoo shtahnt",
+      "ref_url": "https://github.com/pmndrs/zustand",
+      "ref_type": "github",
+      "audio": "/audio/zustand-7a43e9d2.mp3"
+    }
+  ]
+}

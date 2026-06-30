@@ -1,0 +1,554 @@
+/* ==========================================================================
+   AI 发音速查 · 可嵌入样式（全部作用域在 .pronounce-app 下）
+   - 这份文件被 inferloop 主站在 build 时同步过去，必须自包含、不污染宿主：
+     所有规则都挂在 .pronounce-app 祖先选择器下，token 也定义在 .pronounce-app 上。
+   - 字体 token 优先继承宿主（inferloop 同样是 Inter + JetBrains Mono），
+     这里再给一份兜底栈，单独打开也正常。
+   - 风格与 inferloop 统一：工程师/终端、terminal 绿 hue142、跟随系统明暗。
+   ========================================================================== */
+
+.pronounce-app {
+  /* --font-sans / --font-mono 直接继承宿主 :root（inferloop 与 ai-pronounce 都用
+     next/font 定义为 Inter + JetBrains Mono），这里不重定义，只在 font 简写里给兜底栈 */
+  --hue: 142;
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --ink: #1f2328;
+  --ink-soft: #4b5563;
+  --muted: #6b7280;
+  --line: rgba(15, 23, 42, 0.1);
+  --line-strong: rgba(15, 23, 42, 0.18);
+  --muted-bg: rgba(15, 23, 42, 0.03);
+  --accent: hsl(var(--hue) 65% 30%);
+  --accent-strong: hsl(var(--hue) 70% 26%);
+  --accent-soft: hsl(var(--hue) 55% 40% / 0.1);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --sidebar-w: 264px;
+  --content-max: 780px;
+
+  background: var(--bg);
+  color: var(--ink-soft);
+  font: 16px/1.7 var(--font-sans, 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+      'PingFang SC', 'Microsoft YaHei', sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+.pronounce-app *,
+.pronounce-app *::before,
+.pronounce-app *::after {
+  box-sizing: border-box;
+}
+
+@media (prefers-color-scheme: dark) {
+  .pronounce-app {
+    --bg: #0d1117;
+    --surface: #1b1f27;
+    --ink: #dde4ec;
+    --ink-soft: #bcc5cf;
+    --muted: #8b95a3;
+    --line: #2a313b;
+    --line-strong: #3a424e;
+    --muted-bg: #1c2128;
+    --accent: hsl(var(--hue) 42% 62%);
+    --accent-strong: hsl(var(--hue) 45% 68%);
+    --accent-soft: hsl(var(--hue) 40% 55% / 0.16);
+  }
+}
+
+.pronounce-app a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.pronounce-app a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.pronounce-app ::selection {
+  background: var(--accent-soft);
+}
+
+/* ---------- 两栏布局 ---------- */
+.pronounce-app .layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* ---------- 左侧目录 ---------- */
+.pronounce-app .sidebar {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 30px 18px 30px 26px;
+  border-right: 1px solid var(--line);
+}
+.pronounce-app .brand-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  text-align: left;
+}
+.pronounce-app .brand-link::before {
+  content: '❯_';
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+}
+.pronounce-app .brand-link:hover {
+  color: var(--accent);
+}
+.pronounce-app .brand-sub {
+  margin: 6px 0 22px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.pronounce-app .toc {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.pronounce-app .toc-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 7px 12px;
+  border: 0;
+  border-left: 2px solid transparent;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: none;
+  color: var(--ink-soft);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+.pronounce-app .toc-item:hover {
+  background: var(--muted-bg);
+  color: var(--ink);
+}
+.pronounce-app .toc-item.active {
+  border-left-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+.pronounce-app .toc-label {
+  flex: 1;
+}
+.pronounce-app .toc-count {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+.pronounce-app .toc-item.active .toc-count {
+  color: var(--accent);
+}
+
+/* ---------- 主内容 ---------- */
+.pronounce-app .content {
+  min-width: 0;
+  padding: 44px 48px 88px;
+}
+.pronounce-app .content > * {
+  max-width: var(--content-max);
+}
+.pronounce-app .kicker {
+  margin: 0 0 14px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+}
+.pronounce-app .kicker::before {
+  content: '$ ';
+  opacity: 0.55;
+}
+.pronounce-app .masthead h1 {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+.pronounce-app .masthead-sub {
+  margin: 14px 0 26px;
+  color: var(--ink-soft);
+  font-size: 15.5px;
+  line-height: 1.7;
+  max-width: 60ch;
+}
+
+/* ---------- 搜索框 ---------- */
+.pronounce-app .searchbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+.pronounce-app .searchbar:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.pronounce-app .search-icon {
+  color: var(--muted);
+  flex-shrink: 0;
+}
+.pronounce-app .searchbar input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 0;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: none;
+  border: 0;
+  outline: 0;
+}
+.pronounce-app .searchbar input::placeholder {
+  color: var(--muted);
+}
+.pronounce-app .searchbar input::-webkit-search-cancel-button {
+  display: none;
+}
+.pronounce-app .searchbar .count {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.pronounce-app .search-clear {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--muted-bg);
+  color: var(--ink-soft);
+  font-size: 11px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.pronounce-app .search-clear:hover {
+  background: var(--line);
+}
+
+/* ---------- 分类分区 ---------- */
+.pronounce-app .cat-section {
+  scroll-margin-top: 18px;
+  margin-top: 44px;
+}
+.pronounce-app .cat-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0;
+  padding-bottom: 11px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+.pronounce-app .cat-title::before {
+  content: '##';
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 14px;
+  color: hsl(var(--hue) 50% 35% / 0.6);
+}
+@media (prefers-color-scheme: dark) {
+  .pronounce-app .cat-title::before {
+    color: hsl(var(--hue) 32% 52%);
+  }
+}
+.pronounce-app .cat-title-count {
+  margin-left: auto;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.pronounce-app .section-meta {
+  margin: 22px 0 6px;
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+/* ---------- 词条 ---------- */
+.pronounce-app .entry-list {
+  display: flex;
+  flex-direction: column;
+}
+.pronounce-app .entry {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 18px;
+}
+.pronounce-app .entry:last-child {
+  border-bottom: 0;
+}
+.pronounce-app .entry-headline {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.pronounce-app .entry-en {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.pronounce-app .entry-ipa {
+  color: var(--muted);
+  font-size: 13.5px;
+  font-family: var(--font-mono);
+}
+.pronounce-app .entry-homophone {
+  color: var(--accent-strong);
+  font-size: 15.5px;
+  font-weight: 600;
+}
+.pronounce-app .entry-homophone::before {
+  content: '〔';
+  opacity: 0.5;
+}
+.pronounce-app .entry-homophone::after {
+  content: '〕';
+  opacity: 0.5;
+}
+.pronounce-app .entry-cat {
+  margin-left: auto;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  background: var(--muted-bg);
+  border: 1px solid var(--line);
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.pronounce-app .entry-meaning {
+  margin: 9px 0 0;
+  color: var(--ink-soft);
+  font-size: 15px;
+}
+.pronounce-app .entry-note {
+  margin: 10px 0 0;
+  padding: 8px 13px;
+  background: var(--muted-bg);
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--accent);
+  border-radius: var(--radius-sm);
+  color: var(--ink-soft);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+.pronounce-app .entry-note-label {
+  display: inline-block;
+  margin-right: 8px;
+  font-family: var(--font-mono);
+  color: var(--accent);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.pronounce-app .entry-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 12px;
+}
+.pronounce-app .tag {
+  font-size: 12px;
+  line-height: 1.7;
+  padding: 1px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+}
+.pronounce-app .tag-alias {
+  color: var(--ink-soft);
+  background: var(--muted-bg);
+}
+.pronounce-app .tag-click {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: transparent;
+  cursor: pointer;
+  transition: background 0.12s;
+}
+.pronounce-app .tag-click:hover {
+  background: hsl(var(--hue) 55% 40% / 0.18);
+}
+
+/* ---------- 词条跳转链接 ---------- */
+.pronounce-app .entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+}
+.pronounce-app .entry-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.12s, border-color 0.12s;
+}
+.pronounce-app .entry-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent-soft);
+  text-decoration: none;
+}
+.pronounce-app .entry-link .ext {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+/* ---------- 播放按钮 ---------- */
+.pronounce-app .play-btn {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.13s, color 0.13s, transform 0.06s;
+}
+.pronounce-app .play-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+.pronounce-app .play-btn:active {
+  transform: scale(0.9);
+}
+.pronounce-app .play-btn.playing {
+  background: var(--accent);
+  color: #fff;
+}
+.pronounce-app .play-btn:disabled {
+  color: var(--muted);
+  background: var(--muted-bg);
+  border-color: var(--line);
+  cursor: not-allowed;
+}
+.pronounce-app .play-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.pronounce-app .play-btn .spinner {
+  width: 13px;
+  height: 13px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: pron-spin 0.6s linear infinite;
+}
+@keyframes pron-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- 空态 / 页脚 ---------- */
+.pronounce-app .empty {
+  margin: 36px 0;
+  padding: 30px;
+  text-align: center;
+  color: var(--ink-soft);
+  background: var(--surface);
+  border: 1px dashed var(--line);
+  border-radius: var(--radius-md);
+}
+.pronounce-app .site-foot {
+  margin-top: 60px;
+  padding-top: 22px;
+  border-top: 1px dashed var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+.pronounce-app .site-foot p {
+  margin: 0 0 6px;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 880px) {
+  .pronounce-app .layout {
+    display: block;
+  }
+  .pronounce-app .sidebar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: auto;
+    padding: 12px 16px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: saturate(180%) blur(8px);
+  }
+  .pronounce-app .brand-sub {
+    display: none;
+  }
+  .pronounce-app .toc {
+    flex-direction: row;
+    gap: 6px;
+    overflow-x: auto;
+    margin-top: 10px;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+  .pronounce-app .toc::-webkit-scrollbar {
+    display: none;
+  }
+  .pronounce-app .toc-item {
+    flex: 0 0 auto;
+    border-left: 0;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 5px 13px;
+  }
+  .pronounce-app .toc-item.active {
+    border-color: var(--accent);
+  }
+  .pronounce-app .content {
+    padding: 28px 18px 64px;
+  }
+}

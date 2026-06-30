@@ -1,0 +1,25 @@
+# deps
+node_modules/
+# next
+.next/
+out/
+next-env.d.ts
+# 运行期精简版由 copy-terms 在构建时生成，不入库
+public/data/
+# 本地试听审核页与候选音频（仅作者本地试听用，不入库）
+audio-audit.html
+public/audit/
+
+# 注意：public/audio/*.mp3 与 data/audio.lock.json 是构建产物，
+# 但 MVP 阶段【需要提交进仓库】（content-addressed，部署即用），故不在此忽略。
+
+# os / editor
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# AI 协作上下文（开源时不带）
+CLAUDE.md
+.claude/
+HANDOFF.md

@@ -1,0 +1,17 @@
+/* ai-pronounce 独立运行时的外壳样式（仅本仓库用，不同步到 inferloop）。
+   组件样式全部在 pronounce.css 里、作用域于 .pronounce-app —— 那份才是被主站同步的。 */
+@import './pronounce.css';
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #fafafa;
+}
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #0d1117;
+  }
+}
