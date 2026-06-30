@@ -28,7 +28,9 @@
   --sidebar-w: 264px;
   --content-max: 780px;
 
-  background: var(--bg);
+  /* 背景透明：直接继承宿主（inferloop 内容区 / 独立运行时的 body），
+     彻底消除明暗/底色接缝，背景永远和主站一致 */
+  background: transparent;
   color: var(--ink-soft);
   font: 16px/1.7 var(--font-sans, 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
       'PingFang SC', 'Microsoft YaHei', sans-serif);
@@ -42,9 +44,25 @@
   box-sizing: border-box;
 }
 
+/* 暗色 token：嵌入主站时跟随 next-themes 的 html.dark（与主站手动切换/系统同步一致）；
+   独立运行时（无主题类）跟随系统 prefers-color-scheme。
+   值对齐 inferloop 的 .dark 色板：base bg rgb(22,25,31)、surface #1b1f27、正文 #bcc5cf 等。 */
+html.dark .pronounce-app {
+  --bg: #16191f;
+  --surface: #1b1f27;
+  --ink: #dde4ec;
+  --ink-soft: #bcc5cf;
+  --muted: #8b95a3;
+  --line: #2a313b;
+  --line-strong: #3a424e;
+  --muted-bg: #1c2128;
+  --accent: hsl(var(--hue) 42% 62%);
+  --accent-strong: hsl(var(--hue) 45% 68%);
+  --accent-soft: hsl(var(--hue) 40% 55% / 0.16);
+}
 @media (prefers-color-scheme: dark) {
   .pronounce-app {
-    --bg: #0d1117;
+    --bg: #16191f;
     --surface: #1b1f27;
     --ink: #dde4ec;
     --ink-soft: #bcc5cf;
@@ -56,6 +74,20 @@
     --accent-strong: hsl(var(--hue) 45% 68%);
     --accent-soft: hsl(var(--hue) 40% 55% / 0.16);
   }
+}
+/* 宿主显式亮色（html.light）时压回亮色，避免「系统暗色 + 主站手动亮色」把发音页带暗 */
+html.light .pronounce-app {
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --ink: #1f2328;
+  --ink-soft: #4b5563;
+  --muted: #6b7280;
+  --line: rgba(15, 23, 42, 0.1);
+  --line-strong: rgba(15, 23, 42, 0.18);
+  --muted-bg: rgba(15, 23, 42, 0.03);
+  --accent: hsl(var(--hue) 65% 30%);
+  --accent-strong: hsl(var(--hue) 70% 26%);
+  --accent-soft: hsl(var(--hue) 55% 40% / 0.1);
 }
 
 .pronounce-app a {
@@ -284,10 +316,16 @@
   font-size: 14px;
   color: hsl(var(--hue) 50% 35% / 0.6);
 }
+html.dark .pronounce-app .cat-title::before {
+  color: hsl(var(--hue) 32% 52%);
+}
 @media (prefers-color-scheme: dark) {
   .pronounce-app .cat-title::before {
     color: hsl(var(--hue) 32% 52%);
   }
+}
+html.light .pronounce-app .cat-title::before {
+  color: hsl(var(--hue) 50% 35% / 0.6);
 }
 .pronounce-app .cat-title-count {
   margin-left: auto;
