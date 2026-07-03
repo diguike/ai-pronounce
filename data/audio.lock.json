@@ -1671,5 +1671,299 @@
     "bytes": 27072,
     "fetchedAt": "2026-06-29T18:38:57.598Z",
     "source": "google"
+  },
+  "suite": {
+    "inputHash": "e887fcac",
+    "file": "suite-e887fcac.mp3",
+    "bytes": 8256,
+    "fetchedAt": "2026-07-03T11:50:47.806Z",
+    "source": "google"
+  },
+  "queue": {
+    "inputHash": "5622e9be",
+    "file": "queue-5622e9be.mp3",
+    "bytes": 8064,
+    "fetchedAt": "2026-07-03T11:50:50.610Z",
+    "source": "google"
+  },
+  "gif": {
+    "inputHash": "f3085e8f",
+    "file": "gif-f3085e8f.mp3",
+    "bytes": 11136,
+    "fetchedAt": "2026-07-03T11:50:55.008Z",
+    "source": "google"
+  },
+  "height": {
+    "inputHash": "5c2b8795",
+    "file": "height-5c2b8795.mp3",
+    "bytes": 8256,
+    "fetchedAt": "2026-07-03T11:50:58.750Z",
+    "source": "google"
+  },
+  "width": {
+    "inputHash": "9d815544",
+    "file": "width-9d815544.mp3",
+    "bytes": 7680,
+    "fetchedAt": "2026-07-03T11:51:02.992Z",
+    "source": "google"
+  },
+  "archive": {
+    "inputHash": "0062bc3f",
+    "file": "archive-0062bc3f.mp3",
+    "bytes": 9984,
+    "fetchedAt": "2026-07-03T11:51:05.022Z",
+    "source": "google"
+  },
+  "tuple": {
+    "inputHash": "6232b2ef",
+    "file": "tuple-6232b2ef.mp3",
+    "bytes": 8640,
+    "fetchedAt": "2026-07-03T11:51:08.622Z",
+    "source": "google"
+  },
+  "django": {
+    "inputHash": "e7b5acea",
+    "file": "django-e7b5acea.mp3",
+    "bytes": 9600,
+    "fetchedAt": "2026-07-03T11:51:11.941Z",
+    "source": "google"
+  },
+  "gnu": {
+    "inputHash": "e50ee65e",
+    "file": "gnu-e50ee65e.mp3",
+    "bytes": 8256,
+    "fetchedAt": "2026-07-03T11:51:15.341Z",
+    "source": "google"
+  },
+  "pseudo": {
+    "inputHash": "f9faa18f",
+    "file": "pseudo-f9faa18f.mp3",
+    "bytes": 9024,
+    "fetchedAt": "2026-07-03T11:51:18.418Z",
+    "source": "google"
+  },
+  "sudo": {
+    "inputHash": "311f17e2",
+    "file": "sudo-311f17e2.mp3",
+    "bytes": 9216,
+    "fetchedAt": "2026-07-03T11:51:20.657Z",
+    "source": "google"
+  },
+  "null": {
+    "inputHash": "0c281c92",
+    "file": "null-0c281c92.mp3",
+    "bytes": 8256,
+    "fetchedAt": "2026-07-03T11:51:24.705Z",
+    "source": "google"
+  },
+  "linux": {
+    "inputHash": "9b15e455",
+    "file": "linux-9b15e455.mp3",
+    "bytes": 9024,
+    "fetchedAt": "2026-07-03T11:51:29.237Z",
+    "source": "google"
+  },
+  "ubuntu": {
+    "inputHash": "5ac81592",
+    "file": "ubuntu-5ac81592.mp3",
+    "bytes": 10176,
+    "fetchedAt": "2026-07-03T11:51:32.382Z",
+    "source": "google"
+  },
+  "apache": {
+    "inputHash": "854d279a",
+    "file": "apache-854d279a.mp3",
+    "bytes": 9984,
+    "fetchedAt": "2026-07-03T11:51:34.903Z",
+    "source": "google"
+  },
+  "query": {
+    "inputHash": "e0c435df",
+    "file": "query-e0c435df.mp3",
+    "bytes": 8640,
+    "fetchedAt": "2026-07-03T11:51:37.338Z",
+    "source": "google"
+  },
+  "variable": {
+    "inputHash": "20eb47ce",
+    "file": "variable-20eb47ce.mp3",
+    "bytes": 10944,
+    "fetchedAt": "2026-07-03T11:51:40.642Z",
+    "source": "google"
+  },
+  "integer": {
+    "inputHash": "7edcf861",
+    "file": "integer-7edcf861.mp3",
+    "bytes": 9024,
+    "fetchedAt": "2026-07-03T11:51:43.283Z",
+    "source": "google"
+  },
+  "parameter": {
+    "inputHash": "ee70c523",
+    "file": "parameter-ee70c523.mp3",
+    "bytes": 11520,
+    "fetchedAt": "2026-07-03T11:51:47.616Z",
+    "source": "google"
+  },
+  "repository": {
+    "inputHash": "0994a37e",
+    "file": "repository-0994a37e.mp3",
+    "bytes": 12480,
+    "fetchedAt": "2026-07-03T11:51:51.232Z",
+    "source": "google"
+  },
+  "hierarchy": {
+    "inputHash": "da44ad6e",
+    "file": "hierarchy-da44ad6e.mp3",
+    "bytes": 12096,
+    "fetchedAt": "2026-07-03T11:51:55.170Z",
+    "source": "google"
+  },
+  "maven": {
+    "inputHash": "50df6666",
+    "file": "maven-50df6666.mp3",
+    "bytes": 8256,
+    "fetchedAt": "2026-07-03T11:51:58.218Z",
+    "source": "google"
+  },
+  "deno": {
+    "inputHash": "b6e3e3c7",
+    "file": "deno-b6e3e3c7.mp3",
+    "bytes": 8640,
+    "fetchedAt": "2026-07-03T11:52:00.775Z",
+    "source": "google"
+  },
+  "vue": {
+    "inputHash": "62d829a0",
+    "file": "vue-62d829a0.mp3",
+    "bytes": 8256,
+    "fetchedAt": "2026-07-03T11:52:03.004Z",
+    "source": "google"
+  },
+  "scipy": {
+    "inputHash": "07426ad5",
+    "file": "scipy-07426ad5.mp3",
+    "bytes": 10176,
+    "fetchedAt": "2026-07-03T11:52:07.273Z",
+    "source": "google"
+  },
+  "claude": {
+    "inputHash": "b3f0c179",
+    "file": "claude-b3f0c179.mp3",
+    "bytes": 9216,
+    "fetchedAt": "2026-07-03T11:52:10.715Z",
+    "source": "google"
+  },
+  "claude-code": {
+    "inputHash": "fdb66667",
+    "file": "claude-code-fdb66667.mp3",
+    "bytes": 10944,
+    "fetchedAt": "2026-07-03T11:52:13.148Z",
+    "source": "google"
+  },
+  "sonnet": {
+    "inputHash": "e940a452",
+    "file": "sonnet-e940a452.mp3",
+    "bytes": 8640,
+    "fetchedAt": "2026-07-03T11:52:15.750Z",
+    "source": "google"
+  },
+  "haiku": {
+    "inputHash": "b3f5eeef",
+    "file": "haiku-b3f5eeef.mp3",
+    "bytes": 9024,
+    "fetchedAt": "2026-07-03T11:52:18.265Z",
+    "source": "google"
+  },
+  "fable": {
+    "inputHash": "a734cd53",
+    "file": "fable-a734cd53.mp3",
+    "bytes": 8640,
+    "fetchedAt": "2026-07-03T11:52:22.888Z",
+    "source": "google"
+  },
+  "mythos": {
+    "inputHash": "711eb30c",
+    "file": "mythos-711eb30c.mp3",
+    "bytes": 9600,
+    "fetchedAt": "2026-07-03T11:52:24.803Z",
+    "source": "google"
+  },
+  "cursor": {
+    "inputHash": "17004d41",
+    "file": "cursor-17004d41.mp3",
+    "bytes": 9216,
+    "fetchedAt": "2026-07-03T11:52:28.014Z",
+    "source": "google"
+  },
+  "copilot": {
+    "inputHash": "ddcf2ee8",
+    "file": "copilot-ddcf2ee8.mp3",
+    "bytes": 10176,
+    "fetchedAt": "2026-07-03T11:52:31.775Z",
+    "source": "google"
+  },
+  "gemini-cli": {
+    "inputHash": "0a3d19c0",
+    "file": "gemini-cli-0a3d19c0.mp3",
+    "bytes": 16320,
+    "fetchedAt": "2026-07-03T11:52:36.388Z",
+    "source": "google"
+  },
+  "cline": {
+    "inputHash": "857ecd65",
+    "file": "cline-857ecd65.mp3",
+    "bytes": 9216,
+    "fetchedAt": "2026-07-03T11:52:40.149Z",
+    "source": "google"
+  },
+  "aider": {
+    "inputHash": "3cf2f865",
+    "file": "aider-3cf2f865.mp3",
+    "bytes": 7680,
+    "fetchedAt": "2026-07-03T11:52:43.286Z",
+    "source": "google"
+  },
+  "v0": {
+    "inputHash": "622056cb",
+    "file": "v0-622056cb.mp3",
+    "bytes": 11520,
+    "fetchedAt": "2026-07-03T11:52:47.701Z",
+    "source": "google"
+  },
+  "lovable": {
+    "inputHash": "6d215ff4",
+    "file": "lovable-6d215ff4.mp3",
+    "bytes": 9216,
+    "fetchedAt": "2026-07-03T11:52:51.244Z",
+    "source": "google"
+  },
+  "replit": {
+    "inputHash": "79bf8587",
+    "file": "replit-79bf8587.mp3",
+    "bytes": 8256,
+    "fetchedAt": "2026-07-03T11:52:53.479Z",
+    "source": "google"
+  },
+  "jetbrains": {
+    "inputHash": "1f42b7ac",
+    "file": "jetbrains-1f42b7ac.mp3",
+    "bytes": 11136,
+    "fetchedAt": "2026-07-03T11:52:56.474Z",
+    "source": "google"
+  },
+  "kiro": {
+    "inputHash": "37577695",
+    "file": "kiro-37577695.mp3",
+    "bytes": 9024,
+    "fetchedAt": "2026-07-03T11:52:59.024Z",
+    "source": "google"
+  },
+  "grok": {
+    "inputHash": "801e3c45",
+    "file": "grok-801e3c45.mp3",
+    "bytes": 7680,
+    "fetchedAt": "2026-07-03T11:53:01.064Z",
+    "source": "google"
   }
 }

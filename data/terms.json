@@ -3709,6 +3709,682 @@
       "ref_url": "https://github.com/pmndrs/zustand",
       "ref_type": "github",
       "audio": "/audio/zustand-7a43e9d2.mp3"
+    },
+    {
+      "id": "suite",
+      "en": "suite",
+      "zh_meaning": "一组配套软件或测试集合，如 test suite",
+      "zh_homophone": "斯威特（同 sweet）",
+      "category": "concept",
+      "ipa": "/swiːt/",
+      "note": "与 sweet 同音，ui 发 /wiː/。最经典误读：按拼写读成 suit /suːt/（西装），test suite 读成「测试西装」",
+      "tts_candidates": [
+        "suite",
+        "sweet"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Software_suite",
+      "ref_type": "wikipedia",
+      "audio": "/audio/suite-e887fcac.mp3"
+    },
+    {
+      "id": "queue",
+      "en": "queue",
+      "zh_meaning": "队列，先进先出的数据结构，消息队列的队",
+      "zh_homophone": "克-由（同字母 Q）",
+      "category": "concept",
+      "ipa": "/kjuː/",
+      "note": "整个词只发一个音，与字母 Q 完全同音，ueue 全部不发音。常见误读：逐字母拼读或读成「魁尤」",
+      "tts_candidates": [
+        "queue"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Queue_(abstract_data_type)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/queue-5622e9be.mp3"
+    },
+    {
+      "id": "gif",
+      "en": "GIF",
+      "zh_meaning": "动图格式，Graphics Interchange Format 缩写",
+      "zh_homophone": "吉夫",
+      "category": "concept",
+      "ipa": "/ɡɪf/",
+      "note": "两派都合法：硬 g 读 /ɡɪf/（多数人），创作者 Steve Wilhite 坚持 /dʒɪf/。不要逐字母读 G-I-F",
+      "tts_candidates": [
+        "gif",
+        "GIF"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/GIF",
+      "ref_type": "wikipedia",
+      "audio": "/audio/gif-f3085e8f.mp3"
+    },
+    {
+      "id": "height",
+      "en": "height",
+      "zh_meaning": "高度，CSS 和布局中最高频属性之一",
+      "zh_homophone": "嗨特",
+      "category": "concept",
+      "ipa": "/haɪt/",
+      "note": "ei 发 /aɪ/，与 high 同韵。最常见误读：类比 weight/eight 读成 /heɪt/（hate）",
+      "tts_candidates": [
+        "height"
+      ],
+      "ref_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/height",
+      "ref_type": "official",
+      "audio": "/audio/height-5c2b8795.mp3"
+    },
+    {
+      "id": "width",
+      "en": "width",
+      "zh_meaning": "宽度，与 height 配对的布局属性",
+      "zh_homophone": "维德斯",
+      "category": "concept",
+      "ipa": "/wɪdθ/",
+      "note": "i 发短音 /ɪ/，与 with 近似加 d。常见误读：类比 wide 读成 /waɪdθ/「歪德斯」",
+      "tts_candidates": [
+        "width"
+      ],
+      "ref_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/width",
+      "ref_type": "official",
+      "audio": "/audio/width-9d815544.mp3"
+    },
+    {
+      "id": "archive",
+      "en": "archive",
+      "zh_meaning": "归档、存档文件，如 tar archive、arXiv 的来源梗",
+      "zh_homophone": "阿尔-凯夫",
+      "category": "concept",
+      "ipa": "/ˈɑːrkaɪv/",
+      "note": "ch 发 /k/，重音在首音节，chive 读「凯夫」。常见误读：ch 读成 /tʃ/，或读成 achieve「阿吃夫」",
+      "tts_candidates": [
+        "archive"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Archive_file",
+      "ref_type": "wikipedia",
+      "audio": "/audio/archive-0062bc3f.mp3"
+    },
+    {
+      "id": "tuple",
+      "en": "tuple",
+      "zh_meaning": "元组，Python 等语言的不可变有序集合",
+      "zh_homophone": "特优剖 / 塔剖",
+      "category": "concept",
+      "ipa": "/ˈtjuːpəl/",
+      "note": "/ˈtjuːpəl/ 和 /ˈtʌpəl/ 都是词典认可读法。常见误读：按拼写读成「图-普勒」，或读成 /ˈtaɪpl/",
+      "tts_candidates": [
+        "tuple"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Tuple",
+      "ref_type": "wikipedia",
+      "audio": "/audio/tuple-6232b2ef.mp3"
+    },
+    {
+      "id": "django",
+      "en": "Django",
+      "zh_meaning": "Python 最流行的全功能 Web 框架",
+      "zh_homophone": "站够（D 不发音）",
+      "category": "tooling",
+      "ipa": "/ˈdʒæŋɡoʊ/",
+      "note": "官方 FAQ 明确：D 不发音，读 JANG-oh。最常见误读：把 D 读出来变成 di-jang-go",
+      "tts_text": "Jango",
+      "tts_candidates": [
+        "Django",
+        "Jango"
+      ],
+      "ref_url": "https://docs.djangoproject.com/en/stable/faq/general/",
+      "ref_type": "official",
+      "audio": "/audio/django-e7b5acea.mp3"
+    },
+    {
+      "id": "gnu",
+      "en": "GNU",
+      "zh_meaning": "自由软件项目，GNU/Linux、GPL 的来源",
+      "zh_homophone": "格努（一个音节）",
+      "category": "tooling",
+      "ipa": "/ɡnuː/",
+      "note": "官方要求读成带硬 g 的单音节 /ɡnuː/（g-noo），以区别于动物 gnu（角马，g 不发音）。误读：读成「纽」或逐字母 G-N-U",
+      "tts_text": "g'noo",
+      "tts_candidates": [
+        "GNU",
+        "g'noo",
+        "guh-noo"
+      ],
+      "ref_url": "https://www.gnu.org/gnu/pronunciation.html",
+      "ref_type": "official",
+      "audio": "/audio/gnu-e50ee65e.mp3"
+    },
+    {
+      "id": "pseudo",
+      "en": "pseudo",
+      "zh_meaning": "伪、假的前缀：pseudocode、CSS 伪类",
+      "zh_homophone": "苏斗",
+      "category": "concept",
+      "ipa": "/ˈsuːdoʊ/",
+      "note": "p 完全不发音，读「苏斗」。常见误读：把 p 读出来变成「普苏斗」",
+      "tts_candidates": [
+        "pseudo"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Pseudocode",
+      "ref_type": "wikipedia",
+      "audio": "/audio/pseudo-f9faa18f.mp3"
+    },
+    {
+      "id": "sudo",
+      "en": "sudo",
+      "zh_meaning": "Linux 提权命令，superuser do 的缩写",
+      "zh_homophone": "苏杜 / 苏斗",
+      "category": "tooling",
+      "ipa": "/ˈsuːduː/",
+      "note": "来自 su + do，/ˈsuːduː/ 和 /ˈsuːdoʊ/ 都被社区接受。误读：读成「仨都」或逐字母 S-U-D-O",
+      "tts_candidates": [
+        "sudo",
+        "soo doo"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Sudo",
+      "ref_type": "wikipedia",
+      "audio": "/audio/sudo-311f17e2.mp3"
+    },
+    {
+      "id": "null",
+      "en": "null",
+      "zh_meaning": "空值，编程语言中表示无值的字面量",
+      "zh_homophone": "纳儿",
+      "category": "concept",
+      "ipa": "/nʌl/",
+      "note": "u 发 /ʌ/，与 dull 同韵，收尾是含糊的 l。国内经典误读：读成「孬」、「努」或 /nuːl/",
+      "tts_candidates": [
+        "null"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Null_pointer",
+      "ref_type": "wikipedia",
+      "audio": "/audio/null-0c281c92.mp3"
+    },
+    {
+      "id": "linux",
+      "en": "Linux",
+      "zh_meaning": "开源操作系统内核，服务器事实标准",
+      "zh_homophone": "里纳克斯",
+      "category": "infra",
+      "ipa": "/ˈlɪnʊks/",
+      "note": "Linus 本人读 /ˈlɪnʊks/，Li 发短音「里」。常见误读：类比 Linus 英文名读成「莱纳克斯」/laɪnəks/",
+      "tts_candidates": [
+        "Linux"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Linux",
+      "ref_type": "wikipedia",
+      "audio": "/audio/linux-9b15e455.mp3"
+    },
+    {
+      "id": "ubuntu",
+      "en": "Ubuntu",
+      "zh_meaning": "最流行的 Linux 发行版，源自非洲祖鲁语",
+      "zh_homophone": "乌本图",
+      "category": "infra",
+      "ipa": "/ʊˈbʊntuː/",
+      "note": "官方读法 oo-BOON-too，重音在中间，u 都发「乌」。常见误读：读成「优班图」/juːˈbæntuː/",
+      "tts_candidates": [
+        "Ubuntu"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Ubuntu",
+      "ref_type": "wikipedia",
+      "audio": "/audio/ubuntu-5ac81592.mp3"
+    },
+    {
+      "id": "apache",
+      "en": "Apache",
+      "zh_meaning": "老牌开源基金会及同名 Web 服务器",
+      "zh_homophone": "厄帕奇",
+      "category": "infra",
+      "ipa": "/əˈpætʃi/",
+      "note": "四个音 uh-PATCH-ee，词尾 e 要发音。常见误读：读成「阿帕吃」三音节吞掉尾音",
+      "tts_candidates": [
+        "Apache"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Apache_HTTP_Server",
+      "ref_type": "wikipedia",
+      "audio": "/audio/apache-854d279a.mp3"
+    },
+    {
+      "id": "query",
+      "en": "query",
+      "zh_meaning": "查询，SQL、检索、RAG 场景的核心动词",
+      "zh_homophone": "克维瑞",
+      "category": "rag",
+      "ipa": "/ˈkwɪri/",
+      "note": "qu 发 /kw/，e 发短音 /ɪ/，美音 /ˈkwɪri/。常见误读：读成「夸瑞」/ˈkwaɪri/ 或「Q 瑞」",
+      "tts_candidates": [
+        "query"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Query_language",
+      "ref_type": "wikipedia",
+      "audio": "/audio/query-e0c435df.mp3"
+    },
+    {
+      "id": "variable",
+      "en": "variable",
+      "zh_meaning": "变量，编程最基础的概念之一",
+      "zh_homophone": "外瑞厄宝",
+      "category": "concept",
+      "ipa": "/ˈvɛriəbl/",
+      "note": "重音在第一音节 VAR-i-able，四音节。常见误读：重音后移读成 va-RAI-able",
+      "tts_candidates": [
+        "variable"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Variable_(computer_science)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/variable-20eb47ce.mp3"
+    },
+    {
+      "id": "integer",
+      "en": "integer",
+      "zh_meaning": "整数类型，int 的全称",
+      "zh_homophone": "因提哲",
+      "category": "concept",
+      "ipa": "/ˈɪntɪdʒər/",
+      "note": "重音在首音节，g 发 /dʒ/，读 IN-ti-jer。国内经典误读：类比 tiger 读成「因太格」/ɪnˈtaɪɡə/",
+      "tts_candidates": [
+        "integer"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Integer_(computer_science)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/integer-7edcf861.mp3"
+    },
+    {
+      "id": "parameter",
+      "en": "parameter",
+      "zh_meaning": "参数，函数入参和模型参数量的参",
+      "zh_homophone": "珀拉米特",
+      "category": "concept",
+      "ipa": "/pəˈræmɪtər/",
+      "note": "重音在第二音节 pa-RA-me-ter。常见误读：类比 meter 把重音放在 para 或 me 上",
+      "tts_candidates": [
+        "parameter"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Parameter_(computer_programming)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/parameter-ee70c523.mp3"
+    },
+    {
+      "id": "repository",
+      "en": "repository",
+      "zh_meaning": "代码仓库，git repo 的全称",
+      "zh_homophone": "瑞泡泽托瑞",
+      "category": "tooling",
+      "ipa": "/rɪˈpɑːzətɔːri/",
+      "note": "重音在第二音节 re-PO-si-to-ry，五音节。常见误读：按 repo 的印象读成 REE-po-si-tory",
+      "tts_candidates": [
+        "repository"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Repository_(version_control)",
+      "ref_type": "wikipedia",
+      "audio": "/audio/repository-0994a37e.mp3"
+    },
+    {
+      "id": "hierarchy",
+      "en": "hierarchy",
+      "zh_meaning": "层级结构，架构与组织中的高频词",
+      "zh_homophone": "海儿拉尔基",
+      "category": "concept",
+      "ipa": "/ˈhaɪərɑːrki/",
+      "note": "ch 发 /k/，读 HIGH-er-ar-ky，重音在首音节。常见误读：ch 读成 /tʃ/，或吞成三音节「海拉基」",
+      "tts_candidates": [
+        "hierarchy"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Hierarchy",
+      "ref_type": "wikipedia",
+      "audio": "/audio/hierarchy-da44ad6e.mp3"
+    },
+    {
+      "id": "maven",
+      "en": "Maven",
+      "zh_meaning": "Java 生态最主流的构建与依赖管理工具",
+      "zh_homophone": "梅文",
+      "category": "tooling",
+      "ipa": "/ˈmeɪvn/",
+      "note": "a 发 /eɪ/，读 MAY-ven「梅文」。国内经典误读：读成「妈文」/ˈmɑːvn/",
+      "tts_candidates": [
+        "Maven"
+      ],
+      "ref_url": "https://maven.apache.org/",
+      "ref_type": "official",
+      "audio": "/audio/maven-50df6666.mp3"
+    },
+    {
+      "id": "deno",
+      "en": "Deno",
+      "zh_meaning": "Ryan Dahl 开发的 TS 优先 JS 运行时",
+      "zh_homophone": "迪诺",
+      "category": "tooling",
+      "ipa": "/ˈdiːnoʊ/",
+      "note": "官方澄清读 DEE-no，同吉祥物恐龙 Dino。误读：读成「德诺」/ˈdɛnoʊ/ 或 day-no",
+      "tts_text": "Deeno",
+      "tts_candidates": [
+        "Deno",
+        "Deeno",
+        "dee no"
+      ],
+      "ref_url": "https://github.com/denoland/deno/issues/5707",
+      "ref_type": "github",
+      "audio": "/audio/deno-b6e3e3c7.mp3"
+    },
+    {
+      "id": "vue",
+      "en": "Vue",
+      "zh_meaning": "国人主导的渐进式前端框架",
+      "zh_homophone": "维尤（同 view）",
+      "category": "tooling",
+      "ipa": "/vjuː/",
+      "note": "官方文档开篇即注明：读音同 view /vjuː/。常见误读：逐字母 V-U-E",
+      "tts_text": "view",
+      "tts_candidates": [
+        "Vue",
+        "view"
+      ],
+      "ref_url": "https://vuejs.org/guide/introduction.html",
+      "ref_type": "official",
+      "audio": "/audio/vue-62d829a0.mp3"
+    },
+    {
+      "id": "scipy",
+      "en": "SciPy",
+      "zh_meaning": "Python 科学计算库，NumPy 生态核心成员",
+      "zh_homophone": "赛派",
+      "category": "tooling",
+      "ipa": "/ˈsaɪpaɪ/",
+      "note": "官方 README 注明读 Sigh Pie（赛-派），Sci 取自 science。经典误读：读成 skippy「斯基皮」",
+      "tts_text": "sigh pie",
+      "tts_candidates": [
+        "SciPy",
+        "sci py",
+        "sigh pie"
+      ],
+      "ref_url": "https://github.com/scipy/scipy",
+      "ref_type": "github",
+      "audio": "/audio/scipy-07426ad5.mp3"
+    },
+    {
+      "id": "claude",
+      "en": "Claude",
+      "zh_meaning": "Anthropic 的大模型系列与聊天助手，名字是法语男名",
+      "zh_homophone": "克洛德（连读成一个音节）",
+      "category": "model",
+      "ipa": "/klɔːd/",
+      "note": "英语单音节 /klɔːd/，与 clawed 同音，元音同 law；不要读成 cloud「克劳的」，也别拆成「克-劳-德」三个响亮音节",
+      "tts_candidates": [
+        "Claude",
+        "clawed",
+        "klawd"
+      ],
+      "ref_url": "https://www.anthropic.com/claude",
+      "ref_type": "official",
+      "audio": "/audio/claude-b3f0c179.mp3"
+    },
+    {
+      "id": "claude-code",
+      "en": "Claude Code",
+      "zh_meaning": "Anthropic 官方终端 AI 编程智能体，Agentic Coding 代表工具",
+      "zh_homophone": "克洛德·扣德",
+      "category": "tooling",
+      "ipa": "/klɔːd koʊd/",
+      "note": "Claude /ɔː/（同 law）与 Code /oʊ/（同 low）元音不同、并不押韵；常见误读是把两个词读成一样的「扣」，或把 Claude 读成三音节",
+      "tts_candidates": [
+        "Claude Code",
+        "clawed code"
+      ],
+      "ref_url": "https://www.anthropic.com/claude-code",
+      "ref_type": "official",
+      "audio": "/audio/claude-code-fdb66667.mp3"
+    },
+    {
+      "id": "sonnet",
+      "en": "Sonnet",
+      "zh_meaning": "十四行诗；Claude 系列的中档主力模型名",
+      "zh_homophone": "桑尼特",
+      "category": "model",
+      "ipa": "/ˈsɒnɪt/",
+      "note": "重音在首音节 SON，尾音弱化成 /ɪt/；常见误读是重音后移读成 so-NET「搜奈特」，把 -net 读成 network 的 net",
+      "tts_candidates": [
+        "Sonnet",
+        "sonnit",
+        "SON it"
+      ],
+      "ref_url": "https://www.anthropic.com/claude/sonnet",
+      "ref_type": "official",
+      "audio": "/audio/sonnet-e940a452.mp3"
+    },
+    {
+      "id": "haiku",
+      "en": "Haiku",
+      "zh_meaning": "日本俳句；Claude 系列最快最轻量的模型名",
+      "zh_homophone": "嗨库",
+      "category": "model",
+      "ipa": "/ˈhaɪkuː/",
+      "note": "英语读「嗨-库」两个音节、重音在前；常见误读是按日语罗马音拆成三拍「哈-伊-库」，或把 hai 读成「黑」",
+      "tts_candidates": [
+        "Haiku",
+        "high koo",
+        "hyku"
+      ],
+      "ref_url": "https://www.anthropic.com/claude/haiku",
+      "ref_type": "official",
+      "audio": "/audio/haiku-b3f5eeef.mp3"
+    },
+    {
+      "id": "fable",
+      "en": "Fable",
+      "zh_meaning": "寓言；Anthropic 2026 年 Mythos 级模型的公开版（Fable 5）",
+      "zh_homophone": "费波",
+      "category": "model",
+      "ipa": "/ˈfeɪbəl/",
+      "note": "读 FEY-bl「费波」，a 发字母 A 的音（同 table）；常见误读是按拼读念成「法布勒」「法伯」，把 a 读成 /æ/",
+      "tts_candidates": [
+        "Fable",
+        "fay bul",
+        "fayble"
+      ],
+      "ref_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+      "ref_type": "official",
+      "audio": "/audio/fable-a734cd53.mp3"
+    },
+    {
+      "id": "mythos",
+      "en": "Mythos",
+      "zh_meaning": "神话体系；Anthropic 2026 年位于 Opus 之上的最高模型层级",
+      "zh_homophone": "麦瑟斯",
+      "category": "model",
+      "ipa": "/ˈmaɪθɒs/",
+      "note": "词典两读并存：MY-thos /ˈmaɪθɒs/ 更常见，MITH-os 也可；th 是咬舌音 /θ/，别读成「米托斯」或把 th 发成 t、s",
+      "tts_candidates": [
+        "Mythos",
+        "MY thoss",
+        "my thos"
+      ],
+      "ref_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+      "ref_type": "official",
+      "audio": "/audio/mythos-711eb30c.mp3"
+    },
+    {
+      "id": "cursor",
+      "en": "Cursor",
+      "zh_meaning": "AI 优先的代码编辑器，基于 VS Code 深度改造",
+      "zh_homophone": "克儿瑟",
+      "category": "tooling",
+      "ipa": "/ˈkɜːrsər/",
+      "note": "就是「光标」这个词，重音在前、尾音是弱读 /ər/；常见误读是把 -sor 读重成「搜／索」，念成「克搜」「卡索」",
+      "tts_candidates": [
+        "Cursor",
+        "kurser"
+      ],
+      "ref_url": "https://cursor.com",
+      "ref_type": "official",
+      "audio": "/audio/cursor-17004d41.mp3"
+    },
+    {
+      "id": "copilot",
+      "en": "Copilot",
+      "zh_meaning": "GitHub 的 AI 编程助手，AI 结对编程的开创者",
+      "zh_homophone": "蔻派勒特",
+      "category": "tooling",
+      "ipa": "/ˈkoʊˌpaɪlət/",
+      "note": "co + pilot（副驾驶），pi 发「派」/paɪ/；常见误读是把 pi 读成「皮」，念成「蔻皮勒特」，或把 co 读成「靠」",
+      "tts_candidates": [
+        "Copilot",
+        "co pilot",
+        "koh pylot"
+      ],
+      "ref_url": "https://github.com/features/copilot",
+      "ref_type": "official",
+      "audio": "/audio/copilot-ddcf2ee8.mp3"
+    },
+    {
+      "id": "gemini-cli",
+      "en": "Gemini CLI",
+      "zh_meaning": "Google 开源的终端 AI 编程智能体，由 Gemini 模型驱动",
+      "zh_homophone": "杰米奈 C-L-I",
+      "category": "tooling",
+      "note": "Gemini 谷歌官方读「杰米奈」/ˈdʒɛmɪnaɪ/；CLI 逐字母读 C-L-I，不要连读成「克利」或「克莱」",
+      "tts_text": "Gemini C L I",
+      "tts_candidates": [
+        "Gemini CLI",
+        "Gemini C L I",
+        "Gemini see el eye"
+      ],
+      "ref_url": "https://github.com/google-gemini/gemini-cli",
+      "ref_type": "github",
+      "audio": "/audio/gemini-cli-0a3d19c0.mp3"
+    },
+    {
+      "id": "cline",
+      "en": "Cline",
+      "zh_meaning": "开源 VS Code AI 编程智能体，可自主改代码、跑命令",
+      "zh_homophone": "克莱恩（一口气读）",
+      "category": "agent",
+      "ipa": "/klaɪn/",
+      "note": "单音节，与 Klein、decline 的 -cline 同音；中国开发者常拆成「C-line（西莱恩）」，官方仓库专门有 issue 纠正这个误读",
+      "tts_candidates": [
+        "Cline",
+        "kline",
+        "Klein"
+      ],
+      "ref_url": "https://github.com/cline/cline",
+      "ref_type": "github",
+      "audio": "/audio/cline-857ecd65.mp3"
+    },
+    {
+      "id": "aider",
+      "en": "Aider",
+      "zh_meaning": "老牌终端 AI 结对编程工具，深度 Git 集成是招牌",
+      "zh_homophone": "诶德尔",
+      "category": "tooling",
+      "ipa": "/ˈeɪdər/",
+      "note": "就是英语单词 aider「帮助者」，读 AY-der，与 raider 押韵；别因开头是 AI 读成「A-I-der」，也别按法语读「诶迭」",
+      "tts_candidates": [
+        "aider",
+        "ay der"
+      ],
+      "ref_url": "https://aider.chat",
+      "ref_type": "official",
+      "audio": "/audio/aider-3cf2f865.mp3"
+    },
+    {
+      "id": "v0",
+      "en": "v0",
+      "zh_meaning": "Vercel 的 AI 生成 UI 与全栈应用工具，文字直出 React 页面",
+      "zh_homophone": "维·零（vee zero）",
+      "category": "tooling",
+      "note": "官方读 vee zero（字母 V + zero）；常见误读是照版本号习惯读成 v-oh「V 欧」，或中英混读成「V 零」",
+      "tts_text": "vee zero",
+      "tts_candidates": [
+        "v0",
+        "vee zero",
+        "v zero"
+      ],
+      "ref_url": "https://v0.app",
+      "ref_type": "official",
+      "audio": "/audio/v0-622056cb.mp3"
+    },
+    {
+      "id": "lovable",
+      "en": "Lovable",
+      "zh_meaning": "瑞典 AI 建站独角兽，对话式生成完整 Web 应用",
+      "zh_homophone": "拉佛波",
+      "category": "tooling",
+      "ipa": "/ˈlʌvəbəl/",
+      "note": "就是 love + able「可爱的」，重音在 LOV，后两个音节全部弱读；常见误读是重音跑到中间，读成「楼哇宝」「洛瓦布尔」",
+      "tts_candidates": [
+        "Lovable",
+        "luv uh bul"
+      ],
+      "ref_url": "https://lovable.dev",
+      "ref_type": "official",
+      "audio": "/audio/lovable-6d215ff4.mp3"
+    },
+    {
+      "id": "replit",
+      "en": "Replit",
+      "zh_meaning": "在线 IDE 与 AI 建应用平台，浏览器写代码直接部署",
+      "zh_homophone": "瑞普利特（重音在前）",
+      "category": "tooling",
+      "ipa": "/ˈrɛplɪt/",
+      "note": "官方博客明确读 REP-lit（REPL + it），重音在首音节；常见误读是拆成 re-plit 把重音放后面，读成「锐-普利特」",
+      "tts_candidates": [
+        "Replit",
+        "rep lit",
+        "repplit"
+      ],
+      "ref_url": "https://blog.replit.com/dotcom",
+      "ref_type": "official",
+      "audio": "/audio/replit-79bf8587.mp3"
+    },
+    {
+      "id": "jetbrains",
+      "en": "JetBrains",
+      "zh_meaning": "IntelliJ、PyCharm 等 IDE 厂商，AI Assistant 与 Junie 出品方",
+      "zh_homophone": "杰特布雷恩斯",
+      "category": "tooling",
+      "ipa": "/ˈdʒɛtˌbreɪnz/",
+      "note": "Jet + brains（脑子），brains 读「布雷恩斯」带尾音 /z/；常见误读是把 brains 读成人名 Brian「布莱恩」，或丢掉词尾 s",
+      "tts_candidates": [
+        "JetBrains",
+        "jet brains",
+        "jet braynz"
+      ],
+      "ref_url": "https://www.jetbrains.com",
+      "ref_type": "official",
+      "audio": "/audio/jetbrains-1f42b7ac.mp3"
+    },
+    {
+      "id": "kiro",
+      "en": "Kiro",
+      "zh_meaning": "AWS 出品的 AI IDE，主打 Spec 驱动的智能体开发",
+      "zh_homophone": "基罗",
+      "category": "tooling",
+      "ipa": "/ˈkɪroʊ/",
+      "note": "官方读 KEER-oh「基罗」，名字源自日语「岐路」（十字路口）；常见误读是照 Cairo 的样子读成「开罗」/ˈkaɪroʊ/",
+      "tts_text": "keero",
+      "tts_candidates": [
+        "Kiro",
+        "keero",
+        "kee roh"
+      ],
+      "ref_url": "https://kiro.dev",
+      "ref_type": "official",
+      "audio": "/audio/kiro-37577695.mp3"
+    },
+    {
+      "id": "grok",
+      "en": "Grok",
+      "zh_meaning": "xAI 的大模型与聊天机器人，名字出自海因莱因科幻小说",
+      "zh_homophone": "格罗克（连读成一个音节）",
+      "category": "model",
+      "ipa": "/ɡrɒk/",
+      "note": "单音节，与 rock 押韵，原义「心领神会」；别拆成「格-罗-克」三拍；注意芯片公司 Groq 拼写不同但读音完全相同",
+      "tts_candidates": [
+        "Grok",
+        "grock"
+      ],
+      "ref_url": "https://en.wikipedia.org/wiki/Grok",
+      "ref_type": "wikipedia",
+      "audio": "/audio/grok-801e3c45.mp3"
     }
   ]
 }
