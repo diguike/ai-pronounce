@@ -4385,6 +4385,151 @@
       "ref_url": "https://en.wikipedia.org/wiki/Grok",
       "ref_type": "wikipedia",
       "audio": "/audio/grok-801e3c45.mp3"
+    },
+    {
+      "id": "niche",
+      "en": "niche",
+      "zh_meaning": "利基、小众细分市场，产品和创业语境高频词",
+      "zh_homophone": "尼希 / 尼吃",
+      "category": "concept",
+      "ipa": "/niːʃ/",
+      "note": "英式 /niːʃ/「尼希」和美式 /nɪtʃ/「尼吃」都对，词尾是 sh/ch 而非硬辅音。常见误读：类比 Nike 读成「奈吉」，或逐字母拼成「尼可」",
+      "tts_candidates": [
+        "niche"
+      ],
+      "audio": "/audio/niche-f4cc2c71.mp3"
+    },
+    {
+      "id": "route",
+      "en": "route",
+      "zh_meaning": "路由、路径，网络与前端路由的那个 route",
+      "zh_homophone": "入特 / 绕特",
+      "category": "infra",
+      "ipa": "/ruːt/",
+      "note": "英式和多数网络语境读 /ruːt/「入特」（同 root），美式也常读 /raʊt/「绕特」。router 同理两读。常见误读：读成「肉特」或与 rout（溃败）混",
+      "tts_candidates": [
+        "route"
+      ],
+      "audio": "/audio/route-24eb7d5b.mp3"
+    },
+    {
+      "id": "data",
+      "en": "data",
+      "zh_meaning": "数据，AI 工程一切的起点",
+      "zh_homophone": "戴塔 / 大塔",
+      "category": "concept",
+      "ipa": "/ˈdeɪtə/",
+      "note": "主流读 /ˈdeɪtə/「戴塔」，da 发字母 A 的音；/ˈdætə/「大塔」也被接受。常见误读：只会读「达塔」并把 t 读得很重",
+      "tts_candidates": [
+        "data"
+      ],
+      "audio": "/audio/data-880ff05c.mp3"
+    },
+    {
+      "id": "status",
+      "en": "status",
+      "zh_meaning": "状态，HTTP status code 的那个 status",
+      "zh_homophone": "斯戴特斯",
+      "category": "concept",
+      "ipa": "/ˈsteɪtəs/",
+      "note": "首音节重读、sta 发 /steɪ/「斯戴」（同 state）；/ˈstætəs/ 也可。常见误读：读成「斯塔特斯」把 sta 读短，或重音后移",
+      "tts_candidates": [
+        "status"
+      ],
+      "audio": "/audio/status-27255b80.mp3"
+    },
+    {
+      "id": "char",
+      "en": "char",
+      "zh_meaning": "字符类型，character 的缩写，几乎所有语言都有",
+      "zh_homophone": "卡尔 / 切尔",
+      "category": "concept",
+      "ipa": "/kɑːr/",
+      "note": "取自 character，读 /kɑːr/「卡尔」（同 car）或 /tʃɑːr/「切尔」两派都有。常见误读：读成「查」/tʃɑː/ 之外还有人读成「差」或字母 C",
+      "tts_candidates": [
+        "char",
+        "kar"
+      ],
+      "audio": "/audio/char-eeb69d49.mp3"
+    },
+    {
+      "id": "enum",
+      "en": "enum",
+      "zh_meaning": "枚举类型，enumeration 的缩写",
+      "zh_homophone": "衣纳姆",
+      "category": "concept",
+      "ipa": "/ˈiːnʌm/",
+      "note": "取自 enumeration，重音在首音节，读「衣-纳姆」/ˈiːnʌm/。常见误读：读成「诶弄」或把重音放后面读成 e-NUM",
+      "tts_candidates": [
+        "enum",
+        "ee num"
+      ],
+      "audio": "/audio/enum-89b8a58a.mp3"
+    },
+    {
+      "id": "column",
+      "en": "column",
+      "zh_meaning": "列，数据库表和 DataFrame 的列",
+      "zh_homophone": "考勒姆（n 不发音）",
+      "category": "concept",
+      "ipa": "/ˈkɒləm/",
+      "note": "词尾 n 完全不发音，读「考勒姆」，与 solemn 同款静音 n。常见误读：把 n 读出来变成「考勒目恩」",
+      "tts_candidates": [
+        "column"
+      ],
+      "audio": "/audio/column-94562a40.mp3"
+    },
+    {
+      "id": "label",
+      "en": "label",
+      "zh_meaning": "标签，监督学习里给数据打的标注",
+      "zh_homophone": "雷剖",
+      "category": "concept",
+      "ipa": "/ˈleɪbəl/",
+      "note": "la 发字母 A 的音 /leɪ/「雷」（同 table 的 ta），重音在前。常见误读：按拼读念成「拉伯」/ˈlæbəl/，与 label 的动词也一样读",
+      "tts_candidates": [
+        "label"
+      ],
+      "audio": "/audio/label-fc03f965.mp3"
+    },
+    {
+      "id": "library",
+      "en": "library",
+      "zh_meaning": "库、程序库，import 的那个 library",
+      "zh_homophone": "赖不瑞瑞",
+      "category": "tooling",
+      "ipa": "/ˈlaɪbreri/",
+      "note": "读「赖-不瑞-瑞」/ˈlaɪbreri/，含两个 r。常见误读：吞掉中间的 r 读成「赖bri」，或读成「赖bao」把 bra 读错",
+      "tts_candidates": [
+        "library"
+      ],
+      "audio": "/audio/library-538628f8.mp3"
+    },
+    {
+      "id": "length",
+      "en": "length",
+      "zh_meaning": "长度，.length 是最高频属性之一",
+      "zh_homophone": "冷可斯",
+      "category": "concept",
+      "ipa": "/leŋθ/",
+      "note": "中间是 ng 鼻音、结尾是 th /θ/，读「冷(g)斯」。常见误读：漏掉 ng 读成「len斯」，或把 th 读成 s/t 变「冷特」",
+      "tts_candidates": [
+        "length"
+      ],
+      "audio": "/audio/length-2910876e.mp3"
+    },
+    {
+      "id": "image",
+      "en": "image",
+      "zh_meaning": "图像 / 镜像，AI 视觉和容器镜像都用这个词",
+      "zh_homophone": "衣米之",
+      "category": "concept",
+      "ipa": "/ˈɪmɪdʒ/",
+      "note": "两个音节都发短音 /ɪ/、重音在前，读「衣米之」，词尾是 /dʒ/。常见误读：把第二音节读成 age「诶之」变成「衣妹之」",
+      "tts_candidates": [
+        "image"
+      ],
+      "audio": "/audio/image-024fc982.mp3"
     }
   ]
 }
