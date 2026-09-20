@@ -4530,6 +4530,498 @@
         "image"
       ],
       "audio": "/audio/image-024fc982.mp3"
+    },
+    {
+      "id": "chatgpt",
+      "en": "ChatGPT",
+      "zh_meaning": "OpenAI 的 AI 助手产品，可用于对话、写作与分析",
+      "zh_homophone": "恰特 G-P-T",
+      "category": "tooling",
+      "ipa": "/tʃæt ˌdʒiː piː ˈtiː/",
+      "aliases": [
+        "Chat GPT"
+      ],
+      "related": [
+        "gpt",
+        "codex"
+      ],
+      "note": "Chat 按单词读，GPT 逐字母读；末尾 t 与 G 衔接，不必额外加一个「特」的元音。",
+      "tts_text": "Chat G P T",
+      "ref_url": "https://learn.chatgpt.com/docs/quickstart",
+      "ref_type": "official",
+      "audio": "/audio/chatgpt-45313da7.mp3"
+    },
+    {
+      "id": "chatgpt-work",
+      "en": "ChatGPT Work",
+      "zh_meaning": "ChatGPT 中执行研究、分析和交付文档等多步骤任务的工作模式",
+      "zh_homophone": "恰特 G-P-T 沃克",
+      "category": "agent",
+      "ipa": "/tʃæt ˌdʒiː piː ˈtiː wɜːrk/",
+      "aliases": [
+        "Chat GPT Work"
+      ],
+      "related": [
+        "chatgpt",
+        "codex",
+        "cowork"
+      ],
+      "note": "Work 的元音与 bird 中的元音相近，美式读法带卷舌；不要读成 walk。",
+      "tts_text": "Chat G P T Work",
+      "ref_url": "https://learn.chatgpt.com/zh-Hans/docs/get-started-with-work",
+      "ref_type": "official",
+      "audio": "/audio/chatgpt-work-1730bab6.mp3"
+    },
+    {
+      "id": "gpt-6-astra",
+      "en": "GPT-6 Astra",
+      "zh_meaning": "OpenAI 的 GPT-6 系列模型，面向复杂的端到端任务",
+      "zh_homophone": "G-P-T 西克斯 艾斯特拉",
+      "category": "model",
+      "ipa": "/ˌdʒiː piː ˈtiː sɪks ˈæstrə/",
+      "aliases": [
+        "Astra",
+        "GPT 6 Astra",
+        "gpt-6-astra"
+      ],
+      "related": [
+        "gpt",
+        "chatgpt",
+        "codex"
+      ],
+      "note": "Astra 按英语常见读法读 AS-truh，重音在首音节；这里是英语读音助记，并非官方音标声明。",
+      "tts_text": "G P T six Astra",
+      "ref_url": "https://developers.openai.com/api/docs/models/all",
+      "ref_type": "official",
+      "audio": "/audio/gpt-6-astra-07570a6c.mp3"
+    },
+    {
+      "id": "gpt-5-6-sol",
+      "en": "GPT-5.6 Sol",
+      "zh_meaning": "OpenAI GPT-5.6 系列中面向复杂专业任务的模型",
+      "zh_homophone": "G-P-T 法伊夫 point 西克斯 索尔",
+      "category": "model",
+      "ipa": "/ˌdʒiː piː ˈtiː faɪv pɔɪnt sɪks soʊl/",
+      "aliases": [
+        "Sol",
+        "GPT 5.6 Sol",
+        "gpt-5.6-sol"
+      ],
+      "related": [
+        "gpt",
+        "chatgpt",
+        "codex"
+      ],
+      "note": "5.6 读 five point six；Sol 这里采用英语 /soʊl/，与 soul 同音；官方模型文档未标注音标。",
+      "tts_text": "G P T five point six Sol",
+      "ref_url": "https://developers.openai.com/api/docs/models/all",
+      "ref_type": "official",
+      "audio": "/audio/gpt-5-6-sol-3234ed7d.mp3"
+    },
+    {
+      "id": "gpt-5-6-terra",
+      "en": "GPT-5.6 Terra",
+      "zh_meaning": "OpenAI GPT-5.6 系列中兼顾能力与成本的模型",
+      "zh_homophone": "G-P-T 法伊夫 point 西克斯 泰拉",
+      "category": "model",
+      "ipa": "/ˌdʒiː piː ˈtiː faɪv pɔɪnt sɪks ˈterə/",
+      "aliases": [
+        "Terra",
+        "GPT 5.6 Terra",
+        "gpt-5.6-terra"
+      ],
+      "related": [
+        "gpt",
+        "chatgpt",
+        "codex"
+      ],
+      "note": "5.6 读 five point six；Terra 按英语常见读法读 TERR-uh，重音在前，尾音弱化；非官方音标声明。",
+      "tts_text": "G P T five point six Terra",
+      "ref_url": "https://developers.openai.com/api/docs/models/all",
+      "ref_type": "official",
+      "audio": "/audio/gpt-5-6-terra-ae2016b4.mp3"
+    },
+    {
+      "id": "gpt-5-6-luna",
+      "en": "GPT-5.6 Luna",
+      "zh_meaning": "OpenAI GPT-5.6 系列中面向成本敏感任务的模型",
+      "zh_homophone": "G-P-T 法伊夫 point 西克斯 露娜",
+      "category": "model",
+      "ipa": "/ˌdʒiː piː ˈtiː faɪv pɔɪnt sɪks ˈluːnə/",
+      "aliases": [
+        "Luna",
+        "GPT 5.6 Luna",
+        "gpt-5.6-luna"
+      ],
+      "related": [
+        "gpt",
+        "chatgpt",
+        "codex"
+      ],
+      "note": "5.6 读 five point six；Luna 按英语常见读法读 LOO-nuh，重音在首音节；非官方音标声明。",
+      "tts_text": "G P T five point six Luna",
+      "ref_url": "https://developers.openai.com/api/docs/models/all",
+      "ref_type": "official",
+      "audio": "/audio/gpt-5-6-luna-2f79d208.mp3"
+    },
+    {
+      "id": "claude-opus-5",
+      "en": "Claude Opus 5",
+      "zh_meaning": "Anthropic 的 Claude Opus 系列 5 版模型",
+      "zh_homophone": "克洛德 欧帕斯 法伊夫",
+      "category": "model",
+      "ipa": "/klɔːd ˈoʊpəs faɪv/",
+      "aliases": [
+        "Opus 5",
+        "claude-opus-5"
+      ],
+      "related": [
+        "claude",
+        "opus",
+        "claude-code"
+      ],
+      "note": "Claude 读一个音节，与 clawed 同音；版本号 5 读 five。名称的重音与单独词条相同。",
+      "tts_text": "Claude Opus five",
+      "ref_url": "https://www.anthropic.com/system-cards",
+      "ref_type": "official",
+      "audio": "/audio/claude-opus-5-f92fef28.mp3"
+    },
+    {
+      "id": "claude-sonnet-5",
+      "en": "Claude Sonnet 5",
+      "zh_meaning": "Anthropic 的 Claude Sonnet 系列 5 版模型",
+      "zh_homophone": "克洛德 桑尼特 法伊夫",
+      "category": "model",
+      "ipa": "/klɔːd ˈsɑːnɪt faɪv/",
+      "aliases": [
+        "Sonnet 5",
+        "claude-sonnet-5"
+      ],
+      "related": [
+        "claude",
+        "sonnet",
+        "claude-code"
+      ],
+      "note": "Claude 读一个音节，与 clawed 同音；版本号 5 读 five。名称的重音与单独词条相同。",
+      "tts_text": "Claude Sonnet five",
+      "ref_url": "https://www.anthropic.com/system-cards",
+      "ref_type": "official",
+      "audio": "/audio/claude-sonnet-5-e07f5bef.mp3"
+    },
+    {
+      "id": "claude-fable-5-1",
+      "en": "Claude Fable 5.1",
+      "zh_meaning": "Anthropic 的 Claude Fable 系列 5.1 版模型",
+      "zh_homophone": "克洛德 费波 法伊夫 point 万",
+      "category": "model",
+      "ipa": "/klɔːd ˈfeɪbəl faɪv pɔɪnt wʌn/",
+      "aliases": [
+        "Fable 5.1",
+        "claude-fable-5-1"
+      ],
+      "related": [
+        "claude",
+        "fable",
+        "claude-code"
+      ],
+      "note": "Claude 读一个音节，与 clawed 同音；版本号 5.1 读 five point one。名称的重音与单独词条相同。",
+      "tts_text": "Claude Fable five point one",
+      "ref_url": "https://www.anthropic.com/system-cards",
+      "ref_type": "official",
+      "audio": "/audio/claude-fable-5-1-ab2c7e51.mp3"
+    },
+    {
+      "id": "claude-mythos-5-1",
+      "en": "Claude Mythos 5.1",
+      "zh_meaning": "Anthropic 的 Claude Mythos 系列 5.1 版模型",
+      "zh_homophone": "克洛德 麦瑟斯 法伊夫 point 万",
+      "category": "model",
+      "ipa": "/klɔːd ˈmaɪθɑːs faɪv pɔɪnt wʌn/",
+      "aliases": [
+        "Mythos 5.1",
+        "claude-mythos-5-1"
+      ],
+      "related": [
+        "claude",
+        "mythos",
+        "claude-code"
+      ],
+      "note": "Claude 读一个音节，与 clawed 同音；版本号 5.1 读 five point one。Mythos 有多种英语读法，这里采用 MY-thos；th 为 /θ/。",
+      "tts_text": "Claude Mythos five point one",
+      "ref_url": "https://www.anthropic.com/system-cards",
+      "ref_type": "official",
+      "audio": "/audio/claude-mythos-5-1-07e3c4bf.mp3"
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "en": "Claude Haiku 4.5",
+      "zh_meaning": "Anthropic 的 Claude Haiku 系列 4.5 版模型",
+      "zh_homophone": "克洛德 嗨库 佛尔 point 法伊夫",
+      "category": "model",
+      "ipa": "/klɔːd ˈhaɪkuː fɔːr pɔɪnt faɪv/",
+      "aliases": [
+        "Haiku 4.5",
+        "claude-haiku-4-5"
+      ],
+      "related": [
+        "claude",
+        "haiku",
+        "claude-code"
+      ],
+      "note": "Claude 读一个音节，与 clawed 同音；版本号 4.5 读 four point five。名称的重音与单独词条相同。",
+      "tts_text": "Claude Haiku four point five",
+      "ref_url": "https://www.anthropic.com/system-cards",
+      "ref_type": "official",
+      "audio": "/audio/claude-haiku-4-5-294193ef.mp3"
+    },
+    {
+      "id": "workbuddy",
+      "en": "WorkBuddy",
+      "zh_meaning": "腾讯的 AI 办公工作台，可处理资料、文档等多步骤工作",
+      "zh_homophone": "沃克 巴迪",
+      "category": "agent",
+      "ipa": "/ˈwɜːrk ˌbʌdi/",
+      "aliases": [
+        "Work Buddy",
+        "腾讯龙虾",
+        "腾讯 WorkBuddy"
+      ],
+      "related": [
+        "codebuddy",
+        "cowork"
+      ],
+      "note": "拆成 Work + Buddy；Buddy 读 BUD-ee，u 是 /ʌ/，不是 body 的元音。Work 不读成 walk。",
+      "tts_text": "Work Buddy",
+      "ref_url": "https://copilot.tencent.com/work/",
+      "ref_type": "official",
+      "audio": "/audio/workbuddy-87902168.mp3"
+    },
+    {
+      "id": "codebuddy",
+      "en": "CodeBuddy",
+      "zh_meaning": "腾讯的 AI 编程助手，提供插件、IDE 和 CLI 形态",
+      "zh_homophone": "扣德 巴迪",
+      "category": "tooling",
+      "ipa": "/ˈkoʊd ˌbʌdi/",
+      "aliases": [
+        "Code Buddy",
+        "腾讯代码助手",
+        "腾讯云代码助手"
+      ],
+      "related": [
+        "workbuddy",
+        "claude-code",
+        "codex"
+      ],
+      "note": "Code 与代码的 code 同音；Buddy 读 BUD-ee，重音在前，别读成 body。",
+      "tts_text": "Code Buddy",
+      "ref_url": "https://cloud.tencent.com/product/workbuddy-enterprise",
+      "ref_type": "official",
+      "audio": "/audio/codebuddy-fec839ec.mp3"
+    },
+    {
+      "id": "cowork",
+      "en": "Cowork",
+      "zh_meaning": "Claude 中面向办公任务的智能体能力，可协作处理文件和工作流程",
+      "zh_homophone": "扣 沃克",
+      "category": "agent",
+      "ipa": "/ˌkoʊˈwɜːrk/",
+      "aliases": [
+        "Claude Cowork",
+        "Co-work"
+      ],
+      "related": [
+        "claude",
+        "claude-code",
+        "workbuddy"
+      ],
+      "note": "拆成 co + work；co 读 /koʊ/，不要按 cow「奶牛」读成 /kaʊ/。",
+      "tts_text": "Co work",
+      "ref_url": "https://claude.com/product/cowork",
+      "ref_type": "official",
+      "audio": "/audio/cowork-0f026c01.mp3"
+    },
+    {
+      "id": "trae",
+      "en": "TRAE",
+      "zh_meaning": "AI 编程工具，提供 IDE 与智能体协作开发能力",
+      "zh_homophone": "吹（近似 tray）",
+      "category": "tooling",
+      "ipa": "/treɪ/",
+      "aliases": [
+        "Trae IDE"
+      ],
+      "related": [
+        "cursor",
+        "claude-code"
+      ],
+      "note": "这里采用英语人名 Trae 的常见读法，与 tray 同音；中文「吹」仅助记，元音应是 /eɪ/。未将此读法标作官方唯一读法。",
+      "tts_text": "tray",
+      "ref_url": "https://www.trae.ai/",
+      "ref_type": "official",
+      "audio": "/audio/trae-0859a2f8.mp3"
+    },
+    {
+      "id": "manus",
+      "en": "Manus",
+      "zh_meaning": "可自主规划并执行研究、建站等多步骤任务的通用 AI 智能体",
+      "zh_homophone": "曼纳斯",
+      "category": "agent",
+      "ipa": "/ˈmænəs/",
+      "aliases": [
+        "Manus AI"
+      ],
+      "related": [
+        "cowork",
+        "workbuddy"
+      ],
+      "note": "这里采用英语读法 MAN-us，重音在首音节；中文圈也常按拉丁词源念「马努斯」，两者不要混作同一套音标。",
+      "tts_text": "Manus",
+      "ref_url": "https://manus.im/about",
+      "ref_type": "official",
+      "audio": "/audio/manus-217efcfc.mp3"
+    },
+    {
+      "id": "openclaw",
+      "en": "OpenClaw",
+      "zh_meaning": "开源个人 AI 助手，可通过聊天渠道调用工具执行任务",
+      "zh_homophone": "欧喷 克洛",
+      "category": "agent",
+      "ipa": "/ˈoʊpən klɔː/",
+      "aliases": [
+        "Open Claw",
+        "开源龙虾"
+      ],
+      "related": [
+        "agentic",
+        "mcp"
+      ],
+      "note": "拆成 open + claw；claw 是一个音节，元音同 law，不读成 cloud 的 /aʊ/。",
+      "tts_text": "Open Claw",
+      "ref_url": "https://openclaw.ai/",
+      "ref_type": "official",
+      "audio": "/audio/openclaw-d6b0eb89.mp3"
+    },
+    {
+      "id": "devin",
+      "en": "Devin",
+      "zh_meaning": "Cognition 的 AI 编程智能体，可协助完成软件开发任务",
+      "zh_homophone": "戴文",
+      "category": "agent",
+      "ipa": "/ˈdevɪn/",
+      "aliases": [
+        "Devin AI",
+        "Cognition Devin"
+      ],
+      "related": [
+        "claude-code",
+        "codex"
+      ],
+      "note": "按英语人名读 DEV-in，重音在前；「戴」只是助记，实际元音 /e/ 不要拉成 /eɪ/。",
+      "tts_text": "Devin",
+      "ref_url": "https://devin.ai/desktop",
+      "ref_type": "official",
+      "audio": "/audio/devin-2551b843.mp3"
+    },
+    {
+      "id": "kimi",
+      "en": "Kimi",
+      "zh_meaning": "月之暗面的 AI 助手与模型系列名称",
+      "zh_homophone": "基米",
+      "category": "model",
+      "ipa": "/ˈkiːmi/",
+      "aliases": [
+        "Moonshot Kimi",
+        "月之暗面"
+      ],
+      "related": [
+        "kimi-k2-5",
+        "deepseek"
+      ],
+      "note": "读 KEE-mee，两个音节；不要把四个字母拆开念。",
+      "tts_text": "Kee mee",
+      "ref_url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+      "ref_type": "official",
+      "audio": "/audio/kimi-550ff036.mp3"
+    },
+    {
+      "id": "kimi-k2-5",
+      "en": "Kimi K2.5",
+      "zh_meaning": "月之暗面的 Kimi 多模态模型，支持视觉理解与智能体任务",
+      "zh_homophone": "基米 K 图 point 法伊夫",
+      "category": "model",
+      "ipa": "/ˈkiːmi keɪ tuː pɔɪnt faɪv/",
+      "aliases": [
+        "Kimi-K2.5",
+        "K2.5"
+      ],
+      "related": [
+        "kimi"
+      ],
+      "note": "K 按字母读 /keɪ/；2.5 读 two point five，不读 twenty-five。",
+      "tts_text": "Kee mee K two point five",
+      "ref_url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+      "ref_type": "official",
+      "audio": "/audio/kimi-k2-5-12d45942.mp3"
+    },
+    {
+      "id": "minimax",
+      "en": "MiniMax",
+      "zh_meaning": "稀宇科技的 AI 品牌及模型系列，覆盖文本、语音等方向",
+      "zh_homophone": "迷你 麦克斯",
+      "category": "model",
+      "ipa": "/ˈmɪni mæks/",
+      "aliases": [
+        "Mini Max",
+        "稀宇科技"
+      ],
+      "related": [
+        "minimax-m2-5"
+      ],
+      "note": "拆成 mini + max；max 的 a 为 /æ/，末尾 x 发 /ks/；不要读成「麦克思」三个音节。",
+      "tts_text": "Mini Max",
+      "ref_url": "https://www.minimaxi.com/blog/minimax-m25",
+      "ref_type": "official",
+      "audio": "/audio/minimax-1ac4370e.mp3"
+    },
+    {
+      "id": "minimax-m2-5",
+      "en": "MiniMax M2.5",
+      "zh_meaning": "MiniMax 面向编程与办公智能体任务的 M2.5 模型",
+      "zh_homophone": "迷你 麦克斯 M 图 point 法伊夫",
+      "category": "model",
+      "ipa": "/ˈmɪni mæks em tuː pɔɪnt faɪv/",
+      "aliases": [
+        "MiniMax-M2.5",
+        "M2.5"
+      ],
+      "related": [
+        "minimax"
+      ],
+      "note": "M 按字母读 /em/；2.5 读 two point five。",
+      "tts_text": "Mini Max M two point five",
+      "ref_url": "https://www.minimaxi.com/blog/minimax-m25",
+      "ref_type": "official",
+      "audio": "/audio/minimax-m2-5-391390cc.mp3"
+    },
+    {
+      "id": "nano-banana",
+      "en": "Nano Banana",
+      "zh_meaning": "Google 的 Gemini 图像生成与编辑模型品牌名",
+      "zh_homophone": "奈诺 伯纳纳",
+      "category": "model",
+      "ipa": "/ˈnænoʊ bəˈnænə/",
+      "aliases": [
+        "纳米香蕉"
+      ],
+      "related": [
+        "gemini"
+      ],
+      "note": "Nano 重音在首音节，Banana 重音在中间的 NA；两个 a 的强弱不同，不要三个音节读得一样重。",
+      "tts_text": "Nano Banana",
+      "ref_url": "https://ai.google.dev/gemini-api/docs/image-generation",
+      "ref_type": "official",
+      "audio": "/audio/nano-banana-b0af17e8.mp3"
     }
   ]
 }

@@ -8,15 +8,15 @@
 
 ## 收录什么
 
-当前收录 **280+ 个术语**，覆盖：
+当前收录 **315 个术语**，覆盖：
 
 | 分类 | 举例 |
 |------|------|
-| 模型与架构 | Transformer、Mistral、Qwen、Claude、Sonnet、Haiku、Grok |
+| 模型与架构 | Transformer、Qwen、GPT-6 Astra、GPT-5.6 Sol / Terra / Luna、Claude Fable 5.1、Kimi、MiniMax、Nano Banana |
 | 训练与推理 | LoRA、RLHF、Quantization、vLLM、TensorRT、ONNX |
-| Agent 与 RAG | MCP、LangChain、Faiss、Milvus、Cline |
+| Agent 与 RAG | MCP、LangChain、Faiss、Milvus、WorkBuddy、Cowork、Manus、OpenClaw |
 | 基础设施 | Kubernetes、kubectl、nginx、etcd、Ceph、Linux、Ubuntu |
-| AI 编程工具 | Claude Code、Cursor、Copilot、Aider、Replit、Kiro |
+| AI 编程工具 | Claude Code、Cursor、Copilot、CodeBuddy、TRAE、Aider、Replit、Kiro |
 | 高频易错词 | suite、queue、height、tuple、Django、GNU、Deno、SciPy |
 
 每个词条都标注「正确读法 + 中国工程师常见的误读」，两派读法并存的词（GIF、SQL、tuple）会如实标注争议，不武断站队。

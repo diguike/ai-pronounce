@@ -2042,5 +2042,166 @@
     "bytes": 7488,
     "fetchedAt": "2026-07-22T15:24:57.727Z",
     "source": "google"
+  },
+  "chatgpt": {
+    "inputHash": "45313da7",
+    "file": "chatgpt-45313da7.mp3",
+    "bytes": 12864,
+    "fetchedAt": "2026-09-20T06:45:28.587Z",
+    "source": "google"
+  },
+  "chatgpt-work": {
+    "inputHash": "1730bab6",
+    "file": "chatgpt-work-1730bab6.mp3",
+    "bytes": 15936,
+    "fetchedAt": "2026-09-20T06:45:31.535Z",
+    "source": "google"
+  },
+  "gpt-6-astra": {
+    "inputHash": "07570a6c",
+    "file": "gpt-6-astra-07570a6c.mp3",
+    "bytes": 17856,
+    "fetchedAt": "2026-09-20T06:45:34.522Z",
+    "source": "google"
+  },
+  "gpt-5-6-sol": {
+    "inputHash": "3234ed7d",
+    "file": "gpt-5-6-sol-3234ed7d.mp3",
+    "bytes": 21888,
+    "fetchedAt": "2026-09-20T06:45:37.192Z",
+    "source": "google"
+  },
+  "gpt-5-6-terra": {
+    "inputHash": "ae2016b4",
+    "file": "gpt-5-6-terra-ae2016b4.mp3",
+    "bytes": 21888,
+    "fetchedAt": "2026-09-20T06:45:40.524Z",
+    "source": "google"
+  },
+  "gpt-5-6-luna": {
+    "inputHash": "2f79d208",
+    "file": "gpt-5-6-luna-2f79d208.mp3",
+    "bytes": 21888,
+    "fetchedAt": "2026-09-20T06:45:43.240Z",
+    "source": "google"
+  },
+  "claude-opus-5": {
+    "inputHash": "f92fef28",
+    "file": "claude-opus-5-f92fef28.mp3",
+    "bytes": 13248,
+    "fetchedAt": "2026-09-20T06:45:47.005Z",
+    "source": "google"
+  },
+  "claude-sonnet-5": {
+    "inputHash": "e07f5bef",
+    "file": "claude-sonnet-5-e07f5bef.mp3",
+    "bytes": 13248,
+    "fetchedAt": "2026-09-20T06:45:49.496Z",
+    "source": "google"
+  },
+  "claude-fable-5-1": {
+    "inputHash": "ab2c7e51",
+    "file": "claude-fable-5-1-ab2c7e51.mp3",
+    "bytes": 19776,
+    "fetchedAt": "2026-09-20T06:45:53.675Z",
+    "source": "google"
+  },
+  "claude-mythos-5-1": {
+    "inputHash": "07e3c4bf",
+    "file": "claude-mythos-5-1-07e3c4bf.mp3",
+    "bytes": 19392,
+    "fetchedAt": "2026-09-20T06:45:56.297Z",
+    "source": "google"
+  },
+  "claude-haiku-4-5": {
+    "inputHash": "294193ef",
+    "file": "claude-haiku-4-5-294193ef.mp3",
+    "bytes": 20160,
+    "fetchedAt": "2026-09-20T06:46:00.213Z",
+    "source": "google"
+  },
+  "workbuddy": {
+    "inputHash": "87902168",
+    "file": "workbuddy-87902168.mp3",
+    "bytes": 8832,
+    "fetchedAt": "2026-09-20T06:46:03.966Z",
+    "source": "google"
+  },
+  "codebuddy": {
+    "inputHash": "fec839ec",
+    "file": "codebuddy-fec839ec.mp3",
+    "bytes": 9024,
+    "fetchedAt": "2026-09-20T06:46:07.318Z",
+    "source": "google"
+  },
+  "cowork": {
+    "inputHash": "0f026c01",
+    "file": "cowork-0f026c01.mp3",
+    "bytes": 8448,
+    "fetchedAt": "2026-09-20T06:46:11.609Z",
+    "source": "google"
+  },
+  "trae": {
+    "inputHash": "0859a2f8",
+    "file": "trae-0859a2f8.mp3",
+    "bytes": 6720,
+    "fetchedAt": "2026-09-20T06:46:13.999Z",
+    "source": "google"
+  },
+  "manus": {
+    "inputHash": "217efcfc",
+    "file": "manus-217efcfc.mp3",
+    "bytes": 9024,
+    "fetchedAt": "2026-09-20T06:46:17.842Z",
+    "source": "google"
+  },
+  "openclaw": {
+    "inputHash": "d6b0eb89",
+    "file": "openclaw-d6b0eb89.mp3",
+    "bytes": 9408,
+    "fetchedAt": "2026-09-20T06:46:22.564Z",
+    "source": "google"
+  },
+  "devin": {
+    "inputHash": "2551b843",
+    "file": "devin-2551b843.mp3",
+    "bytes": 6912,
+    "fetchedAt": "2026-09-20T06:46:25.400Z",
+    "source": "google"
+  },
+  "kimi": {
+    "inputHash": "550ff036",
+    "file": "kimi-550ff036.mp3",
+    "bytes": 7872,
+    "fetchedAt": "2026-09-20T06:46:29.400Z",
+    "source": "google"
+  },
+  "kimi-k2-5": {
+    "inputHash": "12d45942",
+    "file": "kimi-k2-5-12d45942.mp3",
+    "bytes": 18816,
+    "fetchedAt": "2026-09-20T06:46:32.338Z",
+    "source": "google"
+  },
+  "minimax": {
+    "inputHash": "1ac4370e",
+    "file": "minimax-1ac4370e.mp3",
+    "bytes": 10560,
+    "fetchedAt": "2026-09-20T06:46:36.412Z",
+    "source": "google"
+  },
+  "minimax-m2-5": {
+    "inputHash": "391390cc",
+    "file": "minimax-m2-5-391390cc.mp3",
+    "bytes": 20160,
+    "fetchedAt": "2026-09-20T06:46:39.160Z",
+    "source": "google"
+  },
+  "nano-banana": {
+    "inputHash": "b0af17e8",
+    "file": "nano-banana-b0af17e8.mp3",
+    "bytes": 10560,
+    "fetchedAt": "2026-09-20T06:46:42.686Z",
+    "source": "google"
   }
 }
